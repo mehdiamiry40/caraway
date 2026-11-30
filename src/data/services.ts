@@ -416,11 +416,11 @@ export const services: ServicePage[] = [
   {
     slug: "unregistered-cars-brisbane",
     serviceType: "Unregistered vehicle buying service",
-    updatedAt: "2026-08-11",
-    reviewedAt: "2026-08-11",
-    title: "Unregistered Car Removal in Brisbane | Quote",
+    updatedAt: "2026-11-30",
+    reviewedAt: "2026-11-30",
+    title: "Unregistered Car Removal Brisbane | Quote",
     metaDescription:
-      "Unregistered car removal in Brisbane with a vehicle-specific quote, ownership document check and pickup assessment. Pickup is included when Caraway buys.",
+      "Unregistered car removal Brisbane with a vehicle-specific quote, ownership document check and pickup assessment. Pickup is included when Caraway buys.",
     h1: "Unregistered Car Removal in Brisbane",
     intro:
       "Expired or cancelled registration doesn't decide whether a car can be sold. Caraway assesses unregistered vehicles across Brisbane on the car itself, your authority to sell it, where it sits and how it can be collected \u2014 and pickup is included when we buy, so it never needs to be driven on the road.",
