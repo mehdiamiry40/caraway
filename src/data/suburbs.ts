@@ -276,10 +276,10 @@ export const suburbs: SuburbPage[] = [
   },
   {
     slug: "redcliffe",
-    updatedAt: "2026-10-18",
-    title: "Cash for Cars Redcliffe & Moreton Bay",
+    updatedAt: "2026-11-30",
+    title: "Cash for Cars Moreton Bay & Redcliffe",
     metaDescription:
-      "Request a vehicle quote in Redcliffe or the Moreton Bay area. Pickup is included when Caraway buys, subject to location, access, and availability.",
+      "Cash for cars Moreton Bay and Redcliffe: request a vehicle quote. Pickup is included when Caraway buys, subject to location, access, and availability.",
     h1: "Cash for Cars Redcliffe and Moreton Bay",
     intro:
       "Request a quote for a vehicle in Redcliffe, Kippa-Ring, Clontarf, Margate, Scarborough, North Lakes, Caboolture, or another Moreton Bay address. Caraway confirms coverage, the offer, and pickup availability for the exact location before you accept.",
@@ -456,10 +456,10 @@ export const suburbs: SuburbPage[] = [
   },
   {
     slug: "moorooka",
-    updatedAt: "2026-10-18",
-    title: "Cash for Cars Moorooka & South Brisbane",
+    updatedAt: "2026-11-30",
+    title: "Cash for Cars South Brisbane & Moorooka",
     metaDescription:
-      "Request a vehicle quote in Moorooka or Brisbane's southside. Pickup is included when Caraway buys, subject to vehicle details, access, and availability.",
+      "Cash for cars South Brisbane and Moorooka: request a quote. Pickup is included when Caraway buys, subject to vehicle details, access, and availability.",
     h1: "Cash for Cars Moorooka and South Brisbane",
     intro:
       "Caraway accepts vehicle enquiries from Moorooka, Rocklea, Archerfield, Annerley, Sunnybank, Mount Gravatt, and surrounding southside suburbs. The offer and collection plan are confirmed for the exact vehicle and address before you accept.",

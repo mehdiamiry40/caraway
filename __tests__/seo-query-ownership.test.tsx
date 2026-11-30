@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
+import { metadata as rootMetadata } from "@/app/layout";
 import { metadata as homeMetadata, homeStructuredData } from "@/app/page";
 import { metadata as locationsMetadata } from "@/app/locations/page";
 import { metadata as faqMetadata } from "@/app/faq/page";
@@ -51,6 +52,16 @@ const REMOVAL_QUERY = /car removal brisbane/i;
 const OLD_UTE_QUERY = /cash for old utes/i;
 const FLOODED_CAR_QUERY = /cash for (?:flooded|flood[- ]damaged) cars?/i;
 const UNREGISTERED_REMOVAL_QUERY = /unregistered car removal/i;
+// Narrow carve-out, added 30 November 2026. /unregistered-cars-brisbane leads
+// its title and description with "Unregistered Car Removal Brisbane", which
+// contains the removal head term as a substring. /car-removal-brisbane is
+// still the only owner of the bare phrase, so the exemption is tied to this
+// one slug and this one qualifier: every other page stays under REMOVAL_QUERY
+// unchanged, and on the exempt page an occurrence only passes when
+// "unregistered " sits directly in front of it.
+const REMOVAL_OWNER = "car-removal-brisbane";
+const UNREGISTERED_REMOVAL_OWNER = "unregistered-cars-brisbane";
+const UNQUALIFIED_REMOVAL_QUERY = /(?<!unregistered )car removal brisbane/i;
 const SCRAP_REMOVAL_QUERY = /scrap car removals?(?: in)? brisbane/i;
 const QLD_SELLER_QUERY =
   /^(?:selling|how to sell) (?:a )?(?:car|vehicle)(?: in)? (?:qld|queensland)\b/i;
@@ -60,6 +71,24 @@ function serviceOwnersOf(query: RegExp): string[] {
     .filter((service) =>
       [service.title, service.h1, service.metaDescription].some((value) =>
         query.test(value),
+      ),
+    )
+    .map((service) => service.slug);
+}
+
+/** The removal head-term guard that applies to one service page. */
+function removalQueryFor(slug: string): RegExp {
+  return slug === UNREGISTERED_REMOVAL_OWNER
+    ? UNQUALIFIED_REMOVAL_QUERY
+    : REMOVAL_QUERY;
+}
+
+/** Service pages claiming the removal head term once the carve-out applies. */
+function removalHeadTermOwners(): string[] {
+  return services
+    .filter((service) =>
+      [service.title, service.h1, service.metaDescription].some((value) =>
+        removalQueryFor(service.slug).test(value),
       ),
     )
     .map((service) => service.slug);
@@ -530,8 +559,43 @@ describe("primary SEO query ownership", () => {
     expect(String(metadata.twitter?.title ?? "")).toMatch(
       UNREGISTERED_REMOVAL_QUERY,
     );
-    expect(service?.title).not.toMatch(REMOVAL_QUERY);
+
+    // The title and description lead with the qualified phrase. The root
+    // layout's title template appends the brand to the stored title.
+    expect(service?.title).toBe("Unregistered Car Removal Brisbane | Quote");
+    expect(
+      (rootMetadata.title as { template: string }).template.replace(
+        "%s",
+        service!.title,
+      ),
+    ).toBe("Unregistered Car Removal Brisbane | Quote | Caraway");
+    expect(service?.metaDescription).toMatch(
+      /^Unregistered car removal Brisbane\b/,
+    );
+    expect(service?.metaDescription).toMatch(
+      /pickup is included when caraway buys/i,
+    );
+    expect(service?.metaDescription.length).toBeLessThanOrEqual(155);
+    expect(metadata.title).toBe(service?.title);
+    expect(metadata.description).toBe(service?.metaDescription);
+    expect(metadata.openGraph?.title).toBe(service?.title);
+    expect(metadata.openGraph?.description).toBe(service?.metaDescription);
+    expect(metadata.twitter?.title).toBe(service?.title);
+    expect(metadata.twitter?.description).toBe(service?.metaDescription);
+
+    // That wording is the one carve-out from the removal head term: on this
+    // page the phrase must carry its "unregistered" qualifier every time.
+    for (const value of [service?.title, service?.metaDescription]) {
+      expect(value).not.toMatch(removalQueryFor(UNREGISTERED_REMOVAL_OWNER));
+    }
+    // The H1 is reused as link text on the services hub, related-service
+    // cards, and blog sidebars, so it keeps "in Brisbane" and stays under the
+    // unmodified guard.
+    expect(service?.h1).toBe("Unregistered Car Removal in Brisbane");
     expect(service?.h1).not.toMatch(REMOVAL_QUERY);
+
+    // The retitle is a real modification, so the sitemap date moves with it.
+    expect(service!.updatedAt! >= "2026-11-30").toBe(true);
     expect(metadata.alternates?.canonical).toBe(
       "https://caraway.au/unregistered-cars-brisbane",
     );
@@ -620,7 +684,84 @@ describe("primary SEO query ownership", () => {
         alt: preferredImage?.alt,
       }),
     ]);
-    expect(serviceOwnersOf(REMOVAL_QUERY)).toEqual(["car-removal-brisbane"]);
+    expect(removalHeadTermOwners()).toEqual([REMOVAL_OWNER]);
+  });
+
+  it("keeps the unregistered carve-out from widening car removal Brisbane ownership", () => {
+    const owner = getServiceBySlug(REMOVAL_OWNER)!;
+    const exempt = getServiceBySlug(UNREGISTERED_REMOVAL_OWNER)!;
+
+    // The owner claims the bare phrase under both forms of the guard.
+    for (const value of [owner.title, owner.h1, owner.metaDescription]) {
+      expect(value).toMatch(REMOVAL_QUERY);
+      expect(value).toMatch(UNQUALIFIED_REMOVAL_QUERY);
+    }
+
+    // The exempt page contains the words once per field, always qualified.
+    for (const value of [exempt.title, exempt.metaDescription]) {
+      expect(value).toMatch(/^unregistered car removal brisbane\b/i);
+      expect(value.match(/car removal brisbane/gi)).toHaveLength(1);
+      expect(value).not.toMatch(UNQUALIFIED_REMOVAL_QUERY);
+    }
+
+    // Exactly these two service pages contain the words at all, and only the
+    // owner is left once the carve-out is applied.
+    expect(serviceOwnersOf(REMOVAL_QUERY)).toEqual([
+      REMOVAL_OWNER,
+      UNREGISTERED_REMOVAL_OWNER,
+    ]);
+    expect(removalHeadTermOwners()).toEqual([REMOVAL_OWNER]);
+
+    // Every other service, every location, and every guide is still held to
+    // the unmodified guard.
+    for (const service of services) {
+      if (
+        service.slug === REMOVAL_OWNER ||
+        service.slug === UNREGISTERED_REMOVAL_OWNER
+      ) {
+        continue;
+      }
+      expect(removalQueryFor(service.slug), service.slug).toBe(REMOVAL_QUERY);
+      for (const value of [
+        service.title,
+        service.h1,
+        service.metaDescription,
+      ]) {
+        expect(value, service.slug).not.toMatch(REMOVAL_QUERY);
+      }
+    }
+    for (const suburb of suburbs) {
+      for (const value of [suburb.title, suburb.h1, suburb.metaDescription]) {
+        expect(value, suburb.slug).not.toMatch(REMOVAL_QUERY);
+      }
+    }
+    for (const post of blogPosts) {
+      for (const value of [post.title, post.metaDescription]) {
+        expect(value, post.slug).not.toMatch(REMOVAL_QUERY);
+      }
+    }
+
+    // The exemption is one slug and one qualifier. The same title on any
+    // other service is still caught, and so is any unqualified use of the
+    // phrase on the exempt page itself.
+    const qualifiedTitle = "Unregistered Car Removal Brisbane | Quote";
+    expect(qualifiedTitle).not.toMatch(
+      removalQueryFor(UNREGISTERED_REMOVAL_OWNER),
+    );
+    for (const service of services) {
+      if (service.slug === UNREGISTERED_REMOVAL_OWNER) continue;
+      expect(qualifiedTitle, service.slug).toMatch(
+        removalQueryFor(service.slug),
+      );
+    }
+    for (const value of [
+      "Car Removal Brisbane | Quote",
+      "Scrap Car Removal Brisbane",
+      "Unregistered Cars and Car Removal Brisbane",
+      "Unregistered Car Removal Brisbane | Car Removal Brisbane",
+    ]) {
+      expect(value).toMatch(removalQueryFor(UNREGISTERED_REMOVAL_OWNER));
+    }
   });
 
   it("connects each primary WebPage, breadcrumb, and Service entity without unsupported rich-result claims", () => {
