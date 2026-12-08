@@ -22,6 +22,7 @@ const navLinks = [
  * links, but 18 near-identical dropdown entries was choice overload.
  */
 const coreServiceLinks = [
+  { label: "Cash for Cars", href: "/cash-for-cars-brisbane" },
   { label: "Car Removal", href: "/car-removal-brisbane" },
   { label: "Sell My Car", href: "/sell-my-car-brisbane" },
   { label: "Scrap Car Removal", href: "/scrap-car-removal-brisbane" },

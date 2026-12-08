@@ -26,7 +26,7 @@ export default function FAQPage() {
       subtitle={
         <p>
           Straight answers about selling your car for cash in Brisbane — quotes, pickup, payment and Queensland paperwork. New here? Start with{" "}
-          <Link href="/">how cash for cars works in Brisbane</Link>, or{" "}
+          <Link href="/cash-for-cars-brisbane">how cash for cars works in Brisbane</Link>, or{" "}
           <Link href="/contact">contact us</Link>.
         </p>
       }

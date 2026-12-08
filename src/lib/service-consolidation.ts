@@ -18,11 +18,15 @@ export const RETIRED_SERVICE_DESTINATIONS = {
   "sell-ford-falcon-brisbane": "/",
   "sell-ford-ranger-brisbane": "/",
   "sell-toyota-landcruiser-brisbane": "/",
-  // October 2026: the former exact-match service page folded into the
-  // homepage. Since November 2026 the homepage no longer leads with that
-  // phrase (it supports /sell-my-car-brisbane with the written-offer angle),
-  // but the retired URL still resolves here in one hop.
-  "cash-for-cars-brisbane": "/",
+  // 8 December 2026: "cash-for-cars-brisbane" is no longer in this map. The
+  // exact-match service page was folded into the homepage in October 2026,
+  // and in November the homepage stopped leading with that phrase (it
+  // supports /sell-my-car-brisbane with the written-offer angle), which left
+  // no Caraway page answering the query. The owner asked for one dedicated
+  // page, so /cash-for-cars-brisbane is a live service again (see
+  // src/data/services.ts) and must not redirect. It is the only Caraway page
+  // that may lead with the phrase; the homepage and /sell-my-car-brisbane
+  // keep their own titles and headings.
 } as const;
 
 export type RetiredServiceSlug = keyof typeof RETIRED_SERVICE_DESTINATIONS;
