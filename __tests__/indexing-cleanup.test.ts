@@ -261,7 +261,7 @@ describe("Search Console indexing cleanup", () => {
     }
   });
 
-  it("consolidates low-value service pages into seven distinct live intents", async () => {
+  it("consolidates low-value service pages into eight distinct live intents", async () => {
     const redirects = await getRedirectRules();
     const sitemapUrls = new Set(sitemap().map((entry) => entry.url));
     const staticSlugs = new Set(
@@ -270,10 +270,13 @@ describe("Search Console indexing cleanup", () => {
     const liveServiceSlugs = new Set(services.map((service) => service.slug));
     const redirectSources = new Set(redirects.map((redirect) => redirect.source));
 
-    expect(services).toHaveLength(7);
+    // Eight since 8 December 2026, when /cash-for-cars-brisbane was restored
+    // as a live page and left the retired-service redirect map.
+    expect(services).toHaveLength(8);
     expect(liveServiceSlugs.size).toBe(services.length);
     expect([...liveServiceSlugs].sort()).toEqual([
       "car-removal-brisbane",
+      "cash-for-cars-brisbane",
       "damaged-cars-brisbane",
       "hail-damaged-cars-brisbane",
       "scrap-car-removal-brisbane",
@@ -281,7 +284,7 @@ describe("Search Console indexing cleanup", () => {
       "sell-toyota-hilux-brisbane",
       "unregistered-cars-brisbane",
     ]);
-    expect(retiredServiceRedirects).toHaveLength(12);
+    expect(retiredServiceRedirects).toHaveLength(11);
 
     for (const [slug, destination] of Object.entries(
       RETIRED_SERVICE_DESTINATIONS,

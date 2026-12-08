@@ -159,6 +159,7 @@ export const services: ServicePage[] = [
       },
     ],
     relatedServices: [
+      "cash-for-cars-brisbane",
       "scrap-car-removal-brisbane",
       "damaged-cars-brisbane",
     ],
@@ -179,7 +180,7 @@ export const services: ServicePage[] = [
         content:
           "A dealer trade-in ties your car's price to buying another one from the same yard, which makes it hard to see what the old car was really worth. Selling to Caraway separates the two: you get a written figure for your car on its own, paid as agreed at pickup, and you're free to buy your next car anywhere. It's the same process behind our cash for cars Brisbane service.",
         supportLink: {
-          href: "/",
+          href: "/cash-for-cars-brisbane",
           label: "See how cash for cars works in Brisbane",
         },
       },
@@ -240,10 +241,127 @@ export const services: ServicePage[] = [
       },
     ],
     relatedServices: [
+      "cash-for-cars-brisbane",
       "car-removal-brisbane",
       "damaged-cars-brisbane",
     ],
     relatedSuburbs: ["toowong", "kenmore", "moorooka", "springwood"],
+  },
+  {
+    // Restored 8 December 2026 as the one Caraway page allowed to lead with
+    // this phrase. See src/lib/service-consolidation.ts for the history.
+    slug: "cash-for-cars-brisbane",
+    serviceType: "Cash for cars vehicle buying service",
+    updatedAt: "2026-12-08",
+    title: "Cash for Cars Brisbane | Written Offer & Pickup",
+    metaDescription: `Cash for cars Brisbane: tell us about your car, get a confirmed offer in writing, and pickup is included when Caraway buys. Call ${BUSINESS.phoneDisplay}.`,
+    h1: "Cash for Cars Brisbane — Written Offer, Pickup Included",
+    intro:
+      "Want cash for a car in Brisbane without advertising it or haggling with strangers? Caraway buys cars directly from their owners across Greater Brisbane. You describe the car, a person reviews it and confirms an offer in writing, we come to you, and you are paid as agreed with a signed receipt.",
+    sections: [
+      {
+        heading: "How Cash for Cars Works in Brisbane",
+        content:
+          "A cash for cars sale has four steps, and nothing is booked until you have accepted a figure. You deal with one buyer from the first message to the receipt, so there are no listings to write and no test drives to host.",
+        checklistItems: [
+          "Tell us about your car: make, model, year, kilometres, condition and suburb, by form or phone.",
+          "Get a confirmed offer in writing, reviewed by a person, before any truck is booked.",
+          "We come to you: a collection window is agreed and the car is loaded where it sits.",
+          "Get paid as agreed, with a signed receipt and the buyer's details for your records.",
+        ],
+        supportLink: {
+          href: "/how-it-works",
+          label: "Read each of the four steps in detail",
+        },
+      },
+      {
+        heading: "Cars We Pay Cash For",
+        content:
+          "Caraway assesses sedans, hatchbacks, wagons, utes, SUVs, four-wheel drives, vans and light commercial vehicles. The car can be running or not, registered or unregistered, damaged, old, or only fit for scrap. Condition changes the figure rather than whether the car is worth describing to us, so say plainly what works and what does not.",
+        supportLink: {
+          href: "/scrap-car-removal-brisbane",
+          label: "How old, junk and end-of-life cars are assessed",
+        },
+      },
+      {
+        heading: "What Affects Your Cash Offer",
+        content:
+          "The offer is built from the exact make, model and year, the kilometres, the mechanical and body condition, and whether the car is complete. Registration status, where the car is parked, how a truck can reach it, and current Brisbane demand for resale, parts and metal count as well. Missing parts, warning lights, accident, hail or flood damage and any finance owing should be mentioned at the start, because the written figure holds when the car matches what you told us.",
+        supportLink: {
+          href: "/blog/how-much-is-my-car-worth-brisbane",
+          label: "What moves a car's value in Brisbane",
+        },
+      },
+      {
+        heading: "How and When You Are Paid",
+        content:
+          "The payment method and timing are agreed with you before the pickup is booked. Depending on the sale, payment is made in cash or by cleared bank transfer, and it is confirmed before the car leaves your property. At pickup the operator checks the car against its description. If it matches, the written offer stands; if something material is different, you can consider a revised offer or keep the car.",
+        supportLink: {
+          href: "/blog/how-to-avoid-cash-for-cars-scams-brisbane",
+          label: "Payment, identity and receipt checks for any car buyer",
+        },
+      },
+      {
+        heading: "Brisbane Suburbs and Areas We Collect From",
+        content:
+          "We collect across Greater Brisbane and nearby parts of Logan, Ipswich, Moreton Bay and the Redlands. That takes in the inner west around Toowong and Kenmore, the southside around Moorooka and Springwood, Redcliffe to the north, Capalaba to the east, and Logan and Beenleigh to the south. Pickup is included when Caraway buys, and the collection window is confirmed with you before a truck is sent.",
+        supportLink: {
+          href: "/locations",
+          label: "See every Brisbane area we cover",
+        },
+      },
+      {
+        heading: "Paperwork to Have Ready",
+        content:
+          "Have current photo ID, every key you hold, and whatever shows the car is yours to sell: registration papers, a purchase receipt, or finance, insurer or estate documents where they apply. Take your belongings out and remove the car from any toll account before the truck arrives. You complete the Queensland seller steps that apply to your sale and keep the confirmation with your receipt.",
+        supportLink: {
+          href: "/blog/what-paperwork-to-sell-a-car-qld#at-a-glance-queensland-seller-paperwork-checklist",
+          label: "Open the Queensland seller paperwork checklist",
+        },
+      },
+    ],
+    faqs: [
+      {
+        question: "Do you pay cash when you pick up the car?",
+        answer:
+          "The payment method and timing are agreed before pickup. Depending on the sale, payment is made in cash or by cleared bank transfer, and it is confirmed before the car leaves your property.",
+      },
+      {
+        question: "Do I have to accept the offer?",
+        answer:
+          "No. Asking for a quote is free and you are not obliged to accept it. Nothing is booked until you have agreed to the written offer and the pickup terms.",
+      },
+      {
+        question: "Will you buy a car that does not run or is not registered?",
+        answer:
+          "We assess non-running and unregistered cars as well as registered, driving ones. Tell us whether the car starts, rolls, steers and brakes and where it is parked, so the right truck can be arranged.",
+      },
+      {
+        question: "Is pickup included with a cash for cars offer?",
+        answer:
+          "Pickup is included when Caraway buys the car and the vehicle and access match the details you gave us. The collection window is confirmed before a truck is sent.",
+      },
+      {
+        question: "Can the cash offer change on pickup day?",
+        answer:
+          "The written offer is based on the details you supply. It stands when the car matches them. If the car is materially different, you can consider a revised offer and you are free to decline it.",
+      },
+    ],
+    relatedServices: [
+      "sell-my-car-brisbane",
+      "car-removal-brisbane",
+      "scrap-car-removal-brisbane",
+    ],
+    relatedSuburbs: [
+      "toowong",
+      "kenmore",
+      "moorooka",
+      "springwood",
+      "redcliffe",
+      "capalaba",
+      "logan",
+      "beenleigh",
+    ],
   },
   {
     slug: "scrap-car-removal-brisbane",
@@ -323,6 +441,7 @@ export const services: ServicePage[] = [
       },
     ],
     relatedServices: [
+      "cash-for-cars-brisbane",
       "car-removal-brisbane",
       "damaged-cars-brisbane",
     ],

@@ -138,8 +138,8 @@ test("the homepage leads with the written offer and sends sell-my-car intent to 
     '"name":"Written Offer to Sell Your Car in Brisbane | Caraway"',
   );
 
-  // Neither exact head term leads the homepage: one belongs to another site,
-  // the other to /sell-my-car-brisbane.
+  // Neither exact head term leads the homepage: one belongs to the dedicated
+  // /cash-for-cars-brisbane page, the other to /sell-my-car-brisbane.
   for (const value of [
     await page.title(),
     await page.locator("h1").innerText(),
@@ -159,7 +159,24 @@ test("the homepage leads with the written offer and sends sell-my-car intent to 
       .getByRole("contentinfo")
       .getByRole("link", { name: "Sell My Car Brisbane", exact: true }),
   ).toHaveAttribute("href", "/sell-my-car-brisbane");
+
+  // Narrow carve-out, added 8 December 2026: /cash-for-cars-brisbane is the
+  // one dedicated page for that phrase, so a link may carry the phrase only
+  // when it points there. The footer has such a link on every page; the
+  // homepage's own content still has none.
+  const cashLinks = page.getByRole("link", {
+    name: /cash[- ]for[- ]cars brisbane/i,
+  });
+  const cashHrefs = await cashLinks.evaluateAll((links) =>
+    links.map((link) => link.getAttribute("href")),
+  );
+  expect(cashHrefs.length).toBeGreaterThan(0);
+  for (const href of cashHrefs) {
+    expect(href).toBe("/cash-for-cars-brisbane");
+  }
   await expect(
-    page.getByRole("link", { name: /cash[- ]for[- ]cars brisbane/i }),
+    page
+      .locator("main")
+      .getByRole("link", { name: /cash[- ]for[- ]cars brisbane/i }),
   ).toHaveCount(0);
 });

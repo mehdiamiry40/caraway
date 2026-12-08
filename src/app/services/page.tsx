@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { LucideIcon } from "lucide-react";
-import { Car, CarFront, CloudHail, FileX2, Recycle, Truck, Wrench } from "lucide-react";
+import { Banknote, Car, CarFront, CloudHail, FileX2, Recycle, Truck, Wrench } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
 import { PageShell } from "@/components/layout/PageShell";
 import { FinalCTA } from "@/components/sections/FinalCTA";
@@ -54,6 +54,7 @@ const canonical = `${SITE_URL}/services`;
 const SERVICE_ICONS: Record<string, LucideIcon> = {
   "car-removal-brisbane": Truck,
   "sell-my-car-brisbane": CarFront,
+  "cash-for-cars-brisbane": Banknote,
   "scrap-car-removal-brisbane": Recycle,
   "damaged-cars-brisbane": Wrench,
   "unregistered-cars-brisbane": FileX2,
