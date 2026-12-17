@@ -45,7 +45,7 @@ export const post: RawBlogPostEntry = {
 
     "## Want a quick offer for your car?",
 
-    "Use the [free quote form](/#quote-form) or [contact Caraway](/contact) with your car's details for an instant quote. If you accept Caraway's offer, towing is free and you are paid in cash before pickup. You can also call 0481 438 444 if you would rather talk it through. You can read how Caraway handles [cash for cars across Brisbane](/cash-for-cars-brisbane) before you send anything.",
+    "Use the [free quote form](/#quote-form) or [contact Caraway](/contact) with your car's details for an instant quote. If you accept Caraway's offer, towing is free and you are paid in cash before pickup. You can also call 0481 438 444 if you would rather talk it through. You can read how Caraway handles [cash for cars across Brisbane](/) before you send anything.",
 
     "## FAQ",
 

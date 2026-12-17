@@ -18,14 +18,14 @@ import {
 } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "How Our Vehicle Buying Process Works",
+  title: "How It Works: Sell Your Car for Cash in Brisbane",
   description: `See how selling your car to Caraway works: instant quote, a written offer, free towing, and cash payment before pickup. Call ${BUSINESS.phoneDisplay}.`,
   alternates: { canonical: "/how-it-works" },
   openGraph: {
     ...OPEN_GRAPH_DEFAULTS,
     type: "website",
     url: "/how-it-works",
-    title: "How Selling to Caraway Works | Brisbane",
+    title: "How It Works: Sell Your Car for Cash in Brisbane | Caraway",
     description:
       "Four clear steps: tell us about your car, get an instant quote, free towing, and cash payment before pickup.",
     images: [
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "How Selling to Caraway Works | Brisbane",
+    title: "How It Works: Sell Your Car for Cash in Brisbane | Caraway",
     description:
       "Four clear steps: tell us about your car, get an instant quote, free towing, and cash payment before pickup.",
     images: [

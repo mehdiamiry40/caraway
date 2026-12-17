@@ -36,7 +36,7 @@ export const post: RawBlogPostEntry = {
 
     `If it's staying off the road, you can't legally ride an unregistered bike across town to a buyer — a borrowed ute and two tie-downs is one option. A buyer may agree to pick it up instead, so ask about [car removal in Brisbane](/car-removal-brisbane) and [unregistered vehicle buyers](/unregistered-cars-brisbane) before you move the bike under its own power.`,
 
-    `Caraway quotes on motorbikes. Call **${BUSINESS.phoneDisplay}** or send the make, model, condition, location and access details for an instant quote. It is free, with no obligation. Towing is free when Caraway buys your bike, and you are paid in cash before pickup. You know all of that before you decide whether to sell or spend another season getting it started. You can read how Caraway handles [cash for cars across Brisbane](/cash-for-cars-brisbane) before you send anything.`,
+    `Caraway quotes on motorbikes. Call **${BUSINESS.phoneDisplay}** or send the make, model, condition, location and access details for an instant quote. It is free, with no obligation. Towing is free when Caraway buys your bike, and you are paid in cash before pickup. You know all of that before you decide whether to sell or spend another season getting it started. You can read how Caraway handles [cash for cars across Brisbane](/) before you send anything.`,
   ],
   faqs: [
     {

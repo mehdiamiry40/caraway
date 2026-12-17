@@ -7,7 +7,7 @@ import {
 } from "@/data/home-content";
 
 /**
- * The homepage's long-form written-offer and pickup explainer: left-aligned
+ * The homepage's long-form cash for cars explainer: left-aligned
  * text with blue headings and green-tick lists, and the specialist service
  * pages in a box beside it.
  */
@@ -21,15 +21,15 @@ export function HomeCashForCars() {
       <div className="site-container grid grid-cols-1 gap-x-12 gap-y-8 lg:grid-cols-12">
         <div className="lg:col-span-8">
           <h2 id="cash-for-cars-heading" className="type-h2">
-            Selling your car for cash in Brisbane, explained.
+            Cash for cars in Brisbane, explained.
           </h2>
-          <p className="eyebrow mt-1">Written offer and pickup in Brisbane</p>
+          <p className="eyebrow mt-1">Quote, car removal and payment</p>
           <p className="mt-4 text-[1.0625rem] leading-[1.7] text-foreground">{HOME_CASH_INTRO}</p>
         </div>
 
         <div className="lg:col-span-4 lg:row-span-2">
           <div className="rounded-md border-2 border-primary px-5 pb-4 pt-5 lg:sticky lg:top-[calc(var(--header-h)+1.5rem)]">
-            <p className="text-xl font-bold text-primary">Specialist pages</p>
+            <p className="text-xl font-bold text-primary">More on what we buy</p>
             <ul className="list-ticks mt-3 grid grid-cols-1 gap-x-6 !space-y-0 min-[420px]:grid-cols-2 lg:grid-cols-1">
               {homeVehicleLinks.map((link) => (
                 <li key={link.href} className="before:!top-[0.6rem]">

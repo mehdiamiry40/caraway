@@ -13,7 +13,7 @@ export const post: RawBlogPostEntry = {
 
     "## Quick answer",
 
-    "Private sale may get a higher price for a clean, registered, roadworthy car that buyers want. [Cash for cars in Brisbane](/cash-for-cars-brisbane) may be better when you want a faster, simpler sale. That is most true for damaged, unwanted, scrap, unregistered or non-running cars, where towing and help with paperwork matter.",
+    "Private sale may get a higher price for a clean, registered, roadworthy car that buyers want. [Cash for cars in Brisbane](/) may be better when you want a faster, simpler sale. That is most true for damaged, unwanted, scrap, unregistered or non-running cars, where towing and help with paperwork matter.",
 
     "## When private sale may be better",
 

@@ -164,7 +164,7 @@ export function HeroQuoteForm({ source = "hero_quote_form" }: { source?: string 
             variant="outline"
             size="sm"
           >
-            Submit another vehicle
+            Send another car
           </Button>
         </div>
       ) : (

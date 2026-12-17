@@ -10,16 +10,16 @@ import {
 } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Vehicle Selling FAQs for Brisbane",
-  description: `Straight answers about quotes, free towing, cash payment and Queensland seller paperwork. Call ${BUSINESS.phoneDisplay} for help.`,
+  title: "Cash for Cars & Car Removal FAQs | Brisbane",
+  description: `Cash for cars questions answered: quotes, free towing, cash payment and Queensland seller paperwork. Call ${BUSINESS.phoneDisplay} for help.`,
   alternates: { canonical: "/faq" },
   openGraph: {
     ...OPEN_GRAPH_DEFAULTS,
     type: "website",
     url: "/faq",
-    title: "Vehicle Selling FAQs for Brisbane | Caraway",
+    title: "Cash for Cars & Car Removal FAQs | Brisbane | Caraway",
     description:
-      "Straight answers about quotes, free towing, cash payment and Queensland seller paperwork.",
+      "Cash for cars questions answered: quotes, free towing, cash payment and Queensland seller paperwork.",
     images: [
       {
         url: "/images/og-card.jpg",
@@ -31,9 +31,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vehicle Selling FAQs for Brisbane | Caraway",
+    title: "Cash for Cars & Car Removal FAQs | Brisbane | Caraway",
     description:
-      "Straight answers about quotes, free towing, cash payment and Queensland seller paperwork.",
+      "Cash for cars questions answered: quotes, free towing, cash payment and Queensland seller paperwork.",
     images: [{ url: "/images/og-card.jpg", alt: SHARED_PICKUP_IMAGE_ALT }],
   },
 };

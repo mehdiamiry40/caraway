@@ -11,18 +11,20 @@ import {
 import Home from "@/views/Home";
 
 /**
- * The homepage supports the "sell my car Brisbane" owner page
- * (/sell-my-car-brisbane) with Caraway's written-offer differentiator. It does
- * not lead with an exact-match head term of its own.
+ * The homepage is the site's lead page for "cash for cars Brisbane" (owner's
+ * decision, 17 December 2026): the title, H1, description and schema names
+ * all start with the phrase. "Car removal Brisbane" belongs to
+ * /car-removal-brisbane and "sell my car Brisbane" to /sell-my-car-brisbane,
+ * so the homepage mentions car removal but never uses those exact phrases.
  */
 const HOME_TITLE =
-  "Written Offer to Sell Your Car in Brisbane | Free Towing | Caraway";
+  "Cash for Cars Brisbane | Car Removal & Free Towing | Caraway";
 
 export const metadata: Metadata = {
   title: {
     absolute: HOME_TITLE,
   },
-  description: `A written offer to sell your car in Brisbane, running or not. Instant quote, free towing, and cash payment before pickup. Call ${BUSINESS.phoneDisplay}.`,
+  description: `Cash for cars Brisbane: instant quote, free towing and cash payment before pickup. We buy cars running or not, with the offer in writing. Call ${BUSINESS.phoneDisplay}.`,
   // Canonical is rendered manually in the JSX below. Next.js's metadata
   // resolver strips the trailing slash from root-path canonicals when
   // `trailingSlash: false` (see resolve-url.js: `pathname === '/' ? origin : href`),
@@ -34,7 +36,7 @@ export const metadata: Metadata = {
     type: "website",
     title: HOME_TITLE,
     description:
-      "A written offer for your car, running or not. Instant quote, free towing, and cash payment before pickup across Greater Brisbane.",
+      "Cash for cars in Brisbane, running or not. Instant quote, the offer in writing, free towing and cash payment before pickup.",
     images: [
       {
         url: "/images/og-card.jpg",
@@ -52,9 +54,9 @@ export const homeStructuredData = [
       "@type": "WebPage",
       "@id": `${SITE_URL}/#webpage`,
       url: `${SITE_URL}/`,
-      name: "Written Offer to Sell Your Car in Brisbane | Caraway",
+      name: "Cash for Cars Brisbane | Caraway",
       description:
-        "Caraway is a Brisbane-based car buyer. Instant quote, a written offer, free towing, and cash payment before pickup across Greater Brisbane.",
+        "Caraway pays cash for cars in Brisbane. Instant quote, the offer in writing, free towing and cash payment before pickup across Greater Brisbane.",
       dateModified: HOME_CONTENT_UPDATED,
       isPartOf: { "@id": `${SITE_URL}/#website` },
       about: { "@id": `${SITE_URL}/#vehicle-buying-service` },
@@ -73,9 +75,9 @@ export const homeStructuredData = [
     serviceSchema({
       id: `${SITE_URL}/#vehicle-buying-service`,
       url: `${SITE_URL}/`,
-      name: "Car buying with a written offer in Brisbane",
+      name: "Cash for cars Brisbane",
       description:
-        "Cash for cars across Greater Brisbane: instant quote, written offer, free towing, and cash payment before pickup.",
+        "Cash for cars across Greater Brisbane: instant quote, the offer in writing, free towing and cash payment before pickup.",
       serviceType: "Cash for cars",
     }),
 ];

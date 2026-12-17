@@ -42,7 +42,7 @@ export const post: RawBlogPostEntry = {
 
     "The Queensland paperwork is the same when you sell a 4WD in Brisbane as for any other vehicle. The [seller paperwork guide](/blog/what-paperwork-to-sell-a-car-qld) covers the registered transfer, cancellation and unregistered-sale pathways and what each one needs from you. Read it before you agree on a price, not after.",
 
-    `For an instant quote on a modified or beach-driven four-wheel drive, call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form). If you accept Caraway's offer, towing is free and you are paid in cash before pickup. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
+    `For an instant quote on a modified or beach-driven four-wheel drive, call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form). If you accept Caraway's offer, towing is free and you are paid in cash before pickup. New to selling this way? Here's how [cash for cars in Brisbane](/) works with Caraway, from quote to pickup.`,
   ],
   faqs: [
     {

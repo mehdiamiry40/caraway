@@ -37,7 +37,7 @@ export const post: RawBlogPostEntry = {
 
     `Do not work out the registration path from a label such as wrecker or cash-for-cars buyer. If the vehicle is being sold for parts, Queensland says it must be deregistered before sale, whatever the buyer calls itself. If it is not a for-parts sale, confirm whether it is already unregistered, or whether a registered transfer or direct licensed-dealer acquisition applies. Complete the step that applies, and remove the sold vehicle from Linkt so later trips billed by plate are not charged to your account.`,
 
-    `If the car is unregistered, unwanted, or simply not worth another year of rego, get an instant quote from Caraway. It is free and there is no obligation. If you accept Caraway's offer, towing is free and you are paid in cash before pickup. See [car removal in Brisbane](/car-removal-brisbane) for how pickup works. Call **${BUSINESS.phoneDisplay}** or use the online quote form. You can read how Caraway handles [cash for cars across Brisbane](/cash-for-cars-brisbane) before you send anything.`,
+    `If the car is unregistered, unwanted, or simply not worth another year of rego, get an instant quote from Caraway. It is free and there is no obligation. If you accept Caraway's offer, towing is free and you are paid in cash before pickup. See [car removal in Brisbane](/car-removal-brisbane) for how pickup works. Call **${BUSINESS.phoneDisplay}** or use the online quote form. You can read how Caraway handles [cash for cars across Brisbane](/) before you send anything.`,
   ],
   faqs: [
     {

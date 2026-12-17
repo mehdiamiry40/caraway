@@ -42,7 +42,7 @@ export const post: RawBlogPostEntry = {
 
     "## When the vehicle is worth less than the admin around it",
 
-    `A company car with a failed engine, a lapsed safety certificate and a deregistered ACN behind it is not a hard sale. It is a sale that needs good paperwork. For an instant quote, send the registration details, the entity's current ASIC status and honest access details, or call **${BUSINESS.phoneDisplay}** and talk it through. The quote is free, with no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane). You can read how Caraway handles [cash for cars across Brisbane](/cash-for-cars-brisbane) before you send anything.`,
+    `A company car with a failed engine, a lapsed safety certificate and a deregistered ACN behind it is not a hard sale. It is a sale that needs good paperwork. For an instant quote, send the registration details, the entity's current ASIC status and honest access details, or call **${BUSINESS.phoneDisplay}** and talk it through. The quote is free, with no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane). You can read how Caraway handles [cash for cars across Brisbane](/) before you send anything.`,
   ],
   faqs: [
     {

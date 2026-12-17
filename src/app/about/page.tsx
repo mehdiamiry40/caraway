@@ -11,16 +11,16 @@ import {
 } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "About Caraway — Brisbane Vehicle Buyer" },
-  description: `Caraway is a registered Brisbane car-buying business run by ${BUSINESS.legalName}. Instant quote, free towing, and cash payment before pickup.`,
+  title: { absolute: "About Caraway | Cash for Cars Buyer in Brisbane" },
+  description: `Caraway is a registered Brisbane business that pays cash for cars, run by ${BUSINESS.legalName}. Instant quote, free towing, cash payment before pickup.`,
   alternates: { canonical: "/about" },
   openGraph: {
     ...OPEN_GRAPH_DEFAULTS,
     type: "website",
     url: "/about",
-    title: "About Caraway — Brisbane Vehicle Buyer",
+    title: "About Caraway | Cash for Cars Buyer in Brisbane",
     description:
-      "Caraway is a registered Brisbane car-buying business. Instant quote, free towing, and cash payment before pickup.",
+      "Caraway is a registered Brisbane business that pays cash for cars. Instant quote, free towing, and cash payment before pickup.",
     images: [
       {
         url: "/images/og-card.jpg",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Caraway — Brisbane Vehicle Buyer",
+    title: "About Caraway | Cash for Cars Buyer in Brisbane",
     description:
-      "Caraway is a registered Brisbane car-buying business. Instant quote, free towing, and cash payment before pickup.",
+      "Caraway is a registered Brisbane business that pays cash for cars. Instant quote, free towing, and cash payment before pickup.",
     images: [{ url: "/images/og-card.jpg", alt: SHARED_PICKUP_IMAGE_ALT }],
   },
 };

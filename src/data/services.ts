@@ -50,7 +50,7 @@ export const services: ServicePage[] = [
     metaDescription: `Car removal Brisbane for unwanted, damaged and non-running cars. Instant quote, free towing and cash payment before pickup. Call ${BUSINESS.phoneDisplay}.`,
     h1: "Car Removal Brisbane — Free Towing",
     intro:
-      "Need an unwanted, damaged or non-running car gone? Caraway buys cars across Greater Brisbane and tows them away for free. Tell us about the car and where it is, get an instant quote, and we book a pickup time with you. You are paid in cash before pickup.",
+      "Need an unwanted, damaged or non-running car gone? Car removal in Brisbane is simple with Caraway: we buy the car and tow it away for free. Tell us about the car and where it is, get an instant quote, and we book a pickup time with you. You are paid in cash before pickup.",
     sections: [
       {
         heading: "Car Removal That Pays You",
@@ -58,7 +58,7 @@ export const services: ServicePage[] = [
           "You don't pay anyone to take the car away. We buy it. You get an instant quote and the price in writing. Then we tow the car for free and pay you cash before pickup. Most of our cash for cars jobs in Brisbane end this way.",
         supportLink: {
           href: "/",
-          label: "How Caraway's written offer and pickup work in Brisbane",
+          label: "Cash for cars Brisbane: how our offer works",
         },
       },
       {
@@ -67,7 +67,7 @@ export const services: ServicePage[] = [
           "Tell us the make, model, year, condition and suburb, and how a truck can reach the car. You get an instant quote, then the price in writing. We book a pickup time with you and bring the right truck. At pickup the driver checks the car is as you described, pays you cash, then loads it. You get a signed receipt with our details.",
         supportLink: {
           href: "/blog/tow-truck-cost-brisbane#when-a-vehicle-sale-can-include-pickup",
-          label: "Understand purchase pickup versus general towing",
+          label: "Free towing with a sale, or paying for a tow truck",
         },
       },
       {
@@ -76,7 +76,7 @@ export const services: ServicePage[] = [
           "When Caraway buys your car, towing is free. Nothing comes off the price for it. We are a car buyer, not a general towing service, so we only tow cars we buy. If we can't buy the car or can't reach it safely, we tell you before a pickup is booked.",
         supportLink: {
           href: "/blog/how-to-get-the-best-cash-for-cars-price-brisbane#compare-three-vehicle-buyer-quotes",
-          label: "Compare pickup costs and effective net offers",
+          label: "Compare quotes after towing costs",
         },
       },
       {
@@ -85,11 +85,11 @@ export const services: ServicePage[] = [
           "Tell us if the car starts, rolls, steers and brakes, and if it has all its wheels and keys. Also tell us about seized brakes, flat or missing tyres, locked steering, loose parts, fire damage or bad structural damage. We choose the truck and loading gear from what you tell us. Some cars can't be reached where they sit, so send photos.",
         supportLink: {
           href: "/unregistered-cars-brisbane",
-          label: "Review unregistered-vehicle quote, document, and pickup requirements",
+          label: "Selling an unregistered car: quote, papers and pickup",
         },
       },
       {
-        heading: "Access Details to Confirm Before Booking",
+        heading: "What to Tell Us About Access",
         content:
           "Photos and measurements help for underground car parks, steep or narrow driveways, backyards, soft ground, locked compounds, height limits and cars blocked in by other things. Clear a path if you can. Getting the access details right keeps your price the same and avoids a wasted trip.",
         checklistItems: [
@@ -109,7 +109,7 @@ export const services: ServicePage[] = [
         },
         supportLink: {
           href: "/blog/preparing-your-car-for-pickup#plates-rego-and-tow-truck-access",
-          label: "Prepare the vehicle, documents, and access for pickup",
+          label: "Get the car, papers and access ready for pickup",
         },
       },
       {
@@ -153,9 +153,14 @@ export const services: ServicePage[] = [
           "Your photo ID, all the keys you have, and any ownership, registration, finance, insurer or estate papers that apply. Take your belongings out before the truck arrives.",
       },
       {
-        question: "What is the quickest lawful way to get rid of an old car in Brisbane?",
+        question: "What's the quickest way to get rid of an old car in Brisbane?",
         answer:
           "Have your photo ID, keys, ownership or registration papers, photos of the car and the access details ready. Then check who the buyer is and get the price in writing before you book a pickup. No one can promise the fastest way, but being ready avoids delays.",
+      },
+      {
+        question: "Which suburbs do you cover for car removal?",
+        answer:
+          "Brisbane and nearby parts of Logan, Ipswich, Redlands and Moreton Bay. Tell us your suburb when you ask for a quote and we confirm we can pick up there.",
       },
     ],
     relatedServices: [
@@ -181,7 +186,7 @@ export const services: ServicePage[] = [
           "A dealer trade-in ties your car's price to buying another car from the same yard, so it's hard to see what your old car was really worth. Selling to Caraway keeps the two apart. You get a price in writing for your car alone, cash before pickup, and you can buy your next car anywhere. It's the same process behind our cash for cars Brisbane service.",
         supportLink: {
           href: "/cash-for-cars-brisbane",
-          label: "See how cash for cars works in Brisbane",
+          label: "Cash for cars: what we buy and how we pay",
         },
       },
       {
@@ -248,14 +253,17 @@ export const services: ServicePage[] = [
     relatedSuburbs: ["toowong", "kenmore", "moorooka", "springwood"],
   },
   {
-    // Restored 8 December 2026 as the one Caraway page allowed to lead with
-    // this phrase. See src/lib/service-consolidation.ts for the history.
+    // Restored 8 December 2026. Since 17 December 2026 the homepage leads the
+    // site for "cash for cars Brisbane", and this is the detail page behind
+    // it: what we buy, what sets the price and how you are paid. Its title,
+    // H1 and description say "cash for cars in Brisbane" so the two pages do
+    // not compete. See src/lib/service-consolidation.ts for the history.
     slug: "cash-for-cars-brisbane",
     serviceType: "Cash for cars vehicle buying service",
-    updatedAt: "2026-12-08",
-    title: "Cash for Cars Brisbane | Quote & Free Towing",
-    metaDescription: `Cash for cars Brisbane: instant quote, free towing and cash payment before pickup. Tell us about your car and get the offer in writing. Call ${BUSINESS.phoneDisplay}.`,
-    h1: "Cash for Cars Brisbane — Instant Quote, Free Towing",
+    updatedAt: "2026-12-17",
+    title: "Cash for Cars in Brisbane: What We Buy, How We Pay",
+    metaDescription: `How cash for cars works in Brisbane with Caraway: what we buy, what sets your price and how you are paid. Instant quote, free towing. Call ${BUSINESS.phoneDisplay}.`,
+    h1: "Cash for Cars in Brisbane — What We Buy and How We Pay",
     intro:
       "Want cash for a car in Brisbane without advertising it or haggling with strangers? Caraway buys cars directly from their owners across Greater Brisbane. Tell us about the car and get an instant quote. We put the offer in writing, tow the car for free, and pay you cash before pickup, with a signed receipt.",
     sections: [
@@ -270,8 +278,8 @@ export const services: ServicePage[] = [
           "Get paid in cash before pickup, with a signed receipt and our details for your records.",
         ],
         supportLink: {
-          href: "/how-it-works",
-          label: "Read each of the four steps in detail",
+          href: "/",
+          label: "Cash for cars Brisbane: get your instant quote",
         },
       },
       {
@@ -380,7 +388,7 @@ export const services: ServicePage[] = [
           "A car that will never drive again can still be worth money for its parts and metal. Scrap prices are the low end of cash for cars in Brisbane, but they are rarely zero. A complete car with its catalytic converter, wheels and battery is worth more than a stripped shell. Tell us exactly what's left on it so the price holds when the truck arrives.",
         supportLink: {
           href: "/",
-          label: "Compare scrap offers with a written offer from Caraway",
+          label: "Cash for cars Brisbane: get a written offer",
         },
       },
       {
@@ -394,7 +402,7 @@ export const services: ServicePage[] = [
           "We look at the make, model and year, whether the car is complete, the body and drivetrain, where it is, how a truck can reach it, and current demand for its parts and metal. Photos of the whole car and of anything missing or damaged matter. We don't publish price lists, because two wrecks that look alike can be worth very different amounts.",
       },
       {
-        heading: "Completeness: Missing Parts, Wheels, and Identification",
+        heading: "Missing Parts, Wheels or ID Plates",
         content:
           "Tell us before you get a quote if the engine, gearbox, catalytic converter, doors, wheels, keys or ID plates are missing. Tell us if the car rolls, steers and brakes. Some cars need different gear to load, and some can't be reached where they sit. Photos and measurements let us work that out before we send a truck.",
       },
@@ -404,7 +412,7 @@ export const services: ServicePage[] = [
           "First we check we can buy the car and agree a price with you. Then we check the truck can reach it and load it safely. When we buy, towing is free.",
         supportLink: {
           href: "/car-removal-brisbane",
-          label: "See Brisbane pickup and access details",
+          label: "Car removal Brisbane: pickup and access details",
         },
       },
       {
@@ -464,7 +472,7 @@ export const services: ServicePage[] = [
           "Damaged cars are a big part of the cash for cars market in Brisbane, because repair quotes often come to more than the car is worth. We price the car as it is now: repairable, parts or scrap. Clear photos of every damaged area, and a straight answer on whether it starts, rolls and steers, get you the most accurate quote.",
         supportLink: {
           href: "/",
-          label: "How Caraway prices cars for cash in Brisbane",
+          label: "Cash for cars Brisbane: how we price your car",
         },
       },
       {
@@ -483,7 +491,7 @@ export const services: ServicePage[] = [
           "Floodwater, fire, electrical faults, engine or gearbox failure and long exposure to the weather can hide hazards and change the price a lot. Tell us how high the water got, where the fire was, any contamination, what's missing, and any professional report you have. Don't start a flood or fire damaged car unless a qualified person has said it's safe.",
         supportLink: {
           href: "/blog/sell-flood-damaged-car-brisbane#document-the-water-exposure",
-          label: "Review flood-damage safety, insurer, and sale steps",
+          label: "Flood-damaged car: safety, insurer and sale steps",
         },
       },
       {
@@ -497,7 +505,7 @@ export const services: ServicePage[] = [
           "A damaged car may need a winch, tilt tray, skates or other loading gear. Whether we can recover it depends on the access and whether the car can be handled safely. Before you book, tell us about loose panels, leaking fluids, missing wheels, tight clearance, police holds, workshop fees or storage conditions.",
       },
       {
-        heading: "Documents and Authority to Sell",
+        heading: "Papers and Your Right to Sell",
         content:
           "Have your photo ID, ownership papers, insurer letters, finance details and any written-off vehicle documents that apply. A storage yard or workshop may also need to release the car. Caraway gives you a receipt with our details. You do the seller and registration steps that apply in Queensland.",
       },
@@ -549,7 +557,7 @@ export const services: ServicePage[] = [
           "An unregistered car can't legally be driven to a buyer, so pickup matters. When Caraway buys, we load the car where it sits and towing is free. Rego status is one part of the price, along with condition and what's missing. It's the same quote we give for every cash for cars job in Brisbane.",
         supportLink: {
           href: "/",
-          label: "Read how Caraway's written offer and pickup work in Brisbane",
+          label: "See how cash for cars Brisbane works with Caraway",
         },
       },
       {
@@ -568,12 +576,12 @@ export const services: ServicePage[] = [
           "Have your photo ID and the best proof you have that links you to the car. Estate, company, deceased-owner, abandoned-car, finance and insurer situations can need more paperwork. We may say no, or wait, if we can't confirm who you are or who owns the car.",
       },
       {
-        heading: "Collection From Private Property",
+        heading: "Pickup From Private Property",
         content:
           "The car has to be somewhere we can legally and safely pick it up. Tell us about apartment parking, height limits, steep driveways, locked gates, soft ground, missing wheels or tight access. We book the truck once we know the car and the access.",
         supportLink: {
           href: "/blog/park-unregistered-car-street-qld#moving-an-unregistered-vehicle-check-the-exact-journey",
-          label: "Check Queensland movement rules for an unregistered vehicle",
+          label: "Queensland rules for moving an unregistered car",
         },
       },
       {
@@ -625,7 +633,7 @@ export const services: ServicePage[] = [
           "Paintless dent repair works well on light hail. Heavy damage across the roof and pillars can cost more to fix than an older car is worth. If you've kept the payout, or the insurer has released the car, selling it as it is to a cash for cars buyer in Brisbane is often simpler than repairing it. Photograph every panel in good light so the dents show.",
         supportLink: {
           href: "/",
-          label: "Get a written offer for your car, running or not",
+          label: "Cash for cars Brisbane: get an instant quote",
         },
       },
       {

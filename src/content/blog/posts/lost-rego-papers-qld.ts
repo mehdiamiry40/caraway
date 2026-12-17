@@ -42,7 +42,7 @@ export const post: RawBlogPostEntry = {
 
     "If the registration is still current but the car will never be driven again, check what [cancelling registration in QLD](/blog/how-to-cancel-car-rego-qld) requires, including the plate step, before the car leaves your property. Whatever paperwork you have, both parties should sign and keep a record of the sale that shows the date, the price, the make and model, the VIN or engine number, and both signatures.",
 
-    `A car with thin paperwork is not a hard sale. It is just a slower conversation. For an instant quote, send the registration number or VIN, the registration status and honest access details, or call **${BUSINESS.phoneDisplay}** and talk it through. The quote is free and there is no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane). You can read how Caraway handles [cash for cars across Brisbane](/cash-for-cars-brisbane) before you send anything.`,
+    `A car with thin paperwork is not a hard sale. It is just a slower conversation. For an instant quote, send the registration number or VIN, the registration status and honest access details, or call **${BUSINESS.phoneDisplay}** and talk it through. The quote is free and there is no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane). You can read how Caraway handles [cash for cars across Brisbane](/) before you send anything.`,
   ],
   faqs: [
     {

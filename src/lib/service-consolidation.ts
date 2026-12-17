@@ -24,9 +24,13 @@ export const RETIRED_SERVICE_DESTINATIONS = {
   // supports /sell-my-car-brisbane with the written-offer angle), which left
   // no Caraway page answering the query. The owner asked for one dedicated
   // page, so /cash-for-cars-brisbane is a live service again (see
-  // src/data/services.ts) and must not redirect. It is the only Caraway page
-  // that may lead with the phrase; the homepage and /sell-my-car-brisbane
-  // keep their own titles and headings.
+  // src/data/services.ts) and must not redirect.
+  //
+  // 17 December 2026: the owner made the homepage the lead page for "cash for
+  // cars Brisbane" (H1, title, description). /cash-for-cars-brisbane stays
+  // live as the detail page behind it ("Cash for Cars in Brisbane — What We
+  // Buy and How We Pay") and no longer leads with the exact phrase, so the
+  // two pages do not compete. Link text with the exact phrase points at "/".
 } as const;
 
 export type RetiredServiceSlug = keyof typeof RETIRED_SERVICE_DESTINATIONS;

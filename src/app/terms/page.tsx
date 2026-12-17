@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     url: "/terms",
     title: "Terms of Service | Caraway",
     description:
-      "Terms governing use of the Caraway website and our vehicle purchase and removal services in Queensland, Australia.",
+      "The terms for using the Caraway website and our cash for cars and car removal services in Queensland, Australia.",
     images: [
       {
         url: "/images/og-card.jpg",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Terms of Service | Caraway",
     description:
-      "Terms governing use of the Caraway website and our vehicle purchase and removal services in Queensland, Australia.",
+      "The terms for using the Caraway website and our cash for cars and car removal services in Queensland, Australia.",
     images: [{ url: "/images/og-card.jpg", alt: SHARED_PICKUP_IMAGE_ALT }],
   },
 };
@@ -58,7 +58,7 @@ export default function TermsPage() {
             url: canonical,
             name: "Terms of Service | Caraway",
             description:
-              "Terms governing use of the Caraway website and our vehicle purchase and removal services in Queensland, Australia.",
+              "The terms for using the Caraway website and our cash for cars and car removal services in Queensland, Australia.",
             inLanguage: "en-AU",
             dateModified: LEGAL_DATE_ISO.termsLastUpdated,
             publisher: { "@id": `${SITE_URL}/#organization` },

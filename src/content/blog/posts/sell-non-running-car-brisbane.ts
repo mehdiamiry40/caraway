@@ -39,7 +39,7 @@ export const post: RawBlogPostEntry = {
 
     "Be specific about the condition when you call. \"Won't start, cause unknown\" is more useful than a guess at the repair. Have your ID and any relevant vehicle records ready. If the car has been sitting on flat tyres or soft ground, say so before the truck is sent. Stored cars can develop seized brakes, wiring damage, moisture problems, or deteriorated tyres and interiors. If you put the decision off, recheck the car and take new photos.",
 
-    `For a non-running car in Brisbane, call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form) for an instant quote. Towing is free when Caraway buys your car, and you are paid in cash before pickup. Caraway confirms the receipt details with you first. It's one part of Caraway's [Brisbane cash for cars](/cash-for-cars-brisbane) service, which covers running, damaged and unregistered vehicles.`,
+    `For a non-running car in Brisbane, call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form) for an instant quote. Towing is free when Caraway buys your car, and you are paid in cash before pickup. Caraway confirms the receipt details with you first. It's one part of Caraway's [Brisbane cash for cars](/) service, which covers running, damaged and unregistered vehicles.`,
   ],
   date: "2026-06-14",
   updatedAt: "2026-08-07",

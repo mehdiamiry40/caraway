@@ -1,9 +1,9 @@
 export const faqCategories = [
   {
-    category: "Pricing & Payment",
+    category: "Price and payment",
     faqs: [
       {
-        question: "What affects the amount I may be offered?",
+        question: "What changes the price you offer for my car?",
         answer:
           "The make, model, year, condition, missing parts, who owns the car, where it is, and current demand for resale, parts or metal.",
       },
@@ -25,12 +25,12 @@ export const faqCategories = [
     ],
   },
   {
-    category: "Vehicle Requirements",
+    category: "Cars we buy",
     faqs: [
       {
-        question: "What types of vehicles do you buy?",
+        question: "What types of cars do you buy?",
         answer:
-          "Old, damaged, scrap, unregistered and non-running cars, plus utes, 4WDs, SUVs, vans, trucks and fleet vehicles. We can't buy every vehicle, so send us the details for an instant quote.",
+          "Old, damaged, scrap, unregistered and non-running cars, plus utes, 4WDs, SUVs, vans, trucks and fleet cars. We can't buy every car, so send us the details for an instant quote.",
       },
       {
         question: "Do I need a Roadworthy Certificate (RWC)?",
@@ -38,7 +38,7 @@ export const faqCategories = [
           "We quote on a car as it is, without a Safety Certificate. Queensland rules depend on rego status, the type of buyer and any exemption, so check current TMR guidance before you sell.",
       },
       {
-        question: "Do you buy unregistered vehicles?",
+        question: "Do you buy unregistered cars?",
         answer:
           "Yes. You must have the right to sell it and keep the sale record. Don't drive it on the road unregistered unless you have the permit and insurance that apply. We tow it away for you.",
       },
@@ -55,10 +55,10 @@ export const faqCategories = [
     ],
   },
   {
-    category: "Process & Logistics",
+    category: "How it works",
     faqs: [
       {
-        question: "How does the selling process work?",
+        question: "How does selling my car for cash work?",
         answer:
           "Send us the car's details for a free instant quote. If you accept, we put the price in writing and book a pickup time. Towing is free. We pay you cash before pickup and give you a receipt.",
       },
@@ -68,9 +68,9 @@ export const faqCategories = [
           "It depends on your suburb, the car and how easy it is to reach. We book a pickup time with you when you accept the offer.",
       },
       {
-        question: "Is towing free?",
+        question: "Do I pay for towing or car removal?",
         answer:
-          "Yes. Towing is free when we buy your car.",
+          "No. Towing is free when we buy your car, and nothing comes off your price for it.",
       },
       {
         question: "What paperwork do I need?",
@@ -85,7 +85,7 @@ export const faqCategories = [
     ],
   },
   {
-    category: "Service Area & Availability",
+    category: "Where we pick up",
     faqs: [
       {
         question: "Can I visit your office or drop my car off?",
@@ -93,7 +93,7 @@ export const faqCategories = [
           "Don't visit or deliver a car unless we've confirmed the appointment and the address with you first. We normally pick the car up from where it is.",
       },
       {
-        question: "Which Brisbane areas do you service?",
+        question: "Which Brisbane areas do you cover?",
         answer:
           "Greater Brisbane, including Logan, Ipswich, Moreton Bay and Redlands. Tell us your suburb when you ask for a quote and we confirm we can pick up there.",
       },

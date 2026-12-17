@@ -130,7 +130,7 @@ export function QuoteForm({ source = "quote_form" }: { source?: string }) {
                     We&apos;ll call you with your quote during business hours.
                   </p>
                   <Button onClick={() => resetMutation()} variant="outline" className="w-full sm:w-auto">
-                    Submit another vehicle
+                    Send another car
                   </Button>
                 </div>
               ) : (
@@ -368,7 +368,7 @@ export function QuoteForm({ source = "quote_form" }: { source?: string }) {
                       id={fieldIds.suburb}
                     />
                     <p className="mt-1.5 text-[0.8125rem] leading-snug text-muted-foreground sm:text-sm" id="quote-suburb-help">
-                      Where the car is right now. Availability is confirmed from the suburb, vehicle, and access details; we take the exact address once an offer is agreed.
+                      Where the car is right now. We check we can pick up there from the suburb, the car and the access. We ask for the exact address once you accept an offer.
                     </p>
                     {errors.suburb && (
                       <p id={`${fieldIds.suburb}-error`} className="flex items-start gap-1.5 text-destructive text-xs sm:text-sm mt-1.5 sm:mt-2 font-medium" role="alert">

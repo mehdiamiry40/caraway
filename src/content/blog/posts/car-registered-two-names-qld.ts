@@ -40,7 +40,7 @@ export const post: RawBlogPostEntry = {
 
     "Selling it unregistered is a different transaction: no registration transfer, and no safety certificate changing hands. It does not remove the other person's interest in the car. A buyer taking an unregistered vehicle will still want the people entitled to sell it to agree on the sale. Our guide to [the paperwork a Queensland seller needs](/blog/what-paperwork-to-sell-a-car-qld) sets out the registered and unregistered paths side by side.",
 
-    `Caraway quotes on unwanted, damaged, scrap and non-running cars in Brisbane. For a free, no-obligation instant quote, send the make, model, kilometres, registration status and who is named on the registration, or call **${BUSINESS.phoneDisplay}**. Caraway's offer comes with [free towing](/car-removal-brisbane). It's one part of Caraway's [Brisbane cash for cars](/cash-for-cars-brisbane) service, which covers running, damaged and unregistered vehicles.`,
+    `Caraway quotes on unwanted, damaged, scrap and non-running cars in Brisbane. For a free, no-obligation instant quote, send the make, model, kilometres, registration status and who is named on the registration, or call **${BUSINESS.phoneDisplay}**. Caraway's offer comes with [free towing](/car-removal-brisbane). It's one part of Caraway's [Brisbane cash for cars](/) service, which covers running, damaged and unregistered vehicles.`,
   ],
   faqs: [
     {

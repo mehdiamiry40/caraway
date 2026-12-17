@@ -40,7 +40,7 @@ export const post: RawBlogPostEntry = {
 
     "Not every import is worth reviving. Certificate work, a wait of months for parts and rust in the wrong places can arrive together. At that point the car is priced the way any end-of-life vehicle is: on identity, completeness, weight and where it is sitting. Selling it [for parts or dismantling](/blog/sell-car-for-parts-brisbane) is one route, and it still needs the same ownership evidence as selling a running car. An unusual identifier makes that more important, not less.",
 
-    `Caraway quotes on imported cars. Call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form) for an instant quote. Describe the import pathway, the VIN or chassis number stamped on the car and its current registration status, because all three change what can be offered and how the car can be picked up. You can read how Caraway handles [cash for cars across Brisbane](/cash-for-cars-brisbane) before you send anything.`,
+    `Caraway quotes on imported cars. Call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form) for an instant quote. Describe the import pathway, the VIN or chassis number stamped on the car and its current registration status, because all three change what can be offered and how the car can be picked up. You can read how Caraway handles [cash for cars across Brisbane](/) before you send anything.`,
   ],
   faqs: [
     {

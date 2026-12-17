@@ -22,11 +22,11 @@ export default function FAQPage() {
   return (
     <PageShell
       breadcrumbs={breadcrumbs}
-      title="Vehicle selling questions, answered."
+      title="Cash for cars questions, answered."
       subtitle={
         <p>
-          Straight answers about selling your car for cash in Brisbane — quotes, pickup, payment and Queensland paperwork. New here? Start with{" "}
-          <Link href="/cash-for-cars-brisbane">how cash for cars works in Brisbane</Link>, or{" "}
+          Straight answers about cash for cars and car removal in Brisbane — quotes, towing, payment and Queensland paperwork. New here? Start with{" "}
+          <Link href="/cash-for-cars-brisbane">what we buy and how we pay</Link>, or{" "}
           <Link href="/contact">contact us</Link>.
         </p>
       }

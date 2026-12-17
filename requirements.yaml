@@ -35,3 +35,9 @@ content_rules:
   - "State the offer plainly, in the owner's words: instant quote, free towing, cash payment before pickup"
   - "Write in short, everyday sentences; do not hedge the offer with conditions the owner has not asked for"
   - "Do not add promises the owner has not confirmed: no prices, no pickup or response times, no all-vehicles or all-areas claims"
+
+seo_rules:
+  - "One page leads each head term: the homepage leads 'cash for cars Brisbane', /car-removal-brisbane leads 'car removal Brisbane', /sell-my-car-brisbane leads 'sell my car Brisbane'"
+  - "/cash-for-cars-brisbane is the detail page behind the homepage; its title and heading say 'cash for cars in Brisbane', not the exact phrase"
+  - "Link text that contains a head term points only at the page that leads it"
+  - "Hub, location and guide titles may mention cash for cars or car removal but never use an exact head term"

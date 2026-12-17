@@ -20,9 +20,13 @@ const navLinks = [
  * Navigation shows only the five core services — the long-tail SEO pages
  * (model- and situation-specific) stay reachable from /services and internal
  * links, but 18 near-identical dropdown entries was choice overload.
+ *
+ * "Cash for Cars" goes to the homepage, which leads the site for that
+ * phrase. The detail page (/cash-for-cars-brisbane) is linked from the
+ * homepage, the services hub and the footer.
  */
 const coreServiceLinks = [
-  { label: "Cash for Cars", href: "/cash-for-cars-brisbane" },
+  { label: "Cash for Cars", href: "/" },
   { label: "Car Removal", href: "/car-removal-brisbane" },
   { label: "Sell My Car", href: "/sell-my-car-brisbane" },
   { label: "Scrap Car Removal", href: "/scrap-car-removal-brisbane" },

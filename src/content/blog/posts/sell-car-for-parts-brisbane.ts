@@ -42,7 +42,7 @@ export const post: RawBlogPostEntry = {
 
     `Queensland Government says a vehicle sold for parts must be deregistered before it is sold. If the vehicle is currently registered, make sure the [registration cancellation](/blog/how-to-cancel-car-rego-qld) and the plate-surrender, retention or declaration step that applies are done before you complete the sale or hand over the vehicle. Then both parties should sign and keep an unregistered-sale record with both signatures, the VIN, chassis or engine number, the make and model, and the sale date. Moving the deregistered shell on a road is a separate question. It needs a lawful permit and CTP where eligible, or towing if it is unsafe to drive.`,
 
-    `Caraway quotes on complete and partly dismantled cars in Greater Brisbane. Tell us every part that is missing, and show where the car sits and how a truck can reach it. Call **${BUSINESS.phoneDisplay}** or send the details for an instant quote before you remove more parts. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
+    `Caraway quotes on complete and partly dismantled cars in Greater Brisbane. Tell us every part that is missing, and show where the car sits and how a truck can reach it. Call **${BUSINESS.phoneDisplay}** or send the details for an instant quote before you remove more parts. New to selling this way? Here's how [cash for cars in Brisbane](/) works with Caraway, from quote to pickup.`,
   ],
   faqs: [
     {

@@ -39,7 +39,7 @@ export const post: RawBlogPostEntry = {
 
     `Scrap and non-running cars have one extra problem. A dead battery means no touchscreen, and no touchscreen means no factory reset. A jump pack for a few minutes is usually enough to power the head unit long enough to wipe it. If that isn't practical, as with a flooded car, a burnt-out loom or a car that hasn't turned over since 2019, take the SD cards and papers and re-code the garage opener instead. Infotainment units do get pulled out of wrecked cars and resold, so run the reset whenever the car will still power up.`,
 
-    `Caraway quotes on unwanted, damaged and non-running cars in Brisbane. Towing is free when Caraway buys your car, and you are paid in cash before pickup. See [car removal in Brisbane](/car-removal-brisbane) for how it works. Finish deleting your personal data before the pickup time booked with you. Call **${BUSINESS.phoneDisplay}** or ask online for a free, no-obligation instant quote. You can read how Caraway handles [cash for cars across Brisbane](/cash-for-cars-brisbane) before you send anything.`,
+    `Caraway quotes on unwanted, damaged and non-running cars in Brisbane. Towing is free when Caraway buys your car, and you are paid in cash before pickup. See [car removal in Brisbane](/car-removal-brisbane) for how it works. Finish deleting your personal data before the pickup time booked with you. Call **${BUSINESS.phoneDisplay}** or ask online for a free, no-obligation instant quote. You can read how Caraway handles [cash for cars across Brisbane](/) before you send anything.`,
   ],
   faqs: [
     {

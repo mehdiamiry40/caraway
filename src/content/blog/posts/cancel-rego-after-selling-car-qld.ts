@@ -31,7 +31,7 @@ export const post: RawBlogPostEntry = {
 
     "If the car is already unregistered, there is no active registration to cancel, but you and the buyer should both keep the signed unregistered-sale record. Queensland says a vehicle sold for parts must be deregistered before sale. If the car is registered and you are selling it for parts, make sure the registration is cancelled. Complete the plate-surrender, retention or declaration step that applies before you finish the sale or hand over the car.",
 
-    "Caraway quotes on unwanted, damaged, scrap, unregistered and non-running cars in Brisbane. If you use [cash for cars in Brisbane](/cash-for-cars-brisbane), confirm who the buyer is and what kind of sale it is before pickup. Keep your own receipt and the official confirmation.",
+    "Caraway quotes on unwanted, damaged, scrap, unregistered and non-running cars in Brisbane. If you use [cash for cars in Brisbane](/), confirm who the buyer is and what kind of sale it is before pickup. Keep your own receipt and the official confirmation.",
 
     "## What to do with number plates",
 

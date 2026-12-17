@@ -39,7 +39,7 @@ export const post: RawBlogPostEntry = {
 
     "No online article can tell you what one particular car is worth. Use this one to get the facts ready, then compare each selling option on likely return after costs, time, paperwork, pickup terms and certainty. A direct-buyer quote is one option. It is not a guarantee that it will beat a private sale or trade-in. Our page on [how selling your car to Caraway in Brisbane works](/sell-my-car-brisbane) explains what that quote is based on.",
 
-    `Call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form) for an instant quote. You get the price in writing before pickup is booked. Caraway's offer comes with free towing and cash payment before pickup, and the receipt details are confirmed before pickup. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
+    `Call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form) for an instant quote. You get the price in writing before pickup is booked. Caraway's offer comes with free towing and cash payment before pickup, and the receipt details are confirmed before pickup. New to selling this way? Here's how [cash for cars in Brisbane](/) works with Caraway, from quote to pickup.`,
   ],
   faqs: [
     {

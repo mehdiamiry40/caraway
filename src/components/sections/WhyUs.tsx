@@ -21,12 +21,12 @@ const reasons = [
 const routes = [
   {
     blurb: "Sell your car straight to a Brisbane buyer",
-    label: "Sell My Car",
+    label: "Sell My Car Brisbane",
     href: "/sell-my-car-brisbane",
   },
   {
     blurb: "We tow your car away for free, running or not",
-    label: "Car Removal",
+    label: "Car Removal Brisbane",
     href: "/car-removal-brisbane",
   },
 ];

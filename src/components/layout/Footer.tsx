@@ -7,12 +7,12 @@ import { Logo } from "@/components/layout/Logo";
 
 const serviceLinks = [
   { label: "All Services", href: "/services" },
-  { label: "Written Offer & Pickup", href: "/" },
-  { label: "Cash for Cars Brisbane", href: "/cash-for-cars-brisbane" },
+  { label: "Cash for Cars Brisbane", href: "/" },
   { label: "Car Removal Brisbane", href: "/car-removal-brisbane" },
   { label: "Sell My Car Brisbane", href: "/sell-my-car-brisbane" },
   { label: "Scrap Car Removal", href: "/scrap-car-removal-brisbane" },
   { label: "Damaged Cars", href: "/damaged-cars-brisbane" },
+  { label: "What We Buy & How We Pay", href: "/cash-for-cars-brisbane" },
 ];
 
 const locationLinks = [
@@ -62,7 +62,7 @@ export function Footer() {
           <div className="sm:col-span-2 md:col-span-3 lg:col-span-4">
             <Logo tone="dark" />
             <p className="mt-4 max-w-sm text-base leading-relaxed text-on-dark-hi">
-              Brisbane cash for cars. Instant quote, free towing, and cash payment before pickup.
+              Cash for cars and car removal in Brisbane. Instant quote, free towing and cash payment before pickup.
             </p>
 
             <TrackedPhoneLink

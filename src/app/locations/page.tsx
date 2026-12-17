@@ -16,17 +16,17 @@ const breadcrumbs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Greater Brisbane Vehicle Pickup Areas",
+  title: "Cash for Cars & Car Removal Areas in Brisbane",
   description:
-    "See where Caraway picks up cars across Greater Brisbane. Free towing when we buy your car. We check your address before we book a pickup.",
+    "See the Brisbane suburbs where Caraway pays cash for cars and tows them away for free. We check your address before we book a pickup.",
   alternates: { canonical: `${SITE_URL}/locations` },
   openGraph: {
     ...OPEN_GRAPH_DEFAULTS,
     type: "website",
     url: `${SITE_URL}/locations`,
-    title: "Greater Brisbane Vehicle Pickup Areas | Caraway",
+    title: "Cash for Cars & Car Removal Areas in Brisbane | Caraway",
     description:
-      "See where Caraway picks up cars across Greater Brisbane, with free towing when we buy your car.",
+      "See the Brisbane suburbs where Caraway pays cash for cars, with free towing when we buy your car.",
     images: [
       {
         url: "/images/og-card.jpg",
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Greater Brisbane Vehicle Pickup Areas | Caraway",
+    title: "Cash for Cars & Car Removal Areas in Brisbane | Caraway",
     description:
-      "See where Caraway picks up cars across Greater Brisbane, with free towing when we buy your car.",
+      "See the Brisbane suburbs where Caraway pays cash for cars, with free towing when we buy your car.",
     images: [{ url: "/images/og-card.jpg", alt: SHARED_PICKUP_IMAGE_ALT }],
   },
 };
@@ -52,9 +52,9 @@ export const locationsStructuredData = [
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Caraway Greater Brisbane vehicle pickup areas",
+    name: "Caraway cash for cars and car removal areas in Greater Brisbane",
     description:
-      "A regional guide to Caraway vehicle pickup coverage across Greater Brisbane.",
+      "A guide to where Caraway buys and picks up cars across Greater Brisbane.",
     url: canonical,
     isPartOf: { "@id": `${SITE_URL}/#website` },
     inLanguage: "en-AU",

@@ -12,7 +12,7 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Contact Caraway | Phone, Email and Quote Enquiries",
+    absolute: "Contact Caraway | Cash for Cars Quotes in Brisbane",
   },
   description: `Contact Caraway by phone, email or online form. Call ${BUSINESS.phoneDisplay} for an instant quote, or send your car's details online.`,
   alternates: { canonical: "/contact" },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     ...OPEN_GRAPH_DEFAULTS,
     type: "website",
     url: "/contact",
-    title: "Contact Caraway | Phone, Email and Quote Enquiries",
+    title: "Contact Caraway | Cash for Cars Quotes in Brisbane",
     description: `Contact Caraway by phone, email or online form. Call ${BUSINESS.phoneDisplay} for an instant quote, or send your car's details online.`,
     images: [
       {
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Caraway | Phone, Email and Quote Enquiries",
+    title: "Contact Caraway | Cash for Cars Quotes in Brisbane",
     description: `Contact Caraway by phone, email or online form. Call ${BUSINESS.phoneDisplay} for an instant quote, or send your car's details online.`,
     images: [{ url: "/images/og-card.jpg", alt: SHARED_PICKUP_IMAGE_ALT }],
   },
@@ -54,7 +54,7 @@ export default function ContactPage() {
             "@type": "ContactPage",
             url: canonical,
             name: "Contact Caraway",
-            description: `Contact Caraway about a vehicle quote or pickup enquiry. Call ${BUSINESS.phoneDisplay} or fill out the online form.`,
+            description: `Contact Caraway about a cash for cars quote or a pickup. Call ${BUSINESS.phoneDisplay} or fill in the online form.`,
             mainEntity: { "@id": `${SITE_URL}/#organization` },
             isPartOf: { "@id": `${SITE_URL}/#website` },
             inLanguage: "en-AU",

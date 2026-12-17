@@ -42,7 +42,7 @@ export const post: RawBlogPostEntry = {
 
     "A rusty car still has value. It just gets priced differently. Buyers of cars like this look at what is still good apart from the shell: the engine and gearbox, wheels and tyres, glass, straight panels, and the weight of the body once it is stripped. [What affects a scrap car quote](/blog/how-much-is-scrap-car-worth-brisbane) explains where that value comes from. Describe the rust honestly when you ask for a price. Where it is, how far it has gone, whether the car still drives and steers, and whether it can be rolled or winched all matter more than the badge. A quote built on a vague description gets changed when the buyer sees the car.",
 
-    `Caraway quotes on unwanted, damaged, scrap and non-running cars in Brisbane, including [rusted and structurally tired cars](/damaged-cars-brisbane). For an instant quote, send the make, model, kilometres, registration status and honest access details, or call **${BUSINESS.phoneDisplay}**. The quote is free, with no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane). New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
+    `Caraway quotes on unwanted, damaged, scrap and non-running cars in Brisbane, including [rusted and structurally tired cars](/damaged-cars-brisbane). For an instant quote, send the make, model, kilometres, registration status and honest access details, or call **${BUSINESS.phoneDisplay}**. The quote is free, with no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane). New to selling this way? Here's how [cash for cars in Brisbane](/) works with Caraway, from quote to pickup.`,
   ],
   faqs: [
     {

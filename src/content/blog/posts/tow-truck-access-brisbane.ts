@@ -50,7 +50,7 @@ export const post: RawBlogPostEntry = {
 
     "Access also affects the cost when you are paying for a tow instead of selling the car, because a towing quote is built from equipment and time. [What a tow truck costs in Brisbane](/blog/tow-truck-cost-brisbane) covers that side, and the [pickup preparation checklist](/blog/preparing-your-car-for-pickup) covers belongings and records before the truck arrives.",
 
-    `For an instant quote on a car and its access, call **${BUSINESS.phoneDisplay}** or send a quote request. It is free, with no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane) and cash payment before pickup. We check the truck can reach the car before we send it. It's one part of Caraway's [Brisbane cash for cars](/cash-for-cars-brisbane) service, which covers running, damaged and unregistered vehicles.`,
+    `For an instant quote on a car and its access, call **${BUSINESS.phoneDisplay}** or send a quote request. It is free, with no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane) and cash payment before pickup. We check the truck can reach the car before we send it. It's one part of Caraway's [Brisbane cash for cars](/) service, which covers running, damaged and unregistered vehicles.`,
   ],
   faqs: [
     {
