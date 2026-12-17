@@ -12,7 +12,7 @@ export const post: RawBlogPostEntry = {
   content: [
     `A bike that hasn't turned over since last winter is usually worth more than the owner assumes and less than the classifieds imply. That gap is where the frustration starts when people try to sell a motorbike in Brisbane. Bikes don't price like cars, and the reason is simple: there's almost no metal in one. Whatever you're offered is being paid for the model, the parts and the condition — not the weight.`,
 
-    `Start with the scales, because the number surprises people. A Commodore heading to a yard has well over a tonne of steel behind its offer, and [what a scrap car is worth in Brisbane](/blog/how-much-is-scrap-car-worth-brisbane) is essentially a weight calculation. A mid-capacity road bike runs somewhere around 180 to 220 kilograms wet, and a good share of that is aluminium, plastic fairings and a fuel tank. Take it to a metal buyer and you're arguing over a rounding error. Take it to someone who wants the engine, the wheels and the loom, and it's a different conversation entirely.`,
+    `Start with the scales, because the number surprises people. A Commodore heading to a yard has well over a tonne of steel behind its offer, and [what a scrap car is worth in Brisbane](/blog/how-much-is-scrap-car-worth-brisbane) is mostly a weight calculation. A mid-capacity road bike runs somewhere around 180 to 220 kilograms wet, and a good share of that is aluminium, plastic fairings and a fuel tank. Take it to a metal buyer and you're arguing over a rounding error. Take it to someone who wants the engine, the wheels and the loom, and it's a different conversation entirely.`,
 
     `## What Actually Sets the Price`,
 
@@ -34,9 +34,9 @@ export const post: RawBlogPostEntry = {
 
     `Do the arithmetic before you commit to a rebuild. A bike that's sat three or four years typically wants two tyres, a chain and sprockets, a battery, fork seals and a full fluid change before it will pass an inspection, and on an older learner bike that bill can land above what the thing is worth running. Add twelve months of registration and CTP and the decision tends to make itself. [Repair or sell your car](/blog/repair-or-sell-your-car-brisbane) sets out the same calculation in more detail.`,
 
-    `If it's staying off the road, you can't legally ride an unregistered bike across town to a buyer — a borrowed ute and two tie-downs is one option. A buyer may instead agree to collect it, so ask about [car removal in Brisbane](/car-removal-brisbane) and [unregistered vehicle buyers](/unregistered-cars-brisbane) before moving the bike under its own power.`,
+    `If it's staying off the road, you can't legally ride an unregistered bike across town to a buyer — a borrowed ute and two tie-downs is one option. A buyer may agree to pick it up instead, so ask about [car removal in Brisbane](/car-removal-brisbane) and [unregistered vehicle buyers](/unregistered-cars-brisbane) before you move the bike under its own power.`,
 
-    `Caraway can assess a motorcycle from its make, model, condition, location, and access details. Call **${BUSINESS.phoneDisplay}** or send through those details for a free, no-obligation quote. If Caraway buys it, pickup is included when the supplied bike and access details match; collection timing and payment are confirmed for that job before you decide whether to sell or spend another season getting it started. You can read how Caraway handles [cash for cars across Brisbane](/cash-for-cars-brisbane) before you send anything.`,
+    `Caraway quotes on motorbikes. Call **${BUSINESS.phoneDisplay}** or send the make, model, condition, location and access details for an instant quote. It is free, with no obligation. Towing is free when Caraway buys your bike, and you are paid in cash before pickup. You know all of that before you decide whether to sell or spend another season getting it started. You can read how Caraway handles [cash for cars across Brisbane](/cash-for-cars-brisbane) before you send anything.`,
   ],
   faqs: [
     {
@@ -52,7 +52,7 @@ export const post: RawBlogPostEntry = {
     {
       question: "Can I sell a motorbike that doesn't run or isn't registered?",
       answer:
-        "Yes. Neither stops a sale — it only stops you riding it to the buyer, since an unregistered bike can't legally be ridden on the road. A buyer who collects brings a ute or trailer, so the bike is loaded where it sits.",
+        "Yes. Neither stops a sale — it only stops you riding it to the buyer, since an unregistered bike can't legally be ridden on the road. A buyer who picks it up brings a ute or trailer, so the bike is loaded where it sits.",
     },
     {
       question: "How long do I have to transfer the registration after selling?",

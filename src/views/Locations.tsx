@@ -68,7 +68,7 @@ export default function Locations() {
         <p>
           Find your area, or{" "}
           <Link href="/#quote-form">request a quote</Link>.
-          Pickup is included when Caraway buys.
+          Free towing when we buy your car.
         </p>
       }
     >
@@ -111,7 +111,7 @@ export default function Locations() {
         <div className="on-band mt-12 rounded-md bg-primary px-6 py-8 text-center text-on-dark-hi sm:px-8">
           <h2 className="type-h2 text-on-dark-hi">Still not sure?</h2>
           <p className="mt-2 text-lg text-on-dark-hi">
-            Send the exact address. We'll confirm coverage.
+            Send us the address and we'll tell you if we pick up there.
           </p>
           <div className="mt-5 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link

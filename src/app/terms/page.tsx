@@ -12,7 +12,7 @@ import {
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "Read the terms governing Caraway vehicle quotes, purchases, collection arrangements, payment, seller responsibilities, and website use in Queensland.",
+    "Caraway's terms for quotes, buying your car, pickup, payment, your responsibilities as the seller, and using this website in Queensland.",
   alternates: { canonical: "/terms" },
   openGraph: {
     ...OPEN_GRAPH_DEFAULTS,

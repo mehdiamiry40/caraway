@@ -31,7 +31,7 @@ const CATEGORY_SEO: Record<
     title: "Caraway Blog: Guides",
     heading: "Guides articles",
     description:
-      "Browse the Guides archive for articles on Queensland paperwork, ownership, registration, condition, safety, and Brisbane collection planning.",
+      "Browse the Guides archive for articles on Queensland paperwork, ownership, registration, condition, safety, and planning a pickup in Brisbane.",
   },
   insights: {
     title: "Caraway Blog: Insights",
@@ -52,7 +52,7 @@ function categorySeo(category: string, label: string) {
     CATEGORY_SEO[category] ?? {
       title: `Caraway Blog: ${label}`,
       heading: `${label} articles`,
-      description: `Browse Caraway's ${label.toLowerCase()} about Queensland vehicle selling and Brisbane collection planning.`,
+      description: `Browse Caraway's ${label.toLowerCase()} about selling a car in Queensland and planning a pickup in Brisbane.`,
     }
   );
 }

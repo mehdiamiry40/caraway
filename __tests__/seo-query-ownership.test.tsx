@@ -199,7 +199,7 @@ describe("primary SEO query ownership", () => {
     const webPageName = String(webPage?.name ?? "");
 
     expect(title).toBe(
-      "Written Offer to Sell Your Car in Brisbane | Pickup Included | Caraway",
+      "Written Offer to Sell Your Car in Brisbane | Free Towing | Caraway",
     );
     expect(openGraphTitle).toBe(title);
     expect(twitterTitle).toBe(title);
@@ -230,10 +230,12 @@ describe("primary SEO query ownership", () => {
       expect(value).not.toMatch(CASH_QUERY);
     }
 
-    // The description carries the remaining on-site differentiators.
-    expect(description).toMatch(/human-reviewed written offer/i);
+    // The description carries the offer in the owner's words.
+    expect(description).toMatch(/written offer/i);
     expect(description).toMatch(/running or not/i);
-    expect(description).toMatch(/pickup is included when we buy/i);
+    expect(description).toMatch(/instant quote/i);
+    expect(description).toMatch(/free towing/i);
+    expect(description).toMatch(/cash payment before pickup/i);
     expect(description).toContain(BUSINESS.phoneDisplay);
     expect(description.length).toBeLessThanOrEqual(160);
     expect(homeMetadata.keywords).toBeUndefined();
@@ -274,10 +276,10 @@ describe("primary SEO query ownership", () => {
       rootMetadata.title as { template: string }
     ).template.replace("%s", service.title);
     expect(service.title).toBe(
-      "Cash for Cars Brisbane | Written Offer & Pickup",
+      "Cash for Cars Brisbane | Quote & Free Towing",
     );
     expect(renderedTitle).toBe(
-      "Cash for Cars Brisbane | Written Offer & Pickup | Caraway",
+      "Cash for Cars Brisbane | Quote & Free Towing | Caraway",
     );
     expect(renderedTitle.length).toBeLessThanOrEqual(60);
     expect(service.h1).toMatch(/^Cash for Cars Brisbane\b/);
@@ -347,7 +349,7 @@ describe("primary SEO query ownership", () => {
     expect(service).toBeDefined();
     // The root layout's title template appends " | Caraway".
     expect(service?.title).toBe(
-      "Sell My Car Brisbane | Direct Vehicle-Buyer Quote",
+      "Sell My Car Brisbane | Instant Quote, Free Towing",
     );
     expect(service?.h1).toMatch(/^Sell My Car Brisbane\b/);
     expect(metadata.title).toBe(service?.title);
@@ -566,7 +568,7 @@ describe("primary SEO query ownership", () => {
       "[cash-for-cars buyer in Brisbane](/cash-for-cars-brisbane)",
     );
     expect(post.content.join(" ")).toContain(
-      "[included-pickup terms](/car-removal-brisbane)",
+      "[free towing](/car-removal-brisbane)",
     );
     expect(post.relatedServices).toEqual(
       expect.arrayContaining([
@@ -678,9 +680,7 @@ describe("primary SEO query ownership", () => {
     expect(service?.metaDescription).toMatch(
       /^Unregistered car removal Brisbane\b/,
     );
-    expect(service?.metaDescription).toMatch(
-      /pickup is included when caraway buys/i,
-    );
+    expect(service?.metaDescription).toMatch(/free towing/i);
     expect(service?.metaDescription.length).toBeLessThanOrEqual(155);
     expect(metadata.title).toBe(service?.title);
     expect(metadata.description).toBe(service?.metaDescription);
@@ -726,7 +726,7 @@ describe("primary SEO query ownership", () => {
       params: Promise.resolve({ slug: "scrap-car-removal-brisbane" }),
     });
     const collectionSection = service?.sections.find(
-      ({ heading }) => heading === "Purchase and Collection Are Separate Checks",
+      ({ heading }) => heading === "Buying the Car and Picking It Up",
     );
 
     expect(service).toBeDefined();
@@ -763,7 +763,7 @@ describe("primary SEO query ownership", () => {
     );
     expect(collectionSection?.supportLink).toEqual({
       href: "/car-removal-brisbane",
-      label: "See Brisbane collection and access details",
+      label: "See Brisbane pickup and access details",
     });
     expect(service?.relatedServices).toContain("car-removal-brisbane");
     expectHonestOwnershipDates(service!);

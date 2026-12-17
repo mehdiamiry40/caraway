@@ -191,7 +191,7 @@ export default function ServicePageTemplate({
               <h2 id="service-sidebar-heading" className="sr-only">
                 Service details and related resources
               </h2>
-              <PromiseList title="What Caraway confirms" />
+              <PromiseList title="What you get" />
 
               <SidebarPanel title="Registered Brisbane business">
                 <p className="mt-1.5 text-[0.9375rem] text-muted-foreground">

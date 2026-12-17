@@ -46,16 +46,16 @@ export const services: ServicePage[] = [
     serviceType: "Vehicle purchase and collection service",
     updatedAt: "2026-10-18",
     reviewedAt: "2026-08-07",
-    title: "Car Removal Brisbane | Pickup Included When We Buy",
-    metaDescription: `Car removal Brisbane for unwanted, damaged and non-running cars. Get a written offer first; pickup is included when Caraway buys. Call ${BUSINESS.phoneDisplay}.`,
-    h1: "Car Removal Brisbane — Pickup Included When We Buy",
+    title: "Car Removal Brisbane | Free Towing & Instant Quote",
+    metaDescription: `Car removal Brisbane for unwanted, damaged and non-running cars. Instant quote, free towing and cash payment before pickup. Call ${BUSINESS.phoneDisplay}.`,
+    h1: "Car Removal Brisbane — Free Towing",
     intro:
-      "Need an unwanted, damaged or non-running car gone? Caraway buys and removes vehicles across Greater Brisbane, and pickup is included whenever we buy. Send the car's details and location, get a written offer, and we confirm the right truck and a collection window before anyone is dispatched.",
+      "Need an unwanted, damaged or non-running car gone? Caraway buys cars across Greater Brisbane and tows them away for free. Tell us about the car and where it is, get an instant quote, and we book a pickup time with you. You are paid in cash before pickup.",
     sections: [
       {
         heading: "Car Removal That Pays You",
         content:
-          "Car removal is how most of our cash for cars jobs in Brisbane end: we assess the vehicle, agree a price, then collect it. You aren't paying a tow operator to take the car away \u2014 when Caraway buys, the removal is part of the deal and the payment arrangement is confirmed before the truck arrives.",
+          "You don't pay anyone to take the car away. We buy it. You get an instant quote and the price in writing. Then we tow the car for free and pay you cash before pickup. Most of our cash for cars jobs in Brisbane end this way.",
         supportLink: {
           href: "/",
           label: "How Caraway's written offer and pickup work in Brisbane",
@@ -64,25 +64,25 @@ export const services: ServicePage[] = [
       {
         heading: "How Brisbane Car Removal Works",
         content:
-          "Share the make, model, year, condition, suburb, and access details. We will assess whether we can buy the vehicle and confirm an offer, a collection window, and the equipment required. At pickup, the operator checks the vehicle against the description, confirms the agreed payment arrangement before loading, and provides a signed receipt and buyer details.",
+          "Tell us the make, model, year, condition and suburb, and how a truck can reach the car. You get an instant quote, then the price in writing. We book a pickup time with you and bring the right truck. At pickup the driver checks the car is as you described, pays you cash, then loads it. You get a signed receipt with our details.",
         supportLink: {
           href: "/blog/tow-truck-cost-brisbane#when-a-vehicle-sale-can-include-pickup",
           label: "Understand purchase pickup versus general towing",
         },
       },
       {
-        heading: "What Included Pickup Means",
+        heading: "What Free Towing Means",
         content:
-          "There is no separate towing deduction when Caraway buys the vehicle and the car and access match the supplied details. This is a vehicle-purchase service, not a general towing service. If we cannot buy the vehicle or safely arrange collection, we will tell you before a pickup is booked.",
+          "When Caraway buys your car, towing is free. Nothing comes off the price for it. We are a car buyer, not a general towing service, so we only tow cars we buy. If we can't buy the car or can't reach it safely, we tell you before a pickup is booked.",
         supportLink: {
           href: "/blog/how-to-get-the-best-cash-for-cars-price-brisbane#compare-three-vehicle-buyer-quotes",
           label: "Compare pickup costs and effective net offers",
         },
       },
       {
-        heading: "Non-Running and Difficult-to-Move Cars",
+        heading: "Cars That Don't Run or Are Hard to Move",
         content:
-          "Tell us whether the vehicle starts, rolls, steers, brakes, and has all wheels and keys. Also disclose seized brakes, flat or missing tyres, locked steering, loose parts, fire damage, or severe structural damage. Suitable loading equipment may be arranged after the condition and access are reviewed, but not every vehicle can be recovered from every position.",
+          "Tell us if the car starts, rolls, steers and brakes, and if it has all its wheels and keys. Also tell us about seized brakes, flat or missing tyres, locked steering, loose parts, fire damage or bad structural damage. We choose the truck and loading gear from what you tell us. Some cars can't be reached where they sit, so send photos.",
         supportLink: {
           href: "/unregistered-cars-brisbane",
           label: "Review unregistered-vehicle quote, document, and pickup requirements",
@@ -91,19 +91,19 @@ export const services: ServicePage[] = [
       {
         heading: "Access Details to Confirm Before Booking",
         content:
-          "Photos and measurements are useful for underground car parks, steep or narrow driveways, backyards, soft ground, locked compounds, height limits, and vehicles blocked by other objects. Clear a safe path where possible. Accurate access details protect the agreed quote and reduce the risk of a failed collection.",
+          "Photos and measurements help for underground car parks, steep or narrow driveways, backyards, soft ground, locked compounds, height limits and cars blocked in by other things. Clear a path if you can. Getting the access details right keeps your price the same and avoids a wasted trip.",
         checklistItems: [
-          "Whether the vehicle starts, rolls, steers, brakes, and has keys.",
-          "All wheels and tyres, including flat or missing tyres, seized brakes, and loose components.",
-          "The exact vehicle position and path to it, including gates, turns, parked vehicles, and obstacles.",
-          "Available width and height, driveway slope, ground surface, overhead clearance, and loading space.",
-          "Photos from the access point to the vehicle, plus measurements wherever clearance is limited.",
+          "Whether the car starts, rolls, steers and brakes, and whether you have the keys.",
+          "Wheels and tyres: any flat or missing tyres, seized brakes or loose parts.",
+          "Where the car is and the path to it: gates, turns, parked cars and anything in the way.",
+          "Width and height, driveway slope, ground surface, overhead clearance and room to load.",
+          "Photos from the street to the car, and measurements where space is tight.",
         ],
         image: {
           src: "/images/car-removal-brisbane-access-readiness-v1.jpg",
           alt: "Vehicle pickup-access diagram showing wheel and steering checks, gate width, height clearance, driveway slope and surface, turns, and obstacles",
           caption:
-            "Show the full path from the street to the vehicle so the operator can assess movement, clearance, surface, turns, and obstacles before booking.",
+            "Show the full path from the street to the car so we can check movement, clearance, surface, turns and obstacles before booking.",
           width: 1200,
           height: 630,
         },
@@ -115,16 +115,16 @@ export const services: ServicePage[] = [
       {
         heading: "Car Removal Coverage Around Brisbane",
         content:
-          "We assess pickups across Brisbane and surrounding parts of Logan, Ipswich, Redlands, and Moreton Bay. Scheduling depends on the suburb, vehicle condition, access, traffic, and operator availability. A collection window is confirmed before dispatch rather than assumed from a postcode alone.",
+          "We pick up across Brisbane and nearby parts of Logan, Ipswich, Redlands and Moreton Bay. We book the pickup time with you. It depends on your suburb, the car, the access and the traffic, so we agree it with you first and don't guess from a postcode.",
         supportLink: {
           href: "/how-it-works",
-          label: "See the complete assessment, collection, payment, and receipt process",
+          label: "See the full process: quote, pickup, payment and receipt",
         },
       },
       {
-        heading: "Paperwork and What Happens After Collection",
+        heading: "Paperwork and What Happens After Pickup",
         content:
-          "Bring current photo identification, all keys, and relevant registration, finance, insurer, estate, or ownership records. You remain responsible for the Queensland seller steps that apply. Depending on its condition and lawful status, a purchased vehicle may be resold, used for parts, or transferred to an appropriate downstream specialist.",
+          "Have your photo ID, all the keys, and any registration, finance, insurer, estate or ownership papers that apply. You still do the Queensland seller steps that apply to you. After we buy a car it may be resold, used for parts, or passed on to a specialist, depending on its condition and legal status.",
         supportLink: {
           href: "/blog/what-paperwork-to-sell-a-car-qld#at-a-glance-queensland-seller-paperwork-checklist",
           label: "Open the Queensland seller paperwork checklist",
@@ -135,27 +135,27 @@ export const services: ServicePage[] = [
       {
         question: "Is car removal free in Brisbane?",
         answer:
-          "Pickup is included when Caraway buys the vehicle and its condition and access match the details provided. We do not offer a universal free towing service for vehicles we do not buy.",
+          "Yes, when we buy your car. Towing is free and nothing comes off your price. We don't tow cars we aren't buying.",
       },
       {
         question: "Can you remove a car that does not run?",
         answer:
-          "We can assess non-running vehicles. Tell us whether the car rolls, steers, brakes, and has all wheels so the required loading method can be reviewed before booking.",
+          "Usually, yes. Tell us if the car rolls, steers and brakes and has all its wheels, so we bring the right truck.",
       },
       {
         question: "Can you collect from a garage or backyard?",
         answer:
-          "Possibly. Send photos and measurements showing clearance, slope, surface, turns, gates, and obstacles. Collection depends on safe operator and equipment access.",
+          "Often, yes. Send photos and measurements of the clearance, slope, ground, turns, gates and anything in the way. The truck needs safe access.",
       },
       {
         question: "What do I need at pickup?",
         answer:
-          "Have current photo ID, all keys you hold, and the relevant ownership, registration, finance, insurer, or estate documents. Remove personal belongings before the operator arrives.",
+          "Your photo ID, all the keys you have, and any ownership, registration, finance, insurer or estate papers that apply. Take your belongings out before the truck arrives.",
       },
       {
         question: "What is the quickest lawful way to get rid of an old car in Brisbane?",
         answer:
-          "There is no guaranteed quickest route. To reduce avoidable delay, have photo ID, keys, relevant ownership or registration records, condition photos, and accurate access details ready, then confirm the buyer identity, written sale terms, payment arrangement, and collection window before dispatch.",
+          "Have your photo ID, keys, ownership or registration papers, photos of the car and the access details ready. Then check who the buyer is and get the price in writing before you book a pickup. No one can promise the fastest way, but being ready avoids delays.",
       },
     ],
     relatedServices: [
@@ -169,16 +169,16 @@ export const services: ServicePage[] = [
     slug: "sell-my-car-brisbane",
     serviceType: "Vehicle buying service",
     updatedAt: "2026-10-18",
-    title: "Sell My Car Brisbane | Direct Vehicle-Buyer Quote",
-    metaDescription: `Sell your car in Brisbane to a direct buyer: one written offer, no listings or test drives, and pickup included when Caraway buys. Call ${BUSINESS.phoneDisplay}.`,
-    h1: "Sell My Car Brisbane — A Direct Buyer Option",
+    title: "Sell My Car Brisbane | Instant Quote, Free Towing",
+    metaDescription: `Sell your car in Brisbane straight to a buyer. Instant quote, free towing, cash payment before pickup. No listings or test drives. Call ${BUSINESS.phoneDisplay}.`,
+    h1: "Sell My Car Brisbane — Straight to a Buyer",
     intro:
-      "Selling your car in Brisbane doesn't have to mean weeks of listings, test drives and no-shows. Caraway is a direct buyer: send the details, get one written offer, compare it with your other options, and accept only if it suits you. Pickup is included when we buy.",
+      "Selling your car in Brisbane doesn't have to mean weeks of ads, test drives and no-shows. Caraway buys cars directly. Send the details, get an instant quote, and say yes only if it suits you. Towing is free and you are paid in cash before pickup.",
     sections: [
       {
         heading: "Selling for Cash Instead of Trading In",
         content:
-          "A dealer trade-in ties your car's price to buying another one from the same yard, which makes it hard to see what the old car was really worth. Selling to Caraway separates the two: you get a written figure for your car on its own, paid as agreed at pickup, and you're free to buy your next car anywhere. It's the same process behind our cash for cars Brisbane service.",
+          "A dealer trade-in ties your car's price to buying another car from the same yard, so it's hard to see what your old car was really worth. Selling to Caraway keeps the two apart. You get a price in writing for your car alone, cash before pickup, and you can buy your next car anywhere. It's the same process behind our cash for cars Brisbane service.",
         supportLink: {
           href: "/cash-for-cars-brisbane",
           label: "See how cash for cars works in Brisbane",
@@ -187,57 +187,57 @@ export const services: ServicePage[] = [
       {
         heading: "Direct Sale or Private Listing?",
         content:
-          "A private listing may suit an owner willing to prepare the vehicle, advertise, answer enquiries, arrange inspections, and negotiate with individual buyers. A direct sale may suit an owner who values a single buyer, an agreed collection plan, and fewer appointments. Compare the likely net return, time, paperwork, and certainty before choosing either route.",
+          "A private listing can suit you if you're happy to clean the car, write the ad, answer enquiries, host inspections and haggle. Selling direct can suit you if you want one buyer, one price and one pickup. Before you choose, compare the money you'd end up with, the time, the paperwork and how sure the sale is.",
       },
       {
         heading: "Details That Make a Quote More Accurate",
         content:
-          "Share the exact variant where known, year, kilometres, registration status, service history, mechanical condition, body damage, warning lights, modifications, missing components, and suburb. Recent photos of every side, the interior, odometer, and damaged areas reduce uncertainty. Disclose finance or insurer involvement before accepting an offer.",
+          "Tell us the exact variant if you know it, the year, kilometres, rego status, service history, mechanical condition, body damage, warning lights, modifications, missing parts and your suburb. Recent photos of each side, the interior, the odometer and any damage help. Tell us about any finance or insurer involvement before you accept an offer.",
         image: {
           src: "/images/cash-for-cars-quote-readiness-v1.jpg",
           alt: "Vehicle quote-readiness diagram showing front, rear and side photos, the interior and odometer, visible damage, and driveway access",
           caption:
-            "A complete set of current vehicle and access photos helps a buyer assess what is visible before confirming an individual quote.",
+            "A full set of current photos of the car and the access helps the buyer give you an accurate quote.",
           width: 1200,
           height: 630,
         },
       },
       {
-        heading: "Used Cars We Can Assess",
+        heading: "Used Cars We Quote On",
         content:
-          "Caraway considers many used sedans, hatchbacks, wagons, utes, SUVs, four-wheel drives, vans, and light commercial vehicles. Age or high kilometres do not automatically exclude a car, but the quote depends on condition, completeness, identity, ownership authority, access, and current demand. We do not claim to buy every vehicle.",
+          "Caraway quotes on used sedans, hatchbacks, wagons, utes, SUVs, four-wheel drives, vans and light commercial vehicles. Age or high kilometres don't rule a car out. The price depends on its condition, what's missing, the access and current demand. You need to show the car is yours to sell. We can't buy every car, and we tell you if we can't buy yours.",
       },
       {
         heading: "Offer, Inspection, and Pickup",
         content:
-          "The initial offer is based on the information provided. Before loading, the operator checks that the vehicle matches that description. If it does, the agreed offer stands; if a material difference is found, you can consider a revised offer and are not required to proceed. The payment arrangement is confirmed before collection.",
+          "The quote is based on what you tell us. Before loading, the driver checks the car matches. If it does, the price stands. If something important is different, we give you a new price and you can say no. You are paid in cash before the car is loaded.",
       },
       {
-        heading: "Selling a Registered or Financed Vehicle",
+        heading: "Selling a Registered or Financed Car",
         content:
-          "Registration, safety-certificate, finance, and insurer requirements vary with the vehicle and sale. Confirm the current Queensland rules that apply to you. Do not sell a financed vehicle or accept an insurer or lender settlement arrangement until the relevant authority and payout position are clear.",
+          "Rego, safety certificate, finance and insurer rules depend on the car and the sale. Check the current Queensland rules that apply to you. Don't sell a car with finance owing, or agree to a lender or insurer payout arrangement, until you know who has to approve the sale and how much is owed.",
       },
     ],
     faqs: [
       {
         question: "How do I sell my car to Caraway?",
         answer:
-          "Submit the make, model, year, kilometres, condition, suburb, and photos. We assess the information, make an offer where the vehicle is within scope, and confirm pickup and payment details if you accept.",
+          "Send the make, model, year, kilometres, condition, suburb and photos, or call us. You get an instant quote. If you accept, we book a pickup time, pay you cash before pickup and tow the car for free.",
       },
       {
         question: "Do I need a safety certificate?",
         answer:
-          "Requirements depend on registration status and sale type. Check current Queensland guidance for your circumstances before collection; Caraway does not replace that seller obligation.",
+          "It depends on the car's registration and the kind of sale. Check current Queensland guidance for your situation before pickup. That step is yours as the seller, and Caraway can't do it for you.",
       },
       {
         question: "Can I sell a car with finance owing?",
         answer:
-          "Only after the finance position and authority to sell are clarified. Obtain an up-to-date payout figure from the lender and discuss it before accepting an offer.",
+          "Only once the finance is sorted out and you have the right to sell. Get an up-to-date payout figure from your lender and tell us about it before you accept an offer.",
       },
       {
         question: "Can the offer change at pickup?",
         answer:
-          "The offer is based on the details supplied. It may change if the identity, condition, completeness, or access materially differs, but you can decline a revised offer.",
+          "Only if the car or the access is different from what you told us. If that happens, you can say no to the new price.",
       },
     ],
     relatedServices: [
@@ -253,21 +253,21 @@ export const services: ServicePage[] = [
     slug: "cash-for-cars-brisbane",
     serviceType: "Cash for cars vehicle buying service",
     updatedAt: "2026-12-08",
-    title: "Cash for Cars Brisbane | Written Offer & Pickup",
-    metaDescription: `Cash for cars Brisbane: tell us about your car, get a confirmed offer in writing, and pickup is included when Caraway buys. Call ${BUSINESS.phoneDisplay}.`,
-    h1: "Cash for Cars Brisbane — Written Offer, Pickup Included",
+    title: "Cash for Cars Brisbane | Quote & Free Towing",
+    metaDescription: `Cash for cars Brisbane: instant quote, free towing and cash payment before pickup. Tell us about your car and get the offer in writing. Call ${BUSINESS.phoneDisplay}.`,
+    h1: "Cash for Cars Brisbane — Instant Quote, Free Towing",
     intro:
-      "Want cash for a car in Brisbane without advertising it or haggling with strangers? Caraway buys cars directly from their owners across Greater Brisbane. You describe the car, a person reviews it and confirms an offer in writing, we come to you, and you are paid as agreed with a signed receipt.",
+      "Want cash for a car in Brisbane without advertising it or haggling with strangers? Caraway buys cars directly from their owners across Greater Brisbane. Tell us about the car and get an instant quote. We put the offer in writing, tow the car for free, and pay you cash before pickup, with a signed receipt.",
     sections: [
       {
         heading: "How Cash for Cars Works in Brisbane",
         content:
-          "A cash for cars sale has four steps, and nothing is booked until you have accepted a figure. You deal with one buyer from the first message to the receipt, so there are no listings to write and no test drives to host.",
+          "A cash for cars sale has four steps. Nothing is booked until you say yes to a price. You deal with one buyer from the first call to the receipt, so there are no ads to write and no test drives to host.",
         checklistItems: [
           "Tell us about your car: make, model, year, kilometres, condition and suburb, by form or phone.",
-          "Get a confirmed offer in writing, reviewed by a person, before any truck is booked.",
-          "We come to you: a collection window is agreed and the car is loaded where it sits.",
-          "Get paid as agreed, with a signed receipt and the buyer's details for your records.",
+          "Get an instant quote, then the offer in writing before any truck is booked.",
+          "We come to you at a pickup time booked with you. Towing is free.",
+          "Get paid in cash before pickup, with a signed receipt and our details for your records.",
         ],
         supportLink: {
           href: "/how-it-works",
@@ -277,16 +277,16 @@ export const services: ServicePage[] = [
       {
         heading: "Cars We Pay Cash For",
         content:
-          "Caraway assesses sedans, hatchbacks, wagons, utes, SUVs, four-wheel drives, vans and light commercial vehicles. The car can be running or not, registered or unregistered, damaged, old, or only fit for scrap. Condition changes the figure rather than whether the car is worth describing to us, so say plainly what works and what does not.",
+          "Caraway quotes on sedans, hatchbacks, wagons, utes, SUVs, four-wheel drives, vans and light commercial vehicles. The car can be running or not, registered or unregistered, damaged, old, or only fit for scrap. Condition changes the price. It doesn't stop us quoting, so tell us plainly what works and what doesn't.",
         supportLink: {
           href: "/scrap-car-removal-brisbane",
-          label: "How old, junk and end-of-life cars are assessed",
+          label: "How we price old, junk and end-of-life cars",
         },
       },
       {
         heading: "What Affects Your Cash Offer",
         content:
-          "The offer is built from the exact make, model and year, the kilometres, the mechanical and body condition, and whether the car is complete. Registration status, where the car is parked, how a truck can reach it, and current Brisbane demand for resale, parts and metal count as well. Missing parts, warning lights, accident, hail or flood damage and any finance owing should be mentioned at the start, because the written figure holds when the car matches what you told us.",
+          "The offer comes from the exact make, model and year, the kilometres, the mechanical and body condition, and whether the car is complete. Rego status, where the car is parked, how a truck can reach it, and current Brisbane demand for resale, parts and metal count too. Tell us at the start about missing parts, warning lights, accident, hail or flood damage and any finance owing. The written price holds when the car matches what you told us.",
         supportLink: {
           href: "/blog/how-much-is-my-car-worth-brisbane",
           label: "What moves a car's value in Brisbane",
@@ -295,7 +295,7 @@ export const services: ServicePage[] = [
       {
         heading: "How and When You Are Paid",
         content:
-          "The payment method and timing are agreed with you before the pickup is booked. Depending on the sale, payment is made in cash or by cleared bank transfer, and it is confirmed before the car leaves your property. At pickup the operator checks the car against its description. If it matches, the written offer stands; if something material is different, you can consider a revised offer or keep the car.",
+          "You are paid in cash before the car is loaded. If you'd rather a bank transfer, tell us when you accept the offer. At pickup the driver checks the car against what you told us. If it matches, the written offer stands. If something important is different, you can look at a new price or keep the car.",
         supportLink: {
           href: "/blog/how-to-avoid-cash-for-cars-scams-brisbane",
           label: "Payment, identity and receipt checks for any car buyer",
@@ -304,7 +304,7 @@ export const services: ServicePage[] = [
       {
         heading: "Brisbane Suburbs and Areas We Collect From",
         content:
-          "We collect across Greater Brisbane and nearby parts of Logan, Ipswich, Moreton Bay and the Redlands. That takes in the inner west around Toowong and Kenmore, the southside around Moorooka and Springwood, Redcliffe to the north, Capalaba to the east, and Logan and Beenleigh to the south. Pickup is included when Caraway buys, and the collection window is confirmed with you before a truck is sent.",
+          "We pick up across Greater Brisbane and nearby parts of Logan, Ipswich, Moreton Bay and the Redlands. That takes in the inner west around Toowong and Kenmore, the southside around Moorooka and Springwood, Redcliffe to the north, Capalaba to the east, and Logan and Beenleigh to the south. Towing is free, and we book the pickup time with you.",
         supportLink: {
           href: "/locations",
           label: "See every Brisbane area we cover",
@@ -313,7 +313,7 @@ export const services: ServicePage[] = [
       {
         heading: "Paperwork to Have Ready",
         content:
-          "Have current photo ID, every key you hold, and whatever shows the car is yours to sell: registration papers, a purchase receipt, or finance, insurer or estate documents where they apply. Take your belongings out and remove the car from any toll account before the truck arrives. You complete the Queensland seller steps that apply to your sale and keep the confirmation with your receipt.",
+          "Have your photo ID, every key you have, and something that shows the car is yours to sell: rego papers, a purchase receipt, or finance, insurer or estate papers if they apply. Take your belongings out and take the car off any toll account before the truck arrives. You do the Queensland seller steps that apply to your sale and keep the confirmation with your receipt.",
         supportLink: {
           href: "/blog/what-paperwork-to-sell-a-car-qld#at-a-glance-queensland-seller-paperwork-checklist",
           label: "Open the Queensland seller paperwork checklist",
@@ -324,27 +324,27 @@ export const services: ServicePage[] = [
       {
         question: "Do you pay cash when you pick up the car?",
         answer:
-          "The payment method and timing are agreed before pickup. Depending on the sale, payment is made in cash or by cleared bank transfer, and it is confirmed before the car leaves your property.",
+          "Yes. You are paid in cash before the car is loaded. If you'd rather a bank transfer, tell us when you accept the offer.",
       },
       {
         question: "Do I have to accept the offer?",
         answer:
-          "No. Asking for a quote is free and you are not obliged to accept it. Nothing is booked until you have agreed to the written offer and the pickup terms.",
+          "No. The quote is free and you don't have to accept it. Nothing is booked until you agree to the written offer.",
       },
       {
         question: "Will you buy a car that does not run or is not registered?",
         answer:
-          "We assess non-running and unregistered cars as well as registered, driving ones. Tell us whether the car starts, rolls, steers and brakes and where it is parked, so the right truck can be arranged.",
+          "We quote on cars that don't run and cars that aren't registered, as well as registered, driving ones. Tell us if the car starts, rolls, steers and brakes, and where it is parked, so we bring the right truck.",
       },
       {
-        question: "Is pickup included with a cash for cars offer?",
+        question: "Is towing free with a cash for cars offer?",
         answer:
-          "Pickup is included when Caraway buys the car and the vehicle and access match the details you gave us. The collection window is confirmed before a truck is sent.",
+          "Yes. Towing is free when Caraway buys your car. We book the pickup time with you.",
       },
       {
         question: "Can the cash offer change on pickup day?",
         answer:
-          "The written offer is based on the details you supply. It stands when the car matches them. If the car is materially different, you can consider a revised offer and you are free to decline it.",
+          "Only if the car is different from what you told us. If it matches, the written offer stands. If it doesn't, you can look at a new price and you are free to say no.",
       },
     ],
     relatedServices: [
@@ -369,75 +369,74 @@ export const services: ServicePage[] = [
     updatedAt: "2026-10-18",
     title: "Scrap Car Removal in Brisbane | Old & Junk Cars",
     metaDescription:
-      "Scrap car removal in Brisbane for old, junk, incomplete, and end-of-life vehicles. Request a vehicle-specific quote; pickup is included when Caraway buys.",
+      "Scrap car removal in Brisbane for old, junk, incomplete and end-of-life cars. Instant quote, free towing and cash payment before pickup.",
     h1: "Scrap Car Removal in Brisbane — Old & Junk Cars",
     intro:
-      "Old, junk or end-of-life car taking up the driveway? Caraway buys scrap cars across Greater Brisbane and collects them, with pickup included when we buy. The offer depends on the identifiable vehicle, what parts remain, its condition, location and access.",
+      "Old, junk or end-of-life car taking up the driveway? Caraway buys scrap cars across Greater Brisbane and tows them away for free. The price depends on the car, what parts are left on it, its condition and where it is.",
     sections: [
       {
         heading: "Scrap Cars Still Have Value",
         content:
-          "A car that will never drive again can still be worth something for its parts and metal. Scrap pricing is the low end of cash for cars in Brisbane, but it is rarely zero: a complete car with its catalytic converter, wheels and battery is worth more than a stripped shell. Tell us exactly what's left on it so the offer holds when the truck arrives.",
+          "A car that will never drive again can still be worth money for its parts and metal. Scrap prices are the low end of cash for cars in Brisbane, but they are rarely zero. A complete car with its catalytic converter, wheels and battery is worth more than a stripped shell. Tell us exactly what's left on it so the price holds when the truck arrives.",
         supportLink: {
           href: "/",
           label: "Compare scrap offers with a written offer from Caraway",
         },
       },
       {
-        heading: "When a Vehicle May Be at the End of Its Useful Life",
+        heading: "When a Car Is at the End of Its Life",
         content:
-          "An owner may consider a scrap-car sale when repair costs no longer make sense, the vehicle has major mechanical or structural damage, important parts are missing, or long storage has left it deteriorated. 'Old', 'junk', and 'scrap' describe overlapping conditions rather than fixed price categories. A vehicle can still have value, but that value cannot be determined from weight or age alone.",
+          "It may be time to scrap a car when repairs cost more than it's worth, it has major mechanical or structural damage, important parts are missing, or it has sat so long it has fallen apart. 'Old', 'junk' and 'scrap' mean much the same thing. They aren't price bands. The car can still be worth something, but you can't tell how much from its weight or age alone.",
       },
       {
-        heading: "How an End-of-Life Vehicle Is Assessed",
+        heading: "How We Price an End-of-Life Car",
         content:
-          "We consider the make, model, year, identity, completeness, body and drivetrain condition, location, access, and current demand for usable components or recoverable material. Photos of the full vehicle and missing or damaged areas are important. We do not publish generic dollar bands because two apparently similar wrecks can have very different value and recovery costs.",
+          "We look at the make, model and year, whether the car is complete, the body and drivetrain, where it is, how a truck can reach it, and current demand for its parts and metal. Photos of the whole car and of anything missing or damaged matter. We don't publish price lists, because two wrecks that look alike can be worth very different amounts.",
       },
       {
         heading: "Completeness: Missing Parts, Wheels, and Identification",
         content:
-          "Disclose a missing engine, transmission, catalytic converter, doors, wheels, keys, or identification plates before a quote is confirmed. Tell us whether the car rolls, steers, and brakes. Collection may require different equipment or may not be possible from the current position; photos and accurate access measurements help us decide before dispatch.",
+          "Tell us before you get a quote if the engine, gearbox, catalytic converter, doors, wheels, keys or ID plates are missing. Tell us if the car rolls, steers and brakes. Some cars need different gear to load, and some can't be reached where they sit. Photos and measurements let us work that out before we send a truck.",
       },
       {
-        heading: "Purchase and Collection Are Separate Checks",
+        heading: "Buying the Car and Picking It Up",
         content:
-          "We first assess whether Caraway can buy the identifiable vehicle and agree purchase terms. Collection feasibility is then checked from its condition, position, location, and safe operator and equipment access. Pickup is included when Caraway buys and the vehicle and access match the supplied description.",
+          "First we check we can buy the car and agree a price with you. Then we check the truck can reach it and load it safely. When we buy, towing is free.",
         supportLink: {
           href: "/car-removal-brisbane",
-          label: "See Brisbane collection and access details",
+          label: "See Brisbane pickup and access details",
         },
       },
       {
-        heading: "What May Happen to an End-of-Life Vehicle",
+        heading: "What Happens to an End-of-Life Car",
         content:
-          "The appropriate next step depends on the purchased vehicle's condition and lawful status. It may be resold, used for recoverable components, or transferred to an appropriate downstream dismantling or material-recovery specialist. Caraway does not promise a specific outcome before the vehicle has been assessed.",
+          "It depends on the car's condition and legal status. It may be resold, used for parts, or passed on to a specialist dismantler or metal recycler. We can't say which until we've seen the car.",
       },
       {
-        heading: "Identity, Authority, and Seller Records",
+        heading: "ID, Ownership and Your Records",
         content:
-          "Have current photo identification and any registration or ownership records available. Estate, abandoned-vehicle, finance, or insurer situations may require additional authority. We provide a signed receipt and buyer details, while you complete and retain proof of the Queensland seller steps that apply.",
+          "Have your photo ID and any rego or ownership papers ready. Estate, abandoned-car, finance and insurer situations can need extra paperwork. We give you a signed receipt with our details. You do the Queensland seller steps that apply and keep proof of them.",
       },
     ],
     faqs: [
       {
         question: "How much is a scrap car worth in Brisbane?",
         answer:
-          "Value depends on the identifiable vehicle, completeness, condition, location, access, and current parts or material demand. Accurate details and photos are needed for an individual quote.",
+          "It depends on the car, how complete it is, its condition, where it is and current demand for parts and metal. Send the details and photos for an instant quote.",
       },
       {
-        question: "Do you assess old and junk cars as well as scrap cars?",
+        question: "Do you buy old and junk cars as well as scrap cars?",
         answer:
-          "Yes. Those terms often describe the same selling need, so this page covers old, junk, incomplete, and end-of-life vehicles in one assessment process.",
+          "Yes. Those words usually mean the same thing, so old, junk, incomplete and end-of-life cars all get quoted the same way.",
       },
       {
         question: "Can you collect a car with no wheels or engine?",
         answer:
-          "Possibly, but the missing parts and access must be reviewed first. Send photos and explain how the vehicle is positioned so suitable equipment and feasibility can be assessed.",
+          "Often, yes. Send photos and tell us how the car is sitting, so we can check we have the right gear to load it.",
       },
       {
-        question: "Is pickup included?",
-        answer:
-          "Pickup is included when Caraway buys the vehicle and its condition and access match the information supplied.",
+        question: "Is towing free?",
+        answer: "Yes. Towing is free when Caraway buys your car.",
       },
     ],
     relatedServices: [
@@ -452,17 +451,17 @@ export const services: ServicePage[] = [
     serviceType: "Damaged vehicle buying service",
     updatedAt: "2026-08-11",
     reviewedAt: "2026-08-11",
-    title: "Cash for Flooded Cars in Brisbane | Vehicle Quotes",
+    title: "Cash for Flooded Cars in Brisbane | Instant Quote",
     metaDescription:
-      "Cash for flooded cars in Brisbane, plus accident, fire and write-off vehicles. Request a quote after checking ownership, insurance and written-off status.",
+      "Cash for flooded cars in Brisbane, plus accident, fire and write-off cars. Instant quote once ownership, insurance and write-off status are clear.",
     h1: "Sell a Damaged Car in Brisbane",
     intro:
-      "Accident, storm, flood or fire damage \u2014 or a mechanical failure that isn't worth fixing \u2014 doesn't stop a car from being sold. Caraway assesses damaged and written-off vehicles across Brisbane. The offer and collection plan depend on the damage, the vehicle's identity, your authority to sell, any insurer or finance interest, and safe access.",
+      "Accident, storm, flood or fire damage, or a breakdown that isn't worth fixing, doesn't stop a car from being sold. Caraway quotes on damaged and written-off cars across Brisbane. The price depends on the damage and the car. Before you sell, make sure the car is yours to sell and any insurer or finance company is sorted out.",
     sections: [
       {
         heading: "Damaged Doesn't Mean Worthless",
         content:
-          "Damaged vehicles are a large share of the cash for cars market in Brisbane because repair quotes often outrun the car's value. We price what the car is now \u2014 repairable, parts or scrap \u2014 rather than what it was before the damage. Clear photos of every damaged area, and a straight answer on whether it starts, rolls and steers, give you the most reliable offer.",
+          "Damaged cars are a big part of the cash for cars market in Brisbane, because repair quotes often come to more than the car is worth. We price the car as it is now: repairable, parts or scrap. Clear photos of every damaged area, and a straight answer on whether it starts, rolls and steers, get you the most accurate quote.",
         supportLink: {
           href: "/",
           label: "How Caraway prices cars for cash in Brisbane",
@@ -471,17 +470,17 @@ export const services: ServicePage[] = [
       {
         heading: "Damage Details to Share for a Quote",
         content:
-          "Provide photos of every side, the damaged area, interior, odometer, wheels, engine bay where safe, and the vehicle's current position. Tell us whether it starts, rolls, steers, brakes, leaks, has deployed airbags, or has loose and sharp components. Do not enter or move an unsafe vehicle merely to take photos.",
+          "Send photos of each side, the damage, the interior, the odometer, the wheels, the engine bay if it's safe, and where the car is sitting. Tell us if it starts, rolls, steers, brakes or leaks, if the airbags have gone off, and if there are loose or sharp parts. Don't get into or move an unsafe car just to take photos.",
       },
       {
         heading: "Accident Cars and Written-Off Vehicles",
         content:
-          "An insurer's total-loss or write-off decision affects who owns the salvage and what can lawfully happen next. Confirm whether the insurer has taken ownership, whether you retained the vehicle, and whether it has a written-off vehicle status before accepting another offer. Caraway does not provide insurance or registration advice and does not claim that a sale will beat an insurance outcome.",
+          "When an insurer writes a car off, that affects who owns the wreck and what can legally happen to it. Before you accept an offer from anyone else, check whether the insurer has taken ownership, whether you kept the car, and whether it has a written-off vehicle status. Caraway doesn't give insurance or registration advice, and we don't claim a sale will beat an insurance payout.",
       },
       {
         heading: "Flood, Fire, and Mechanical Damage",
         content:
-          "Floodwater, fire, electrical faults, engine or transmission failure, and long-term exposure can create hidden hazards and change the value substantially. Describe water level, fire area, contamination, missing parts, and any professional assessment you have. Do not start a flood- or fire-affected vehicle unless a qualified person has said it is safe.",
+          "Floodwater, fire, electrical faults, engine or gearbox failure and long exposure to the weather can hide hazards and change the price a lot. Tell us how high the water got, where the fire was, any contamination, what's missing, and any professional report you have. Don't start a flood or fire damaged car unless a qualified person has said it's safe.",
         supportLink: {
           href: "/blog/sell-flood-damaged-car-brisbane#document-the-water-exposure",
           label: "Review flood-damage safety, insurer, and sale steps",
@@ -490,39 +489,39 @@ export const services: ServicePage[] = [
       {
         heading: "How Damage Affects the Offer",
         content:
-          "We consider the vehicle's make, model, year, identity, completeness, pre-existing condition, damaged systems, location, access, and current demand. There is no dependable generic price for an accident or written-off car. The initial offer is based on the supplied facts and is checked against the vehicle before loading.",
+          "We look at the make, model and year, how complete the car is, what it was like before the damage, what's damaged, where it is, the access and current demand. There is no reliable standard price for an accident or written-off car. The quote is based on what you tell us, and the driver checks the car against it before loading.",
       },
       {
         heading: "Safe Recovery and Pickup",
         content:
-          "A damaged car may need a winch, tilt tray, skates, or other suitable loading equipment arranged through the assigned pickup operator. Recovery depends on access and whether the vehicle can be handled safely. Tell us about unstable panels, leaking fluids, missing wheels, restricted clearance, police holds, workshop fees, or storage conditions before booking.",
+          "A damaged car may need a winch, tilt tray, skates or other loading gear. Whether we can recover it depends on the access and whether the car can be handled safely. Before you book, tell us about loose panels, leaking fluids, missing wheels, tight clearance, police holds, workshop fees or storage conditions.",
       },
       {
         heading: "Documents and Authority to Sell",
         content:
-          "Have current photo ID, ownership records, insurer correspondence, finance information, and any written-off-vehicle documents that apply. Storage-yard or workshop releases may also be required. Caraway provides a receipt and buyer details; you remain responsible for the seller and registration steps that apply in Queensland.",
+          "Have your photo ID, ownership papers, insurer letters, finance details and any written-off vehicle documents that apply. A storage yard or workshop may also need to release the car. Caraway gives you a receipt with our details. You do the seller and registration steps that apply in Queensland.",
       },
     ],
     faqs: [
       {
         question: "Can I sell a car after an insurance write-off?",
         answer:
-          "Only if you still own it and have authority to sell. Confirm the insurer's settlement and salvage position, any finance interest, and the vehicle's written-off status before accepting an offer.",
+          "Only if you still own it and have the right to sell it. Check the insurer's settlement, who owns the wreck, any finance, and the car's written-off status before you accept an offer.",
       },
       {
-        question: "Do you assess cars that cannot be driven?",
+        question: "Do you buy cars that cannot be driven?",
         answer:
-          "Yes, subject to condition and safe access. Explain whether the car rolls, steers, brakes, leaks, or has unstable damage so the recovery requirements can be reviewed.",
+          "Usually, yes. It depends on the damage and safe access. Tell us if the car rolls, steers, brakes or leaks, and if any damage is unstable, so we bring the right gear.",
       },
       {
         question: "How is an accident-damaged car valued?",
         answer:
-          "The quote considers the vehicle, completeness, type and extent of damage, location, access, ownership status, and current demand. Photos and accurate disclosures are essential.",
+          "The quote looks at the car, how complete it is, the type and extent of the damage, where it is, the access, the ownership status and current demand. Photos and honest details matter.",
       },
       {
         question: "Should I accept a buyer's offer before my insurer decides?",
         answer:
-          "No. Clarify the insurer's decision, salvage ownership, and any finance obligations first so you know whether you are authorised to sell.",
+          "No. Wait for the insurer's decision, find out who owns the wreck, and sort out any finance first, so you know you can sell.",
       },
     ],
     relatedServices: [
@@ -539,39 +538,39 @@ export const services: ServicePage[] = [
     reviewedAt: "2026-11-30",
     title: "Unregistered Car Removal Brisbane | Quote",
     metaDescription:
-      "Unregistered car removal Brisbane with a vehicle-specific quote, ownership document check and pickup assessment. Pickup is included when Caraway buys.",
+      "Unregistered car removal Brisbane: instant quote, free towing and cash payment before pickup. Have your ID and proof the car is yours ready.",
     h1: "Unregistered Car Removal in Brisbane",
     intro:
-      "Expired or cancelled registration doesn't decide whether a car can be sold. Caraway assesses unregistered vehicles across Brisbane on the car itself, your authority to sell it, where it sits and how it can be collected \u2014 and pickup is included when we buy, so it never needs to be driven on the road.",
+      "Expired or cancelled rego doesn't stop a car from being sold. Caraway quotes on unregistered cars across Brisbane. The price depends on the car, and you need to show it's yours to sell. Towing is free when we buy, so the car never has to be driven on the road.",
     sections: [
       {
         heading: "No Rego, No Problem for the Offer",
         content:
-          "An unregistered car can't legally be driven to a buyer, which is why collection matters so much. When Caraway buys, the vehicle is loaded where it sits. Registration status is one input into the offer alongside condition and completeness \u2014 it's the same assessment we use for every cash for cars job in Brisbane.",
+          "An unregistered car can't legally be driven to a buyer, so pickup matters. When Caraway buys, we load the car where it sits and towing is free. Rego status is one part of the price, along with condition and what's missing. It's the same quote we give for every cash for cars job in Brisbane.",
         supportLink: {
           href: "/",
           label: "Read how Caraway's written offer and pickup work in Brisbane",
         },
       },
       {
-        heading: "Unregistered Vehicles We Can Assess",
+        heading: "Unregistered Cars We Quote On",
         content:
-          "We can consider vehicles with expired or cancelled Queensland registration, vehicles stored off-road, and some interstate-registration situations. The VIN or other identifiers must be available and you must have authority to sell. A missing number plate or registration label is not proof of ownership.",
+          "We quote on cars with expired or cancelled Queensland rego, cars stored off the road, and some cars with interstate rego. The VIN or other identifiers must be readable, and the car must be yours to sell. A missing number plate or rego label doesn't prove who owns the car.",
       },
       {
-        heading: "What to Provide With Your Quote Request",
+        heading: "What to Send for Your Quote",
         content:
-          "Share the make, model, year, VIN where requested, kilometres, condition, suburb, access, and whether the car starts, rolls, steers, and brakes. Explain why the registration ended and provide relevant registration or ownership records. Do not drive an unregistered vehicle on a public road to facilitate collection.",
+          "Send the make, model, year, the VIN if we ask for it, kilometres, condition, suburb and access, and tell us if the car starts, rolls, steers and brakes. Tell us why the rego ended and send any rego or ownership papers you have. Don't drive an unregistered car on a public road to get it picked up.",
       },
       {
-        heading: "Proof of Identity and Authority",
+        heading: "Proof of ID and Ownership",
         content:
-          "Have current photo identification and the best available proof linking you to the vehicle. Estate, company, deceased-owner, abandoned-vehicle, finance, or insurer situations can require additional documents or authority. We may decline or pause a purchase where identity or ownership cannot be established.",
+          "Have your photo ID and the best proof you have that links you to the car. Estate, company, deceased-owner, abandoned-car, finance and insurer situations can need more paperwork. We may say no, or wait, if we can't confirm who you are or who owns the car.",
       },
       {
         heading: "Collection From Private Property",
         content:
-          "The vehicle must be somewhere it can lawfully and safely be collected. Tell us about apartment parking, height limits, steep driveways, locked gates, soft ground, missing wheels, or restricted access. A suitable pickup operator may be arranged only after the car and access details are reviewed.",
+          "The car has to be somewhere we can legally and safely pick it up. Tell us about apartment parking, height limits, steep driveways, locked gates, soft ground, missing wheels or tight access. We book the truck once we know the car and the access.",
         supportLink: {
           href: "/blog/park-unregistered-car-street-qld#moving-an-unregistered-vehicle-check-the-exact-journey",
           label: "Check Queensland movement rules for an unregistered vehicle",
@@ -580,29 +579,28 @@ export const services: ServicePage[] = [
       {
         heading: "Queensland Seller Steps",
         content:
-          "The steps for transferring, cancelling, or documenting a sale vary with registration status and circumstances. Check current Queensland transport guidance for your vehicle and keep evidence of what you submit. Caraway provides a signed receipt and buyer details but does not complete your personal seller obligations for you.",
+          "The steps to transfer, cancel or record a sale depend on the rego status and your situation. Check current Queensland transport guidance for your car and keep proof of what you lodge. Caraway gives you a signed receipt with our details. We don't do your seller steps for you.",
       },
     ],
     faqs: [
       {
         question: "Can I sell a car with expired registration?",
         answer:
-          "Potentially. Caraway assesses the vehicle and your authority to sell it. Registration status, identity, ownership records, condition, and access all affect whether the purchase can proceed.",
+          "Usually, yes. Caraway quotes on the car, and you need to show it's yours to sell. Rego status, ownership papers, condition and access all affect the sale.",
       },
       {
         question: "Can I drive the unregistered car to meet the truck?",
         answer:
-          "Do not drive an unregistered vehicle on a public road unless you have confirmed lawful authority to do so. Describe its current position so collection access can be assessed instead.",
+          "Don't drive an unregistered car on a public road unless you have confirmed you're legally allowed to. Tell us where the car is so we can plan the pickup from there.",
       },
       {
         question: "What documents do I need?",
         answer:
-          "Current photo ID and records showing your connection and authority to sell are important. The exact documents depend on registration, finance, insurer, estate, or company circumstances.",
+          "Your photo ID, and papers that show the car is yours to sell. The exact papers depend on the rego, finance, insurer, estate or company situation.",
       },
       {
-        question: "Is pickup included for an unregistered car?",
-        answer:
-          "Pickup is included when Caraway buys the vehicle and the condition, location, and access match the information supplied.",
+        question: "Is towing free for an unregistered car?",
+        answer: "Yes. Towing is free when Caraway buys the car.",
       },
     ],
     relatedServices: [
@@ -615,16 +613,16 @@ export const services: ServicePage[] = [
     slug: "hail-damaged-cars-brisbane",
     serviceType: "Hail-damaged vehicle buying service",
     updatedAt: "2026-10-18",
-    title: "Hail Damaged Cars Brisbane | Vehicle Quote & Pickup",
-    metaDescription: `Sell a hail-damaged car in Brisbane after confirming insurer and ownership status. Request an individual quote from Caraway. Call ${BUSINESS.phoneDisplay}.`,
+    title: "Hail Damaged Cars Brisbane | Quote & Free Towing",
+    metaDescription: `Sell a hail-damaged car in Brisbane once your insurer and ownership are sorted. Instant quote and free towing from Caraway. Call ${BUSINESS.phoneDisplay}.`,
     h1: "Sell a Hail-Damaged Car in Brisbane",
     intro:
-      "Brisbane storms leave plenty of cars with dented roofs, bonnets and panels. Caraway assesses hail-damaged cars once the owner has settled any insurer, finance or salvage position. The offer depends on the vehicle, the extent of the damage, how it drives, written-off status, completeness, location and access.",
+      "Brisbane storms leave plenty of cars with dented roofs, bonnets and panels. Caraway quotes on hail-damaged cars once you've sorted out any insurer, finance or salvage question. The price depends on the car, how bad the damage is, how it drives, its written-off status, what's missing and where it is.",
     sections: [
       {
         heading: "When Repairing Hail Damage Doesn't Add Up",
         content:
-          "Paintless dent repair is excellent on lighter hail, but heavy damage across the roof and pillars can cost more than an older car is worth. If you've kept the payout or the insurer has released the car, selling it as-is to a cash for cars buyer in Brisbane is often simpler than repairing it. Photograph every panel in good light so the dents show clearly.",
+          "Paintless dent repair works well on light hail. Heavy damage across the roof and pillars can cost more to fix than an older car is worth. If you've kept the payout, or the insurer has released the car, selling it as it is to a cash for cars buyer in Brisbane is often simpler than repairing it. Photograph every panel in good light so the dents show.",
         supportLink: {
           href: "/",
           label: "Get a written offer for your car, running or not",
@@ -633,49 +631,49 @@ export const services: ServicePage[] = [
       {
         heading: "Document the Hail Damage Safely",
         content:
-          "Photograph the roof, bonnet, boot, pillars, glass, each side, interior, odometer, and any water entry. Note cracked glass, damaged lights, exposed edges, warning lights, or electrical problems. Avoid handling broken glass or moving a vehicle that is not safe to drive merely to obtain photos.",
+          "Photograph the roof, bonnet, boot, pillars, glass, each side, the interior, the odometer and any water that got in. Note cracked glass, broken lights, sharp edges, warning lights and electrical problems. Don't handle broken glass or move a car that isn't safe to drive just to get photos.",
       },
       {
         heading: "Confirm the Insurance Position First",
         content:
-          "If a claim is open, confirm whether the insurer will repair the car, declare it a total loss, take ownership of the salvage, or allow you to retain it. Also clarify any finance interest. Do not accept a separate sale until you know that you still own the vehicle and are authorised to transfer it.",
+          "If a claim is open, find out whether the insurer will repair the car, write it off, take the wreck, or let you keep it. Check any finance too. Don't agree to a separate sale until you know you still own the car and can sell it.",
       },
       {
-        heading: "How We Assess a Hail-Damaged Vehicle",
+        heading: "How We Price a Hail-Damaged Car",
         content:
-          "We consider the make, model, year, kilometres, pre-storm condition, number and severity of dents, glass and water damage, mechanical state, registration or written-off status, completeness, location, and current demand. Generic dent counts or online price bands cannot substitute for an individual assessment.",
+          "We look at the make, model, year, kilometres, what the car was like before the storm, how many dents there are and how deep, glass and water damage, how it runs, its rego or written-off status, what's missing, where it is and current demand. A dent count or an online price guide can't replace a quote on your car.",
       },
       {
         heading: "Running and Non-Running Hail-Damaged Cars",
         content:
-          "A vehicle may remain mechanically sound after cosmetic hail damage, or it may also have broken glass, water entry, discharged electronics, or unrelated faults. Tell us whether it starts, rolls, steers, and brakes, and whether temporary coverings or loose glass affect safe access.",
+          "A car can still run well after cosmetic hail damage. It can also have broken glass, water inside, flat electronics or faults that have nothing to do with the storm. Tell us if it starts, rolls, steers and brakes, and if covers or loose glass make it hard to get to safely.",
       },
       {
         heading: "Pickup and Sale Records",
         content:
-          "Pickup is included when Caraway buys and the vehicle and access match the supplied details. Bring current photo ID, ownership records, insurer correspondence, finance information, keys, and any written-off-vehicle documents. We provide a signed receipt and buyer details for your records.",
+          "Towing is free when Caraway buys your car. Bring your photo ID, ownership papers, insurer letters, finance details, keys and any written-off vehicle documents. We give you a signed receipt with our details.",
       },
     ],
     faqs: [
       {
         question: "Can I sell a hail-damaged car while an insurance claim is open?",
         answer:
-          "Do not proceed until the insurer confirms the claim, ownership, and salvage position. Finance may also affect your authority to sell.",
+          "Wait until the insurer confirms the claim, who owns the car and what happens to the wreck. Finance can also affect whether you can sell.",
       },
       {
         question: "Do cosmetic dents make the car a write-off?",
         answer:
-          "Not automatically. That is an insurer and regulatory determination based on the individual vehicle and damage. Share any formal decision when requesting a quote.",
+          "Not automatically. The insurer and the regulator decide that for each car. If you have a formal decision, tell us when you ask for a quote.",
       },
       {
         question: "Can you collect a hail-damaged car with broken glass?",
         answer:
-          "Possibly, subject to safe access and handling. Tell us about broken or loose glass and send photos so the collection requirements can be reviewed.",
+          "Often, yes, if we can reach and handle it safely. Tell us about broken or loose glass and send photos so we come prepared.",
       },
       {
         question: "How is a hail-damaged car valued?",
         answer:
-          "The quote considers the vehicle, pre-existing and storm damage, mechanical condition, completeness, status, location, access, and current demand.",
+          "The quote looks at the car, the damage from before and from the storm, how it runs, what's missing, its status, where it is, the access and current demand.",
       },
     ],
     relatedServices: [
@@ -688,16 +686,16 @@ export const services: ServicePage[] = [
     slug: "sell-toyota-hilux-brisbane",
     serviceType: "Toyota HiLux buying service",
     updatedAt: "2026-10-18",
-    title: "Sell a Toyota HiLux Brisbane | Vehicle Quote",
-    metaDescription: `Sell a Toyota HiLux in Brisbane with an individual quote based on model, condition, kilometres, and access. Call Caraway on ${BUSINESS.phoneDisplay}.`,
+    title: "Sell a Toyota HiLux Brisbane | Instant Quote",
+    metaDescription: `Sell a Toyota HiLux in Brisbane. Instant quote based on the model, condition and kilometres, with free towing. Call Caraway on ${BUSINESS.phoneDisplay}.`,
     h1: "Sell a Toyota HiLux in Brisbane",
     intro:
-      "HiLuxes hold their value in Queensland \u2014 even high-kilometre, worked-hard ones. Caraway assesses Toyota HiLux utes in Brisbane across every generation, cab and tray style, 2WD and 4x4. Your offer is based on the exact vehicle, kilometres, condition, modifications, ownership status, location and access.",
+      "HiLuxes hold their value in Queensland, even high-kilometre ones that have worked hard. Caraway quotes on Toyota HiLux utes in Brisbane: every generation, cab and tray style, 2WD and 4x4. The price depends on the exact ute, its kilometres, condition and modifications, and where it is.",
     sections: [
       {
         heading: "Why a HiLux Is Worth Describing Properly",
         content:
-          "Accessories, service history and how the ute was used all move a HiLux offer. A canopy, bar work, a lift kit or a tray swap can help or hurt depending on the buyer, so list every modification honestly. We price utes the same way as any cash for cars job in Brisbane: from accurate details and current photos.",
+          "Accessories, service history and how the ute was used all change a HiLux price. A canopy, bar work, a lift kit or a tray swap can help or hurt, depending on the buyer, so list every modification honestly. We price utes the same way as any cash for cars job in Brisbane: from accurate details and current photos.",
         supportLink: {
           href: "/sell-my-car-brisbane",
           label: "Sell my car Brisbane: Caraway's direct buyer option",
@@ -706,49 +704,49 @@ export const services: ServicePage[] = [
       {
         heading: "HiLux Details to Include in Your Quote",
         content:
-          "Provide the year, variant where known, cab and body style, engine and transmission, two- or four-wheel drive, kilometres, registration status, and service history. Photos of the VIN plate where requested, exterior, cabin, odometer, tray or tub, engine bay, tyres, and damage help distinguish the vehicle accurately.",
+          "Send the year, the variant if you know it, cab and body style, engine and gearbox, two- or four-wheel drive, kilometres, rego status and service history. Photos of the VIN plate if we ask for it, the outside, cabin, odometer, tray or tub, engine bay, tyres and any damage help us quote on the right ute.",
       },
       {
         heading: "Running, Damaged, and Work-Worn Utes",
         content:
-          "We can assess running HiLuxes as well as vehicles with mechanical faults, accident or storm damage, high kilometres, worn interiors, rust, missing components, or long-term storage. Describe warning lights, leaks, engine or transmission symptoms, chassis or suspension damage, and whether the ute starts, rolls, steers, and brakes.",
+          "We quote on running HiLuxes and on utes with mechanical faults, accident or storm damage, high kilometres, worn interiors, rust, missing parts or long periods in storage. Tell us about warning lights, leaks, engine or gearbox symptoms, chassis or suspension damage, and whether the ute starts, rolls, steers and brakes.",
       },
       {
         heading: "Trays, Canopies, and Modifications",
         content:
-          "List trays, canopies, service bodies, bullbars, suspension changes, towing equipment, accessories, or mining and fleet fit-outs. Explain whether those items are included in the sale and disclose known defects or unapproved modifications. Equipment does not have a fixed added value; its condition, suitability, and demand are assessed with the vehicle.",
+          "List trays, canopies, service bodies, bullbars, suspension changes, towing gear, accessories and mining or fleet fit-outs. Say whether they come with the ute, and tell us about known defects or unapproved modifications. Extras don't add a fixed amount. Their condition, fit and demand are priced along with the ute.",
       },
       {
-        heading: "How a HiLux Offer Is Determined",
+        heading: "How We Price a HiLux",
         content:
-          "The offer reflects the exact model and identity, kilometres, overall mechanical and body condition, completeness, documentation, location, access, and current demand. We do not publish model-year price promises because specification and condition can change the result substantially. The vehicle is checked against the supplied description before loading.",
+          "The offer reflects the exact model, the kilometres, the mechanical and body condition, what's missing, the paperwork, where the ute is, the access and current demand. We don't publish prices by model year, because spec and condition can change the result a lot. The driver checks the ute against what you told us before loading.",
       },
       {
         heading: "Finance, Business Ownership, and Pickup",
         content:
-          "Clarify any finance, company, fleet, estate, insurer, or lease interest before accepting an offer. The person selling must have authority to do so. Pickup is included when Caraway buys, with timing and equipment confirmed from the ute's location, weight, condition, modifications, and safe access.",
+          "Sort out any finance, company, fleet, estate, insurer or lease interest before you accept an offer. The person selling must have the right to sell. Towing is free when Caraway buys. We book the pickup time and the truck around the ute's location, weight, condition, modifications and access.",
       },
     ],
     faqs: [
       {
-        question: "Do you assess non-running Toyota HiLuxes?",
+        question: "Do you buy non-running Toyota HiLuxes?",
         answer:
-          "Yes, subject to vehicle identity, condition, ownership authority, and safe access. Explain whether the ute starts, rolls, steers, brakes, and has all wheels.",
+          "Usually, yes. It depends on the ute, your right to sell it and safe access. Tell us if it starts, rolls, steers, brakes and has all its wheels.",
       },
       {
         question: "Will a tray, canopy, or accessories change the quote?",
         answer:
-          "They may. Include clear photos and confirm what is part of the sale. Condition, installation, suitability, and current demand determine whether equipment affects the offer.",
+          "They can. Send clear photos and tell us what comes with the ute. Condition, how it was fitted and current demand decide whether an extra changes the price.",
       },
       {
         question: "Can I sell a financed or company-owned HiLux?",
         answer:
-          "Only when the finance position and authority to sell are clear. Obtain current lender or company approval documents before the sale is finalised.",
+          "Only when the finance is sorted out and you have the right to sell. Get current approval from the lender or company before the sale is finalised.",
       },
       {
-        question: "Is HiLux pickup included?",
+        question: "Is towing free for a HiLux?",
         answer:
-          "Pickup is included when Caraway buys and the vehicle and access match the supplied details. The collection plan is confirmed before dispatch.",
+          "Yes. Towing is free when Caraway buys the ute. We book the pickup time with you.",
       },
     ],
     relatedServices: [

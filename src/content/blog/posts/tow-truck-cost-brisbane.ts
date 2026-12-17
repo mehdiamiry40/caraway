@@ -9,43 +9,43 @@ export const post: RawBlogPostEntry = {
   excerpt:
     "Queensland caps the charge on some tows and leaves others entirely to the market. Which one you're in decides whether you're up for a few hundred dollars or nothing at all.",
   content: [
-    `Ring three operators about the same job and you'll get three different numbers, because tow truck cost in Brisbane depends less on the truck than on why the car needs moving. Queensland caps what you can be charged for some tows and leaves others entirely to the market. Working out which category you're in is worth more than any average price — it's the difference between a few hundred dollars and nothing at all.`,
+    `Ring three towing companies about the same job and you'll get three different prices. Tow truck cost in Brisbane depends less on the truck than on why the car needs moving. Queensland caps what you can be charged for some tows and leaves others entirely to the market. Working out which kind of tow you have is worth more than any average price. It's the difference between a few hundred dollars and nothing at all.`,
 
     `## Why Tow Truck Cost in Brisbane Isn't One Number`,
 
-    `Queensland's tow truck scheme runs on the Tow Truck Act 2023 and the Tow Truck Regulation 2024. It covers crash-related towing, police-seized vehicles taken from off-street regulated parking areas, and the towing of vehicles from private property — but only inside declared regulated areas. Greater Brisbane sits inside one. What the scheme does not regulate is breakdown towing or trade towing, which is the category most people are actually in when the car won't start in the driveway at Wynnum.`,
+    `Queensland's tow truck scheme runs on the Tow Truck Act 2023 and the Tow Truck Regulation 2024. It covers crash-related towing, police-seized vehicles taken from off-street regulated parking areas, and the towing of vehicles from private property, but only inside declared regulated areas. Greater Brisbane sits inside one. The scheme does not regulate breakdown towing or trade towing. That is the kind of tow most people actually need when the car won't start in the driveway at Wynnum.`,
 
-    `That split is the whole story. A crash tow off the Gateway Motorway falls under a maximum charge set in the regulation, so there is a published ceiling. A breakdown tow from Old Cleveland Road to your mechanic has no ceiling at all — the price is whatever you agree to before the truck is dispatched. Transport and Main Roads publishes the current maximum charges, and they're adjusted periodically, so ask for the figure rather than assuming a quote already reflects it. Regulated areas are mapped rather than described in words: the Queensland Globe shows them if you add the transportation layer and tick tow truck regulated areas. Go far enough west or north of the city and you leave the scheme behind entirely.`,
+    `That split explains the price. A crash tow off the Gateway Motorway comes under a maximum charge set in the regulation, so there is a published limit. A breakdown tow from Old Cleveland Road to your mechanic has no limit at all. The price is whatever you agree to before the truck is sent. Transport and Main Roads publishes the current maximum charges and adjusts them from time to time, so ask for the figure. Don't assume a quote already reflects it. Regulated areas are shown on a map, not described in words. The Queensland Globe shows them if you add the transportation layer and tick tow truck regulated areas. Go far enough west or north of the city and you are outside the scheme altogether.`,
 
     `## What You're Entitled To After a Crash`,
 
-    `Inside a regulated area you have the right to decide who tows your vehicle and where it goes. That matters at the roadside, where the first truck to turn up is not automatically the one you're obliged to use, and where nobody is at their most decisive.`,
+    `Inside a regulated area you have the right to decide who tows your vehicle and where it goes. That matters at the roadside, when nobody is thinking at their clearest. The first truck to turn up is not automatically the one you have to use.`,
 
-    `Storage is the part that catches people. For a standard crash tow in a declared regulated area, the published maximum charge includes the first 72 hours in the operator's holding yard. Queensland Government says written notice of the storage fee must be given two days before post-72-hour fees are charged. Private-property and other tow categories have their own regulated terms, while breakdown and trade towing are not covered by the crash-tow protection. Confirm the category and written authority rather than assuming every holding-yard stay has the same entitlement.`,
+    `Storage is the part that catches people. For a standard crash tow in a declared regulated area, the published maximum charge includes the first 72 hours in the towing company's holding yard. Queensland Government says written notice of the storage fee must be given two days before fees for storage after those 72 hours are charged. Private-property and other tow categories have their own regulated terms, and breakdown and trade towing are not covered by the crash-tow protection. Check which category your tow is and what the written authority says. Don't assume every holding-yard stay comes with the same rights.`,
 
     `## What Drives the Price of a Breakdown Tow`,
 
-    `With no cap in play, tow truck cost in Brisbane comes down to a call-out fee plus distance, adjusted for everything that makes the job harder. A car that rolls freely onto a flatbed at Chermside on a Tuesday morning is the cheap end. Almost anything else pushes the number up: seized wheels or missing keys mean winching rather than driving it on, and that's time.`,
+    `With no cap, tow truck cost in Brisbane comes down to a call-out fee plus distance, plus extra for anything that makes the job harder. A car that rolls freely onto a flatbed at Chermside on a Tuesday morning is the cheap end. Almost anything else pushes the price up. Seized wheels or missing keys mean the car is winched on, not driven on, and that takes time.`,
 
-    `Access does the rest. Underground carparks around the CBD, Newstead and West End have height limits that rule out a standard flatbed, so a smaller truck or a two-stage move gets involved. Steep driveways through Paddington and The Gap take longer to work. After-hours and public holiday call-outs are dearer, and distance is usually charged per kilometre once you're past an included radius — a tow from Ipswich to a Northside workshop is not the same job as one across Carina.`,
+    `Access does the rest. Underground carparks around the CBD, Newstead and West End have height limits that rule out a standard flatbed, so the job needs a smaller truck or a two-stage move. Steep driveways through Paddington and The Gap take longer to work. After-hours and public holiday call-outs cost more. Distance is usually charged per kilometre once you're past the distance the base fee covers. A tow from Ipswich to a Northside workshop is not the same job as one across Carina.`,
 
-    `Get the quote as a total, not as a rate. "Call-out plus per kilometre plus winching" leaves too much open, and the gap between an estimate and the invoice has a habit of appearing after the car is already on the tray.`,
+    `Get the quote as a total, not as a rate. "Call-out plus per kilometre plus winching" leaves too much open, and the gap between the estimate and the invoice tends to show up after the car is already on the tray.`,
 
     `## When a Vehicle Sale Can Include Pickup`,
 
-    `If the car is being sold rather than moved to a mechanic, ask whether collection is included in the purchase terms. A vehicle buyer may account for pickup within the individual offer, while a general tow operator charges to move the vehicle. [Car removal in Brisbane](/car-removal-brisbane) explains Caraway's conditional included-pickup terms, and [what affects a scrap-car quote](/blog/how-much-is-scrap-car-worth-brisbane) explains the other assessment inputs.`,
+    `If you are selling the car, not moving it to a mechanic, ask whether towing is free with the sale. A car buyer may tow the car as part of its offer, while a general towing company charges to move it. Towing is free when Caraway buys your car. [Car removal in Brisbane](/car-removal-brisbane) explains how it works, and [what affects a scrap-car quote](/blog/how-much-is-scrap-car-worth-brisbane) explains what else goes into a quote.`,
 
-    `The same comparison applies to a car that will not start, has no keys, or has been unregistered for years. Obtain a purchase-and-pickup quote before paying to move it to another site, and compare the written terms. [Selling a non-running car in Brisbane](/blog/sell-non-running-car-brisbane) covers the details a buyer needs, while [parking an unregistered car in QLD](/blog/park-unregistered-car-street-qld) explains the separate street-parking issue.`,
+    `The same goes for a car that will not start, has no keys, or has been unregistered for years. Get a quote to buy and tow the car before you pay to move it somewhere else, and compare the written terms. [Selling a non-running car in Brisbane](/blog/sell-non-running-car-brisbane) covers the details a buyer needs, and [parking an unregistered car in QLD](/blog/park-unregistered-car-street-qld) explains the separate question of street parking.`,
 
-    `After a crash, the tow and the car's future are separate decisions, and they don't have to be made at the same time. Your insurer may cover the tow under the policy — that doesn't commit you to the repair path or to the salvage offer that follows it. The [damaged-car options page](/damaged-cars-brisbane) explains the details Caraway uses to assess a vehicle if you decide to compare an as-is sale.`,
+    `After a crash, the tow and what happens to the car are separate decisions. You don't have to make them at the same time. Your insurer may cover the tow under the policy. That doesn't commit you to the repair, or to the salvage offer that follows it. The [damaged-car options page](/damaged-cars-brisbane) explains the details Caraway uses to quote on a car, if you decide to compare an as-is sale.`,
 
-    `Caraway assesses unwanted, non-running, and damaged vehicles across its confirmed Greater Brisbane service area. [Pickup is included](/car-removal-brisbane) when Caraway buys and the vehicle and access match the details supplied. Call **${BUSINESS.phoneDisplay}** or request an online quote before paying to move the car elsewhere. Every enquiry follows Caraway's [Brisbane car-buying](/) process: details, a written offer, collection, and payment confirmed.`,
+    `Caraway quotes on unwanted, non-running and damaged cars in Greater Brisbane. Caraway's offer comes with [free towing](/car-removal-brisbane). Call **${BUSINESS.phoneDisplay}** or ask online for an instant quote before you pay to move the car somewhere else. Every sale follows Caraway's [Brisbane car-buying](/) process: an instant quote, a written offer, free towing, and cash payment before pickup.`,
   ],
   faqs: [
     {
       question: "How much does a tow truck cost in Brisbane?",
       answer:
-        "It depends on the type of tow. Crash-related towing inside a regulated area — which covers Greater Brisbane — is subject to a maximum charge set under the Tow Truck Regulation 2024 and published by Transport and Main Roads. Breakdown and trade towing aren't regulated at all, so the price is whatever you agree to. Ask for a total figure, not a call-out rate, before the truck is dispatched.",
+        "It depends on the type of tow. Crash-related towing inside a regulated area, which covers Greater Brisbane, has a maximum charge set under the Tow Truck Regulation 2024 and published by Transport and Main Roads. Breakdown and trade towing aren't regulated at all, so the price is whatever you agree to. Ask for a total figure, not a call-out rate, before the truck is sent.",
     },
     {
       question: "Can I choose which tow truck takes my car after a crash?",
@@ -55,12 +55,12 @@ export const post: RawBlogPostEntry = {
     {
       question: "How long before a holding yard can charge me storage?",
       answer:
-        "For a standard crash tow in a declared regulated area, the maximum charge includes the first 72 hours of holding-yard storage, and Queensland Government says written notice is required two days before later storage fees are charged. Private-property, breakdown, trade, and other tow categories can differ, so check the written authority and current rules for the specific tow.",
+        "For a standard crash tow in a declared regulated area, the maximum charge includes the first 72 hours of holding-yard storage. Queensland Government says written notice is required two days before later storage fees are charged. Private-property, breakdown, trade and other tow categories can differ, so check the written authority and the current rules for your tow.",
     },
     {
       question: "Do I have to pay for towing when I sell a car for scrap?",
       answer:
-        "Not as a separate charge when Caraway buys the vehicle and includes pickup in the agreed offer. Confirm the exact vehicle, suburb, access, equipment, and deductions before dispatch; this is different from a general towing service.",
+        "Not when you sell it to Caraway. Towing is free when Caraway buys your car, and nothing comes off the price for it. With any other buyer, confirm the exact car, suburb, access, the equipment needed and any deductions before the truck is sent. This is different from a general towing service, which charges to move the car.",
     },
   ],
   date: "2026-08-04",

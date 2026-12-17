@@ -81,10 +81,10 @@ describe("QuoteForm", () => {
     );
     expect(trackEventMock).toHaveBeenCalledWith("quote_form_submitted", { source: "quote_form" });
     expect(trackEventMock).toHaveBeenCalledWith("lead_submitted", { source: "quote_form" });
-    const successHeading = await screen.findByText(/thanks — we've got your details/i);
+    const successHeading = await screen.findByText(/thanks, we've got your details/i);
     expect(successHeading).toBeInTheDocument();
     const successStatus = successHeading.closest('[role="status"]');
-    expect(successStatus).toHaveTextContent(/contact you by phone during business hours/i);
+    expect(successStatus).toHaveTextContent(/call you with your quote during business hours/i);
     expect(successStatus).not.toHaveTextContent(/spam|email/i);
     expect(issuerFetchMock).toHaveBeenCalledWith("/api/forms/submission-id", {
       method: "POST", cache: "no-store", signal: expect.any(AbortSignal),
@@ -140,7 +140,7 @@ describe("QuoteForm", () => {
 
     await waitFor(() => expect(submitQuoteMock).toHaveBeenCalledTimes(1));
     expect(submitQuoteMock.mock.calls[0][0]).toMatchObject({ honeypot: "http://autofilled.example" });
-    expect(await screen.findByText(/thanks — we've got your details/i)).toBeInTheDocument();
+    expect(await screen.findByText(/thanks, we've got your details/i)).toBeInTheDocument();
   });
 
   it("never shows success for a filled trap that the server refuses", async () => {
@@ -153,7 +153,7 @@ describe("QuoteForm", () => {
     await user.click(screen.getByRole("button", { name: /get my quote/i }));
 
     expect(await screen.findByText(/invalid form data/i)).toBeInTheDocument();
-    expect(screen.queryByText(/thanks — we've got your details/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/thanks, we've got your details/i)).not.toBeInTheDocument();
     expect(trackEventMock).not.toHaveBeenCalled();
   });
 
@@ -170,7 +170,7 @@ describe("QuoteForm", () => {
     await fillRequiredFields(user);
     await user.click(screen.getByRole("button", { name: /get my quote/i }));
 
-    expect(await screen.findByText(/thanks — we've got your details/i)).toBeInTheDocument();
+    expect(await screen.findByText(/thanks, we've got your details/i)).toBeInTheDocument();
     expect(submitQuoteMock.mock.calls.map((call) => call[1])).toEqual([issuedId, secondId]);
     expect(submitQuoteMock.mock.calls[1][0]).toEqual(submitQuoteMock.mock.calls[0][0]);
     expect(screen.queryByText(/different details/i)).not.toBeInTheDocument();
@@ -198,7 +198,7 @@ describe("QuoteForm", () => {
     await user.click(screen.getByRole("button", { name: /get my quote/i }));
 
     expect(await screen.findByText(/webhook failed/i)).toBeInTheDocument();
-    expect(screen.queryByText(/thanks — we've got your details/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/thanks, we've got your details/i)).not.toBeInTheDocument();
   });
 
   it("keeps the issued ID across edits after an unknown server outcome", async () => {

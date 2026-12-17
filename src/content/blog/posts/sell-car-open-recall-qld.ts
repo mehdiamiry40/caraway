@@ -10,7 +10,7 @@ export const post: RawBlogPostEntry = {
     "A recall notice you never acted on becomes the buyer's first question. Here is how to check the VIN, when the repair is worth booking before you list, and how Queensland treats unreplaced Takata airbags.",
   author: "Caraway",
   content: [
-    "Check the VIN before you list. A recall you never heard about turns up quickly once a buyer or a dealer runs the number, and it is far easier to deal with before the car is advertised than halfway through a sale. You can sell a car with an open recall in Queensland, but the repair is usually free and often quicker than the argument it prevents.",
+    "Check the VIN before you list. A recall you never heard about turns up quickly once a buyer or a dealer runs the number. It is far easier to deal with before the car is advertised than halfway through a sale. You can sell a car with an open recall in Queensland, but the repair is usually free and often quicker than the argument it prevents.",
 
     "## How to Check for an Open Recall",
 
@@ -28,7 +28,7 @@ export const post: RawBlogPostEntry = {
 
     "## Takata Airbags Are a Queensland Registration Issue",
 
-    "Most recalls sit in the background. The compulsory Takata airbag recall does not. Queensland was treated as a high-risk area because heat and humidity degrade the inflator propellant over time, and the Department of Transport and Main Roads has moved to cancel the registration of vehicles whose defective airbags were never replaced. If you received a TMR letter about your airbag, deal with it before you try to sell, because a buyer cannot register a car whose registration has been cancelled without further steps.",
+    "Most recalls sit in the background. The compulsory Takata airbag recall does not. Queensland was treated as a high-risk area because heat and humidity break down the inflator propellant over time. The Department of Transport and Main Roads has moved to cancel the registration of vehicles whose defective airbags were never replaced. If you received a TMR letter about your airbag, deal with it before you try to sell, because a buyer cannot register a car whose registration has been cancelled without further steps.",
 
     "Our guide to [parking an unregistered car on the street](/blog/park-unregistered-car-street-qld) explains why a car that loses its rego also becomes harder to store while you wait for parts. If the Takata replacement has been done, the dealer's record of it is the single most useful document you can show a Brisbane buyer who remembers the news coverage.",
 
@@ -36,9 +36,9 @@ export const post: RawBlogPostEntry = {
 
     "Be specific. \"Recall for the fuel pump, booked at the dealer for the 14th\" or \"recall open, parts on back-order, completion record to follow\" is far better than silence the buyer discovers with a free VIN search the same evening. Overstating a car's condition is how after-sale disputes start, and [private car sale refunds in QLD](/blog/private-car-sale-refund-qld) covers where a seller stands if a buyer comes back.",
 
-    "A recall that has been completed does not lower a car's value, and many buyers treat the paperwork as a small tick in the car's favour. An open recall on a car that otherwise needs little work is simply a job the buyer has to arrange, and they will price the inconvenience.",
+    "A recall that has been completed does not lower a car's value, and many buyers treat the paperwork as a small tick in the car's favour. An open recall on a car that otherwise needs little work is simply a job the buyer has to arrange, and they will allow for the inconvenience in the price.",
 
-    `Caraway assesses unwanted, damaged, scrap and non-running vehicles within its confirmed Greater Brisbane service area, and an open recall does not stop a quote. Send the make, model, year, kilometres, the recall details and any known faults through our [sell my car Brisbane](/sell-my-car-brisbane) quote request, or call **${BUSINESS.phoneDisplay}**. If the car is damaged as well, our [damaged car page](/damaged-cars-brisbane) explains how those vehicles are assessed. This is the same assessment behind Caraway's [Brisbane car-buying](/) service — a written offer first, then a confirmed collection.`,
+    `Caraway quotes on unwanted, damaged, scrap and non-running cars in Brisbane, and an open recall does not stop a quote. For an instant quote, send the make, model, year, kilometres, the recall details and any known faults through our [sell my car Brisbane](/sell-my-car-brisbane) quote request, or call **${BUSINESS.phoneDisplay}**. If the car is damaged as well, our [damaged car page](/damaged-cars-brisbane) explains how we quote on those cars. It is the same quote behind Caraway's [Brisbane car-buying](/) service: a written offer first, then free towing and cash payment before pickup.`,
   ],
   faqs: [
     {
@@ -49,7 +49,7 @@ export const post: RawBlogPostEntry = {
     {
       question: "Who pays for recall repairs on a second-hand car?",
       answer:
-        "Recall work is normally carried out by the manufacturer's dealer network at no cost to the current owner, whether or not they bought the car new. Quote the VIN when booking.",
+        "Recall work is normally done by the manufacturer's dealer network at no cost to the current owner, whether they bought the car new or not. Quote the VIN when you book.",
     },
     {
       question: "How do I prove a recall has been fixed?",

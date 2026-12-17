@@ -7,14 +7,14 @@ export const post: RawBlogPostEntry = {
   metaDescription:
     "Scrap car values in Brisbane depend on make, model, condition, completeness, location, and current parts or metal demand. Learn what affects your offer.",
   excerpt:
-    "Scrap car offers are not one-size-fits-all. Brisbane buyers look at the vehicle itself, what can be reused, what it costs to collect, and what the parts and metal market is doing.",
+    "Scrap car offers are not one-size-fits-all. Brisbane buyers look at the car itself, what can be reused, what it costs to pick up, and what the parts and metal market is doing.",
   author: "Caraway",
   content: [
-    "There is no reliable Brisbane-wide amount for a scrap car. An individual assessment depends on the exact vehicle, its condition and completeness, the lawful ownership position, location and access, and the buyer's current pathways for reuse, components, or recoverable materials.",
+    "There is no reliable Brisbane-wide price for a scrap car. A quote depends on the exact car, its condition, how complete it is, who can legally sell it, where it is and how easy it is to reach, and whether the buyer can currently reuse it, sell its parts, or recover its materials.",
 
     "## Quick answer",
 
-    "The assessment depends on the make, model, age, condition, completeness, location, towing access, and current demand for reusable components or recoverable material. A non-running small car, a damaged ute, and a stripped shell do not present the same inputs. Request a written vehicle-specific quote from a Brisbane buyer such as [Caraway](/), and check its assumptions before accepting it.",
+    "The quote depends on the make, model, age, condition, completeness, location, towing access, and current demand for reusable parts or recoverable material. A non-running small car, a damaged ute and a stripped shell are not quoted the same way. Ask a Brisbane buyer such as [Caraway](/) for a quote on your car, get it in writing, and check what it assumes before you accept it.",
 
     "## Main factors that affect scrap car value",
 
@@ -24,40 +24,40 @@ export const post: RawBlogPostEntry = {
     "- Accident, flood, fire, hail, rust, or mechanical damage",
     "- Kilometres, service history, and repairability",
     "- Demand for parts from that model",
-    "- Vehicle location and how easy it is to tow",
+    "- Where the car is and how easy it is to tow",
     "- Current metal and salvage market demand",
 
-    "A vehicle assessment is not based on weight alone. A buyer may also consider whether panels, lights, interior parts, driveline components, and electronics are suitable for reuse, along with the cost and feasibility of collection and downstream processing.",
+    "A quote is not based on weight alone. A buyer may also look at whether panels, lights, interior parts, driveline parts and electronics can be reused, and at how hard and costly the car is to pick up and process.",
 
     "## Why complete cars may be worth more",
 
-    "Completeness helps a buyer understand what is being assessed. Missing wheels, keys, battery, catalytic converter, driveline, or body parts can change the available reuse or recovery pathways and the loading plan. The effect on an offer depends on the particular vehicle and buyer; completeness does not create a fixed premium.",
+    "A complete car is easier for a buyer to quote on. Missing wheels, keys, battery, catalytic converter, driveline or body parts can change what the buyer can reuse or recover, and how the car is loaded. How much that changes an offer depends on the car and the buyer. Being complete does not add a fixed amount.",
 
-    "If parts have already been removed, say so when requesting a quote. It is better to be upfront than to receive a revised offer at pickup because the vehicle is not as described.",
+    "If parts have already been removed, say so when you ask for a quote. It is better to be upfront than to have the offer change at pickup because the car is not as described.",
 
     "## Running vs non-running cars",
 
-    "Running condition can affect the available sale and loading options, but it is only one input. A non-running car can still be assessed when the buyer knows whether it rolls, steers, brakes, has all wheels, and can be reached safely. Caraway can assess [car removal in Brisbane](/car-removal-brisbane) for vehicles that do not start or cannot be driven, subject to the vehicle, location, and access details.",
+    "Whether the car runs can change how it can be sold and loaded, but it is only one factor. A buyer can still quote on a non-running car if they know whether it rolls, steers and brakes, has all its wheels, and can be reached safely. Caraway quotes on cars that do not start or cannot be driven, and towing is free when Caraway buys your car. See [car removal in Brisbane](/car-removal-brisbane).",
 
-    "If the vehicle is unregistered or unsafe, do not drive it just to improve the quote. Tell the buyer the real condition and arrange towing if needed. You can also read our guide on whether you can [sell a car without a roadworthy in QLD](/blog/sell-car-without-roadworthy-qld).",
+    "If the car is unregistered or unsafe, do not drive it just to improve the quote. Tell the buyer its real condition and arrange towing if needed. You can also read our guide on whether you can [sell a car without a roadworthy in QLD](/blog/sell-car-without-roadworthy-qld).",
 
     "## Location and towing access",
 
-    "Where the car is parked can affect collection feasibility, equipment, and any disclosed cost. A flat accessible driveway presents different requirements from a tight underground car park, a blocked vehicle, soft ground, or a rural property outside an operator's coverage. Clear information about tyres, keys, obstacles, clearance, and surface conditions helps the buyer plan accurately.",
+    "Where the car is parked can change whether it can be picked up, what equipment is needed, and any cost the buyer quotes you. A flat, open driveway is a different job from a tight underground car park, a blocked-in car, soft ground, or a rural property outside a buyer's area. Clear details about tyres, keys, obstacles, clearance and the ground surface help the buyer plan properly.",
 
-    "When requesting a quote, mention if the car is in a garage, backyard, workshop, apartment car park, storage yard, or roadside location. Photos of the access point can help avoid delays.",
+    "When you ask for a quote, say if the car is in a garage, backyard, workshop, apartment car park or storage yard, or on the roadside. Photos of the access point can help avoid delays.",
 
     "## Why offers change with market demand",
 
-    "Demand for particular components and recovered materials can change. A buyer's available resale, dismantling, or processing pathway can therefore change an assessment, and a written quote may have a stated validity period. Avoid assuming that a vehicle category or calendar date guarantees a stronger offer.",
+    "Demand for particular parts and recovered materials can change. So a buyer's options for reselling, dismantling or processing the car can change a quote, and a written quote may state how long it is valid. Do not assume a type of vehicle or a time of year guarantees a stronger offer.",
 
-    "This is why broad online estimates are often unreliable. A fair scrap car quote needs the vehicle details and the pickup situation.",
+    "This is why broad online estimates are often unreliable. A fair scrap car quote needs the car's details and the pickup details.",
 
     "## How to request an accurate quote",
 
-    "- Share the VIN or registration number if available",
-    "- Provide make, model, year, kilometres, and transmission",
-    "- Explain whether it runs, drives, rolls, steers, or has keys",
+    "- Give the VIN or registration number if you have it",
+    "- Give the make, model, year, kilometres, and transmission",
+    "- Say whether it runs, drives, rolls, steers, or has keys",
     "- List any major missing parts",
     "- Send clear photos from each side, plus interior and damage photos",
     "- Be honest about flood, accident, fire, rust, or write-off history",
@@ -65,7 +65,7 @@ export const post: RawBlogPostEntry = {
 
     "## Request an individual assessment",
 
-    `Caraway assesses scrap, unwanted, damaged, unregistered, and non-running vehicles in its confirmed Brisbane service area. [Request a quote](/#quote-form), [contact us](/contact), or call ${BUSINESS.phoneDisplay}. If an offer is made and accepted, the pickup conditions, payment arrangement, and receipt details are confirmed before collection.`,
+    `Caraway quotes on scrap, unwanted, damaged, unregistered and non-running cars in Brisbane. [Request a quote](/#quote-form), [contact us](/contact), or call ${BUSINESS.phoneDisplay} for an instant quote. If you accept Caraway's offer, towing is free, you are paid in cash before pickup, and you get a receipt.`,
 
     "## FAQ",
 
@@ -75,11 +75,11 @@ export const post: RawBlogPostEntry = {
 
     "### Is a complete scrap car worth more?",
 
-    "Often, yes. Complete vehicles may have more reusable parts and are usually easier to collect, although the final offer still depends on the model and condition.",
+    "Often, yes. A complete car may have more reusable parts and is usually easier to pick up. The final offer still depends on the model and condition.",
 
     "### Do scrap car offers include towing?",
 
-    "Caraway can include towing when buying cars across Brisbane, but always confirm pickup details when accepting an offer.",
+    "Towing is free when Caraway buys your car. Other buyers set their own terms, so confirm the pickup details before you accept any offer.",
   ],
   faqs: [
     {
@@ -90,12 +90,12 @@ export const post: RawBlogPostEntry = {
     {
       question: "Is a complete scrap car worth more?",
       answer:
-        "It can affect the assessment because missing components may change reuse, recovery, and loading options. The result still depends on the specific vehicle, condition, location, access, and buyer.",
+        "It can change the quote, because missing parts may change what the buyer can reuse or recover and how the car is loaded. The result still depends on the car, its condition, location and access, and the buyer.",
     },
     {
       question: "Do scrap car offers include towing?",
       answer:
-        "Caraway can include towing when it buys within its confirmed service area, subject to the vehicle, location, and access details. Sellers should confirm the pickup terms when accepting an offer.",
+        "Towing is free when Caraway buys your car. With any buyer, confirm the pickup terms before you accept an offer.",
     },
   ],
   date: "2026-04-26",

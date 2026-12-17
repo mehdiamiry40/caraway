@@ -110,12 +110,12 @@ export function QuoteForm({ source = "quote_form" }: { source?: string }) {
               Tell us about the car.
             </h2>
             <p className="mt-4 max-w-md text-[1.0625rem] leading-relaxed text-foreground">
-              We&apos;ll use the supplied details to assess whether we can make an offer, then call or text about the next steps. There is no obligation to proceed.
+              Send us your car&apos;s details and we&apos;ll call or text you with a price. You don&apos;t have to accept it.
             </p>
             <div className="mt-6 max-w-md border-l-4 border-accent bg-secondary px-4 py-4">
               <h3 className="text-lg font-bold text-accent-ink">How we calculate your car offer</h3>
               <p className="mt-1.5 text-base leading-relaxed text-foreground">
-                Your offer depends on the vehicle&apos;s make, model, year, condition, location, whether it is complete, whether it can roll, and current parts or resale demand.
+                Your offer depends on the make, model, year and condition, whether the car is complete and can roll, where it is, and current demand for parts or resale.
               </p>
             </div>
           </div>
@@ -125,9 +125,9 @@ export function QuoteForm({ source = "quote_form" }: { source?: string }) {
               {isSuccess ? (
                 <div role="status" aria-live="polite" aria-atomic="true" className="flex h-full flex-col items-start py-6 sm:py-8">
                   <CheckCircle2 className="h-9 w-9 text-accent" strokeWidth={1.75} aria-hidden />
-                  <h3 className="mt-4 text-xl font-bold text-primary sm:text-2xl">Thanks — we&apos;ve got your details</h3>
+                  <h3 className="mt-4 text-xl font-bold text-primary sm:text-2xl">Thanks, we&apos;ve got your details</h3>
                   <p className="mb-7 mt-2 max-w-sm text-base leading-relaxed text-foreground">
-                    Our team will review the supplied details and contact you by phone during business hours.
+                    We&apos;ll call you with your quote during business hours.
                   </p>
                   <Button onClick={() => resetMutation()} variant="outline" className="w-full sm:w-auto">
                     Submit another vehicle
@@ -149,7 +149,7 @@ export function QuoteForm({ source = "quote_form" }: { source?: string }) {
                   <div className="flex items-center gap-3 text-[0.9375rem] font-bold text-accent-ink lg:hidden">
                     <span>No obligation</span>
                     <span className="text-border" aria-hidden="true">|</span>
-                    <span>Business-hours review</span>
+                    <span>We call you back</span>
                   </div>
 
                   <div className="grid grid-cols-1 gap-x-4 gap-y-5 sm:grid-cols-2">
@@ -395,7 +395,7 @@ export function QuoteForm({ source = "quote_form" }: { source?: string }) {
                       className="w-full resize-y rounded-md border border-input bg-card px-3.5 py-3 text-base leading-relaxed text-foreground outline-none transition-[border-color,box-shadow] duration-150 placeholder:text-muted-foreground hover:border-foreground/70 focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 aria-[invalid=true]:border-destructive"
                     />
                     <p className="mt-1.5 text-[0.8125rem] leading-snug text-muted-foreground sm:text-sm" id="quote-details-help">
-                      These details help us assess the vehicle and suitable collection access before follow-up.
+                      These details help us price the car and send the right truck.
                     </p>
                     {errors.details ? (
                       <p id={`${fieldIds.details}-error`} className="flex items-start gap-1.5 text-destructive text-xs sm:text-sm mt-1.5 sm:mt-2 font-medium" role="alert">

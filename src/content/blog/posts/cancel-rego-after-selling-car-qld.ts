@@ -6,36 +6,36 @@ export const post: RawBlogPostEntry = {
   metaDescription:
     "Sold your car in Queensland? Learn what to consider about registration, transfer records, number plates, and checking current QLD Transport guidance.",
   excerpt:
-    "After a Queensland vehicle sale, registration, transfer records, number plates, and proof of sale all matter. The right step depends on whether the car was registered, unregistered, transferred, or scrapped.",
+    "After you sell a car in Queensland, registration, transfer records, number plates and proof of sale all matter. The right step depends on whether the car was registered, unregistered, transferred or scrapped.",
   author: "Caraway",
   content: [
-    "You may not always need to cancel registration after selling a car in Queensland, but you do need to make sure the sale or disposal is recorded properly. The correct step depends on whether the vehicle was sold registered, sold unregistered, scrapped, or removed from the road. Check current [QLD Transport guidance](https://www.qld.gov.au/transport/registration/cancel) for your situation.",
+    "You do not always need to cancel registration after selling a car in Queensland. You do need to make sure the sale or disposal is recorded properly. The right step depends on whether the car was sold registered, sold unregistered, scrapped, or taken off the road. Check current [QLD Transport guidance](https://www.qld.gov.au/transport/registration/cancel) for your situation.",
 
     "## Quick answer",
 
-    "If a registered vehicle is sold and the registration is transferred, cancellation may not be the step you need. What matters is that the vehicle is transferred or disposed of correctly so you are not left connected to tolls, fines, or registration records. If the vehicle is unregistered, being scrapped, or the registration will not be transferred, cancelling registration and dealing with number plates may be relevant.",
+    "If you sell a registered car and the registration is transferred, cancelling may not be the step you need. What matters is that the car is transferred or disposed of correctly, so you are not left linked to its tolls, fines or registration records. If the car is unregistered, is being scrapped, or the registration will not be transferred, you may need to cancel the registration and deal with the number plates.",
 
     "## What usually happens when a registered vehicle is sold",
 
-    "In an eligible online registered transfer, the seller starts the process and the buyer finalises it. For an in-person transfer, both sign the form, the buyer lodges Part A, and the seller keeps Part B and may need to lodge it if the buyer does not finish. Our guide to [transferring car ownership in QLD](/blog/how-to-transfer-car-ownership-qld) explains the broader process.",
+    "In an eligible online registered transfer, the seller starts the transfer and the buyer finishes it. For an in-person transfer, both of you sign the form. The buyer lodges Part A. The seller keeps Part B and may need to lodge it if the buyer does not finish. Our guide to [transferring car ownership in QLD](/blog/how-to-transfer-car-ownership-qld) explains the whole process.",
 
-    "If the vehicle is sold to a licensed motor dealer, the process may differ from a standard private sale. A dismantler or car-removal business is not automatically a licensed motor dealer, so verify the licence and complete the seller-side TMR steps that apply.",
+    "If you sell the car to a licensed motor dealer, the process may be different from a standard private sale. A dismantler or car-removal business is not automatically a licensed motor dealer. Check the licence, and complete the seller's TMR steps that apply to you.",
 
     "## Why transfer records matter",
 
-    "Transfer and disposal records protect you if something happens after the car leaves your possession. They can help show when you sold the vehicle, who collected it, what was paid, and whether the registration record should have changed.",
+    "Transfer and disposal records protect you if something happens after the car leaves your hands. They can help show when you sold the car, who picked it up, what was paid, and whether the registration record should have changed.",
 
-    "Without a clear paper trail, you may have to spend time disputing toll notices, parking fines, camera infringements, or questions about a vehicle you no longer control. Keep proof even when the buyer seems trustworthy.",
+    "Without a clear paper trail, you may have to spend time disputing toll notices, parking fines, camera fines, or questions about a car you no longer control. Keep proof even when the buyer seems trustworthy.",
 
     "## What to do if the vehicle is unregistered or being scrapped",
 
-    "If the vehicle is already unregistered, there is no active registration to cancel, but both parties should keep the signed unregistered-sale record. Queensland says a vehicle sold for parts must be deregistered before sale. If it is currently registered and the transaction is a for-parts sale, ensure the registration is cancelled and complete the applicable plate-surrender, retention, or declaration step before completing the sale or handing over the vehicle.",
+    "If the car is already unregistered, there is no active registration to cancel, but you and the buyer should both keep the signed unregistered-sale record. Queensland says a vehicle sold for parts must be deregistered before sale. If the car is registered and you are selling it for parts, make sure the registration is cancelled. Complete the plate-surrender, retention or declaration step that applies before you finish the sale or hand over the car.",
 
-    "Caraway can assess unwanted, damaged, scrap, unregistered, and non-running vehicles within its confirmed Brisbane service area. If you are using [cash for cars in Brisbane](/cash-for-cars-brisbane), confirm the buyer identity and transaction path before pickup and keep your own receipt and official confirmation.",
+    "Caraway quotes on unwanted, damaged, scrap, unregistered and non-running cars in Brisbane. If you use [cash for cars in Brisbane](/cash-for-cars-brisbane), confirm who the buyer is and what kind of sale it is before pickup. Keep your own receipt and the official confirmation.",
 
     "## What to do with number plates",
 
-    "Number plate rules depend on whether the vehicle is transferred, the registration is cancelled, and whether the plates are standard, customised, or personalised. Queensland Transport says plates generally need to be surrendered when registration is cancelled unless an exception applies. For more detail, read our guide to [number plates when selling a car in QLD](/blog/number-plates-when-selling-car-qld).",
+    "Number plate rules depend on whether the car is transferred, whether the registration is cancelled, and whether the plates are standard, customised or personalised. Queensland Transport says plates generally need to be surrendered when registration is cancelled, unless an exception applies. For more detail, read our guide to [number plates when selling a car in QLD](/blog/number-plates-when-selling-car-qld).",
 
     "If you have personalised or customised plates, check the current plate rules before the sale. Those plates may need extra steps and should not be treated like ordinary plates.",
 
@@ -43,17 +43,17 @@ export const post: RawBlogPostEntry = {
 
     "Keep a receipt or written sale record showing the date and time of sale, vehicle details, VIN, registration if any, odometer reading if available, buyer and seller details, agreed price, and payment method. Keep copies of texts, emails, quote confirmations, pickup photos, and any transfer documents.",
 
-    "For vehicles collected by tow truck, it can help to keep a photo of the car being loaded and a copy of the buyer's business details.",
+    "If the car is picked up by tow truck, it can help to keep a photo of it being loaded and a copy of the buyer's business details.",
 
     "## Want help selling a car that is ready to go?",
 
-    "Caraway can assess unwanted, damaged, scrap, unregistered, and non-running vehicles within its confirmed Brisbane service area. Use the [free quote form](/#quote-form), [contact us](/contact), or call 0481 438 444. If Caraway makes an offer and you accept it, the collection window, payment arrangement, paperwork, and included-pickup conditions are confirmed before dispatch.",
+    "Get an instant quote from Caraway for an unwanted, damaged, scrap, unregistered or non-running car in Brisbane. Use the [free quote form](/#quote-form), [contact us](/contact), or call 0481 438 444. If you accept Caraway's offer, towing is free and you are paid in cash before pickup.",
 
     "## FAQ",
 
     "### Should I cancel rego before selling my car?",
 
-    "It depends on how the vehicle is being sold. Cancelling rego before sale can change whether the car can be driven and how it is transferred, so check Queensland Transport guidance first.",
+    "It depends on how you are selling the car. Cancelling rego before the sale can change whether the car can be driven and how it is transferred, so check Queensland Transport guidance first.",
 
     "### What if I sold my car and still received a toll or fine?",
 
@@ -67,7 +67,7 @@ export const post: RawBlogPostEntry = {
     {
       question: "Should I cancel rego before selling my car?",
       answer:
-        "It depends on how the vehicle is being sold. Cancelling rego before sale can change whether the car can be driven and how it is transferred, so check Queensland Transport guidance first.",
+        "It depends on how you are selling the car. Cancelling rego before the sale can change whether the car can be driven and how it is transferred, so check Queensland Transport guidance first.",
     },
     {
       question: "What if I sold my car and still received a toll or fine?",

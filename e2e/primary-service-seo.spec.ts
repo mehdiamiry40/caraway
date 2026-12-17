@@ -107,7 +107,7 @@ test("the homepage leads with the written offer and sends sell-my-car intent to 
   page,
 }) => {
   const title =
-    "Written Offer to Sell Your Car in Brisbane | Pickup Included | Caraway";
+    "Written Offer to Sell Your Car in Brisbane | Free Towing | Caraway";
   const response = await page.goto("/");
 
   expect(response?.status()).toBe(200);

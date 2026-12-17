@@ -5,9 +5,9 @@ import { cn } from "@/lib/utils";
 
 const steps = [
   { title: "Tell us about your car", description: "Make, model, year and photos." },
-  { title: "Get a confirmed offer", description: "In writing, before pickup." },
-  { title: "We come to you", description: "Pickup included when we buy." },
-  { title: "Get paid", description: "As agreed, with a receipt." },
+  { title: "Get an instant quote", description: "Then the offer in writing." },
+  { title: "We come to you", description: "Free towing." },
+  { title: "Get paid", description: "Cash, before pickup." },
 ] as const;
 
 interface HowItWorksProps {
@@ -62,12 +62,12 @@ export function HowItWorks({ showHeader = true }: HowItWorksProps) {
             href="/#quote-form"
             className={cn(buttonVariants(), "group")}
           >
-            Start your quote
+            Get my quote
             <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
           </Link>
           {showHeader && (
             <Link href="/how-it-works" className="link-arrow text-center text-[1.0625rem]">
-              Read the full quote, pickup and payment process
+              See each step in detail
               <ArrowRight aria-hidden="true" />
             </Link>
           )}

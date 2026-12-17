@@ -83,11 +83,11 @@ export const OPENING_HOURS: ReadonlyArray<{
   },
 ];
 
-export const PRICE_RANGE_LABEL = "Vehicle-specific quotes";
+export const PRICE_RANGE_LABEL = "Free instant quote";
 
 export const LEGAL_DATE_ISO = {
   privacyLastUpdated: "2026-09-05",
-  termsLastUpdated: "2026-08-07",
+  termsLastUpdated: "2026-12-17",
 } as const;
 
 const LEGAL_MONTH_LABELS = [
@@ -159,11 +159,12 @@ export const VEHICLE_DATA_DATASET_UPDATED = "2026-08-13";
 /** Human-readable sitemap updated when the vehicle-data resource was added. */
 export const SITE_MAP_CONTENT_UPDATED = "2026-08-10";
 
+/** The offer, in the owner's words. The first three lead every page hero. */
 export const PROMISE_POINTS = [
-  "Offer based on supplied details",
-  "Collection window confirmed",
-  "Pickup included when we buy",
-  "Vehicle checked before loading",
-  "Payment arrangement confirmed",
+  "Instant quote",
+  "Free towing",
+  "Cash payment before pickup",
+  "Price in writing",
+  "Pickup time booked with you",
   "Receipt and buyer details",
 ] as const;

@@ -4,97 +4,97 @@ export const faqs = [
   {
     question: "How does cash for cars work in Brisbane?",
     answer:
-      "Request a free, no-obligation quote, then agree on the collection terms, payment method, and pickup time before completing the sale paperwork that applies to your vehicle. When Caraway buys and the supplied vehicle and access details match, pickup is included. Timing and payment are confirmed for each accepted job.",
+      "Call us or send the quote form for a free instant quote. If you're happy with the price, we put it in writing and book a pickup time with you. Towing is free. We pay you cash before pickup and give you a receipt.",
   },
   {
     question: "How much cash will I get for my car in Brisbane?",
     answer:
-      "There is no reliable fixed price without the vehicle details. Make, model, year, kilometres, condition, completeness, location, access, and current resale, parts and metal demand all affect a cash for cars offer in Brisbane. Caraway reviews those details and gives you a written figure before anything is booked.",
+      "It depends on the car. The make, model, year, kilometres, condition, missing parts and where the car is all change the price. So does Brisbane demand for resale, parts and metal. Get an instant quote and we give you the price in writing before anything is booked.",
   },
   {
     question: "Who pays the most for cars in Brisbane?",
     answer:
-      "No single buyer pays the most for every vehicle. Give each buyer the same vehicle, condition, location, and access details, then compare the written net amount after any deductions, plus pickup terms, payment timing, revision conditions, and the buyer's identity.",
+      "No one buyer pays the most for every car. Give each buyer the same details, then compare the written price after any deductions. Check the towing cost, when you get paid and who the buyer is.",
   },
   {
     question: "What affects the amount I may be offered?",
     answer:
-      "There is no fixed amount for every vehicle. A quote depends on the vehicle's make, model, year, condition, completeness, location, access, and current market demand. Supply accurate details so the buyer can explain the assessment before you decide.",
+      "The make, model, year, condition, missing parts, where the car is, and current demand. Give us accurate details and we can explain the price before you decide.",
   },
   {
     question: "How do you calculate my car offer?",
     answer:
-      "Your offer depends on the vehicle's make, model, year, condition, location, whether it is complete, whether it can roll, and current parts or resale demand. Scrap vehicles usually receive lower offers, while newer, complete, repairable, or high-demand vehicles may receive higher offers.",
+      "We look at the make, model, year and condition, whether the car is complete and can roll, where it is, and current demand for parts or resale. Scrap cars usually get lower offers. Newer, complete, repairable or in-demand cars usually get higher ones.",
   },
   {
-    question: "How are pickup costs handled?",
+    question: "Is towing free?",
     answer:
-      "Pickup is included when Caraway buys the vehicle and the supplied vehicle, location, and access details match. Confirm the collection terms before accepting the quote; changed or undisclosed details may require a revised arrangement.",
+      "Yes. Towing is free when we buy your car. Tell us where the car is parked and how to reach it so we send the right truck.",
   },
   {
     question: "How fast do I get paid for my car?",
     answer:
-      "The payment method and timing are confirmed for each accepted job before collection. Do not release a vehicle until the agreed payment has been confirmed using the method set out for your sale.",
+      "You get paid in cash before pickup. Don't hand over the car until you've been paid.",
   },
   {
     question: "What types of cars do you buy in Brisbane?",
     answer:
-      "Caraway assesses many old, damaged, scrap, unregistered, and non-running cars, as well as selected utes, 4WDs, SUVs, vans, trucks, and fleet vehicles. Whether Caraway can buy a particular vehicle depends on its details, location, access, and current demand.",
+      "Old, damaged, scrap, unregistered and non-running cars, plus utes, 4WDs, SUVs, vans, trucks and fleet vehicles. We can't buy every car, so send us the details for an instant quote.",
   },
   {
     question: "Do I need a Roadworthy Certificate (RWC) to sell?",
     answer:
-      "We can assess your car as-is without a safety certificate. Queensland requirements depend on the vehicle's registration status and the type of sale, so we confirm the relevant paperwork before pickup and recommend checking current TMR guidance.",
+      "We quote on your car as it is, without a safety certificate. Queensland rules depend on the car's rego status and the type of sale, so check current TMR guidance. We go through the paperwork with you before pickup.",
   },
   {
     question: "What paperwork do I need to sell my car?",
     answer:
-      "Bring current photo ID and any registration, finance, insurer, or ownership documents you have. We provide a receipt and buyer details, while you complete and retain confirmation of the seller-side TMR steps that apply.",
+      "Bring your photo ID and any rego, finance, insurance or ownership papers you have. We give you a receipt with our details. You do the seller's TMR steps that apply and keep proof that you did.",
   },
   {
     question: "Which Brisbane areas do you service?",
     answer:
-      "Caraway handles enquiries from Greater Brisbane, including the inner city, north, south, east, and west. Availability depends on the suburb, vehicle, site access, and truck scheduling, so confirm your location when requesting a quote.",
+      "Greater Brisbane: the inner city, north, south, east and west. Tell us your suburb when you ask for a quote and we confirm we can pick up there.",
   },
   {
     question: "Can I sell a car that isn't registered or has no plates?",
     answer:
-      "A vehicle does not need current registration to be assessed for purchase, but you must be entitled to sell it and complete the paperwork that applies. Caraway confirms eligibility from the vehicle, ownership, location, and access details you provide.",
+      "Yes. A car doesn't need current rego for us to quote on it. You must have the right to sell it and do the paperwork that applies.",
   },
   {
     question: "Is there any obligation when I request a quote?",
     answer:
-      "No. Requesting a quote is free and does not oblige you to accept it. Review the proposed price, pickup terms, timing, and payment method before deciding whether to proceed.",
+      "No. The quote is free and you don't have to accept it.",
   },
   {
     question: "What happens to my car after you buy it?",
     answer:
-      "Depending on the vehicle's condition, it may be resold, used for parts, or sent to an appropriate specialist for dismantling and material recovery.",
+      "It depends on the car. It may be resold, used for parts, or sent to a specialist for dismantling and recycling.",
   },
   {
     question: "How will you pay me?",
     answer:
-      "We agree the payment method before pickup. Depending on the sale and operational arrangements, payment may be made in cash or by cleared bank transfer, and it is confirmed before the vehicle leaves your property.",
+      "In cash, before pickup. If you'd rather a bank transfer, tell us when you accept the offer.",
   },
   {
     question: "Do I need to pay tax on the sale?",
     answer:
-      "Tax treatment depends on how you owned and used the vehicle and whether the sale is private or connected with a business. Keep the sale receipt and ask a registered tax adviser or check current ATO guidance for advice that fits your circumstances.",
+      "It depends on how you owned and used the car, and whether the sale is private or part of a business. Keep your receipt and ask a registered tax adviser or check current ATO guidance.",
   },
   {
     question: "Can you pick up on weekends?",
     answer:
-      "Weekend collection may be available. The pickup day and time depend on the location, access, and truck schedule and are confirmed for each accepted job.",
+      "Weekend pickup may be available. We book the day and time with you when you accept the offer.",
   },
   {
     question: "Can I change my mind after getting a quote?",
     answer:
-      "A quote is free and no-obligation, so you do not have to accept it. If you accept and book a collection, tell Caraway promptly if your plans change and refer to the terms confirmed for that job.",
+      "Yes. The quote is free and you don't have to accept it. If you accept and book a pickup, tell us as soon as you can if your plans change.",
   },
   {
     question: "Do you buy multiple cars at once?",
     answer:
-      "Caraway can assess multi-vehicle enquiries such as estate, yard, or fleet clearances. Provide details and access information for every vehicle so eligibility, pricing, pickup terms, timing, and payment can be confirmed for the job.",
+      "Yes. We quote on estate, yard and fleet clearances. Send the details and location of each car.",
   },
 ];
 

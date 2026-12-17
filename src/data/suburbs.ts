@@ -35,19 +35,19 @@ export const suburbs: SuburbPage[] = [
   {
     slug: "toowong",
     updatedAt: "2026-10-18",
-    title: "Car Removal Toowong | Cash for Cars & Pickup",
+    title: "Car Removal Toowong | Cash for Cars, Free Towing",
     metaDescription:
-      "Car removal Toowong for unregistered, damaged, or non-running cars. Request a quote; pickup is included when Caraway buys, subject to access and availability.",
+      "Car removal Toowong for unregistered, damaged or non-running cars. Instant quote, free towing and cash payment before pickup.",
     h1: "Cash for Cars Toowong",
     intro:
-      "Request a quote for a car in Toowong, Auchenflower, Taringa, St Lucia, Indooroopilly, or nearby inner-west suburbs. If Caraway agrees to buy the vehicle, pickup is included and the timing and payment method are confirmed before collection.",
+      "Get an instant quote for a car in Toowong, Auchenflower, Taringa, St Lucia, Indooroopilly or nearby inner-west suburbs. When Caraway buys your car, towing is free and you are paid in cash before pickup.",
     regionName: "Toowong and Brisbane's inner west",
     localContent:
-      "Inner-west pickups can involve apartment basements, shared driveways, steep streets, and limited loading space. Those details affect which collection method is suitable, so include the exact parking position, clearance height, ramp access, and whether the vehicle starts, steers, and rolls. For a car on a busy road or in restricted parking, Caraway will confirm whether there is a safe loading position or whether the vehicle needs to be moved first.",
+      "Inner-west pickups often mean apartment basements, shared driveways, steep streets and little room to load. Tell us exactly where the car is parked, the clearance height, the ramp, and whether the car starts, steers and rolls. If the car is on a busy road or in restricted parking, we check there is a safe spot to load it, or whether it needs to be moved first.",
     serviceDetails:
-      "Caraway considers registered and unregistered cars in a range of conditions, including vehicles with mechanical faults, accident damage, flat tyres, missing keys, or expired registration. The quote depends on the year, make, model, condition, completeness, location, ownership information, and pickup access. Photos of the vehicle and parking area help avoid surprises before a collection is booked. Enquiries from Toowong and Brisbane's inner west follow the same cash for cars Brisbane process as the rest of our service area: details first, a written offer, then a confirmed collection.",
+      "Caraway quotes on registered and unregistered cars, including cars with mechanical faults, accident damage, flat tyres, missing keys or expired rego. The price depends on the year, make, model, condition, what's missing and where the car is. Have proof the car is yours to sell. Photos of the car and the parking spot avoid surprises. Toowong and the inner west get the same cash for cars Brisbane process as everywhere else we cover: an instant quote, the offer in writing, then pickup.",
     whyUs:
-      "You receive the proposed offer and collection requirements before accepting. If a purchase goes ahead, Caraway confirms the pickup window and agreed payment method, checks the seller's authority to sell, and provides buyer details and a receipt for your records. Pickup availability remains subject to the vehicle details, safe access, and the collection schedule.",
+      "You get the price in writing before you say yes. When you accept, we book a pickup time with you and pay you cash before pickup. We check the car is yours to sell and give you a receipt with our details. We book the pickup once we know a truck can reach the car safely.",
     nearbyAreaNames: [
       "Auchenflower",
       "Taringa",
@@ -56,31 +56,31 @@ export const suburbs: SuburbPage[] = [
       "Paddington",
     ],
     pickupAccessNotes: [
-      "For basement or stack parking, provide the clearance height, ramp angle, parking level, and whether the car can be moved to an accessible bay.",
-      "For a steep driveway or narrow street, send photos showing the approach, turning space, and the vehicle's position.",
-      "For kerbside parking, confirm that the vehicle is legally parked and that a suitable loading position is available.",
+      "Basement or stacker parking: tell us the clearance height, ramp angle and parking level, and whether the car can be moved to a bay a truck can reach.",
+      "Steep driveway or narrow street: send photos of the approach, the turning space and where the car sits.",
+      "Kerbside parking: check the car is legally parked and there is somewhere safe to load it.",
     ],
     localSellingPoints: [
-      "Pickup included when Caraway buys",
-      "Access checked before collection is booked",
-      "Offer and agreed payment method confirmed in advance",
-      "Receipt and buyer details supplied for your records",
+      "Free towing",
+      "Cash payment before pickup",
+      "Access checked before pickup is booked",
+      "Receipt with our details",
     ],
     localFaqs: [
       {
         question: "Can Caraway collect from a Toowong basement car park?",
         answer:
-          "Sometimes. Clearance height, ramp access, turning room, parking level, and whether the car rolls determine the suitable method. Send those details before booking so Caraway can confirm whether collection is possible.",
+          "Sometimes. It depends on the clearance height, the ramp, the turning room, the parking level and whether the car rolls. Send those details before booking so we can tell you if it can be done.",
       },
       {
         question: "Can I request a quote for an unregistered car in Toowong?",
         answer:
-          "Yes. Include proof-of-ownership details, the registration status, the vehicle condition, and its exact parking position. Caraway will confirm any sale and collection requirements before you accept.",
+          "Yes. Tell us the rego status, the condition and exactly where the car is parked, and have proof the car is yours. Towing is free when we buy.",
       },
       {
         question: "How soon can pickup be available in Toowong?",
         answer:
-          "It may be available, but it is not guaranteed. Timing depends on the vehicle, safe access, your availability, and the collection schedule. Caraway confirms the window before pickup.",
+          "We book a pickup time with you. It depends on the car, the access and when you're free, so we don't promise a day until it's booked.",
       },
     ],
     internalLinks: [
@@ -89,26 +89,26 @@ export const suburbs: SuburbPage[] = [
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
-      "Send the vehicle details and a clear description of the Toowong pickup location. Caraway will confirm the offer, access requirements, and available collection window before you decide.",
+      "Send the car's details and tell us where it is parked in Toowong. You get an instant quote and the price in writing before you decide.",
     nearbySuburbs: ["kenmore"],
     relatedServices: ["car-removal-brisbane"],
   },
   {
     slug: "logan",
     updatedAt: "2026-10-18",
-    title: "Cash for Cars Logan | Vehicle Pickup Options",
+    title: "Cash for Cars Logan | Instant Quote, Free Towing",
     metaDescription:
-      "Request a quote for a car in Logan. Caraway confirms the offer, access, payment method, and available pickup window before collection.",
+      "Cash for cars Logan: instant quote, free towing and cash payment before pickup. Tell us about your car and where it is in Logan.",
     h1: "Cash for Cars Logan",
     intro:
-      "Caraway quotes on vehicles across Logan, including Logan Central, Woodridge, Slacks Creek, Marsden, Crestmead, Springwood, and Beenleigh. Pickup is included when Caraway buys, subject to the agreed address, vehicle condition, safe access, and availability.",
+      "Caraway quotes on cars across Logan, including Logan Central, Woodridge, Slacks Creek, Marsden, Crestmead, Springwood and Beenleigh. When we buy your car, towing is free and you are paid in cash before pickup.",
     regionName: "Logan City",
     localContent:
-      "Logan enquiries cover dense residential streets, workshop yards, larger suburban blocks, and semi-rural properties. Before quoting on collection, Caraway needs to know whether the car is on concrete, gravel, soft ground, or inside a shed; whether gates and driveways allow suitable access; and whether the wheels turn and the vehicle can roll. For outer Logan addresses, the exact suburb and pickup position help determine scheduling before an offer is accepted.",
+      "Logan pickups range from tight residential streets and workshop yards to big suburban blocks and semi-rural properties. Tell us if the car is on concrete, gravel or soft ground, or inside a shed. Tell us if the gates and driveway are wide enough for a truck, and if the wheels turn and the car rolls. For outer Logan, the exact suburb and where the car sits help us book the pickup.",
     serviceDetails:
-      "Cars with expired registration, mechanical faults, body damage, high kilometres, missing keys, or non-running engines can be assessed. Provide the year, make, model, condition, ownership information, registration status, and clear photos. If the vehicle has seized wheels, major structural damage, or difficult yard access, disclose that before booking so suitable collection arrangements can be considered. Enquiries from Logan City follow the same cash for cars Brisbane process as the rest of our service area: details first, a written offer, then a confirmed collection.",
+      "We quote on cars with expired rego, mechanical faults, body damage, high kilometres, missing keys or engines that don't run. Send the year, make, model, condition, rego status and clear photos, and have proof the car is yours. Tell us before booking about seized wheels, major structural damage or hard yard access, so we bring the right truck. Logan gets the same cash for cars Brisbane process as everywhere else we cover: an instant quote, the offer in writing, then pickup.",
     whyUs:
-      "Caraway sets out the proposed offer and any pickup conditions before the seller commits. When a purchase is agreed, the collection window and payment method are confirmed, and payment is handled according to that agreement before the vehicle leaves. The seller receives a receipt and buyer details to retain with their Queensland disposal records.",
+      "You get the price in writing before you commit. When you accept, we book a pickup time with you and pay you cash before the car leaves. You get a receipt with our details to keep with your Queensland disposal records.",
     nearbyAreaNames: [
       "Logan Central",
       "Woodridge",
@@ -117,31 +117,31 @@ export const suburbs: SuburbPage[] = [
       "Crestmead",
     ],
     pickupAccessNotes: [
-      "For yards and larger blocks, describe the driveway surface, gate width, ground firmness, and turning space.",
-      "For a workshop pickup, provide the business hours, contact person, keys location, and any storage or release requirements.",
-      "For a non-running car, confirm whether it steers, rolls, has inflated tyres, and is blocked by another vehicle.",
+      "Yards and larger blocks: tell us the driveway surface, gate width, how firm the ground is and the turning space.",
+      "Workshop pickup: give us the business hours, who to ask for, where the keys are and anything the workshop needs before it releases the car.",
+      "Non-running car: tell us if it steers and rolls, if the tyres hold air and if another car is blocking it.",
     ],
     localSellingPoints: [
-      "Logan address and access checked before booking",
-      "Registered and unregistered vehicles considered",
-      "Pickup included when Caraway buys",
-      "Clear offer, payment method, and receipt",
+      "Free towing",
+      "Cash payment before pickup",
+      "Registered and unregistered cars",
+      "Price in writing, with a receipt",
     ],
     localFaqs: [
       {
         question: "Does Caraway quote across Logan or only Logan Central?",
         answer:
-          "Caraway accepts enquiries from the wider Logan area. Collection depends on the exact address, vehicle details, safe access, and schedule, so those points are confirmed before a purchase is agreed.",
+          "Across the wider Logan area. Pickup depends on the exact address, the car and safe access, so we check those before you accept.",
       },
       {
         question: "Can a non-running car be collected from a Logan yard?",
         answer:
-          "It may be possible. Send photos of the car and access route, and explain the surface, gate width, obstacles, wheel condition, and whether the vehicle steers and rolls.",
+          "Often, yes. Send photos of the car and the way in, and tell us about the ground, the gate width, anything in the way, the wheels, and whether the car steers and rolls.",
       },
       {
         question: "How quickly can a Logan pickup be arranged?",
         answer:
-          "Same- or next-day pickup may be available, but timing depends on the suburb, vehicle, access, seller availability, and collection schedule. The window is confirmed before booking.",
+          "We book a pickup time with you. It depends on the suburb, the car, the access and when you're free, so we don't promise a day until it's booked.",
       },
     ],
     internalLinks: [
@@ -150,26 +150,26 @@ export const suburbs: SuburbPage[] = [
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
-      "Tell Caraway the Logan suburb, vehicle condition, and exact access setup. You will receive the proposed offer and available pickup arrangements before deciding whether to proceed.",
+      "Tell us the Logan suburb, the car's condition and how a truck gets to it. You get an instant quote and the price in writing before you decide.",
     nearbySuburbs: ["springwood", "beenleigh"],
     relatedServices: ["car-removal-brisbane"],
   },
   {
     slug: "kenmore",
     updatedAt: "2026-10-18",
-    title: "Car Buyers Kenmore | Cash for Cars & Pickup",
+    title: "Car Buyers Kenmore | Cash for Cars, Free Towing",
     metaDescription:
-      "Looking for car buyers in Kenmore? Request a vehicle-specific quote from Caraway. Pickup is included when Caraway buys, subject to access and availability.",
+      "Looking for car buyers in Kenmore? Get an instant quote from Caraway, with free towing and cash payment before pickup.",
     h1: "Cash for Cars Kenmore",
     intro:
-      "Caraway accepts vehicle quote requests for Kenmore and nearby western suburbs. Enquiries are also welcome from Chapel Hill, Fig Tree Pocket, Brookfield, Bellbowrie, and The Gap. Caraway confirms whether it can buy the vehicle and the available pickup arrangements before you accept.",
+      "Caraway quotes on cars in Kenmore and nearby western suburbs, including Chapel Hill, Fig Tree Pocket, Brookfield, Bellbowrie and The Gap. When we buy your car, towing is free and you are paid in cash before pickup.",
     regionName: "Kenmore and western Brisbane",
     localContent:
-      "Western-suburb properties can have sloping driveways, narrow approaches, low carports, or vehicles stored away from the street. Explain the access from the road to the car rather than supplying only the suburb. Photos showing the driveway, gates, overhead clearance, turning room, and any slope help Caraway assess whether collection is practical and what information is still needed.",
+      "Western-suburb homes often have sloping driveways, narrow approaches, low carports, or cars stored well back from the street. Tell us how to get from the road to the car, not just the suburb. Photos of the driveway, gates, overhead clearance, turning room and any slope show us whether a truck can reach it.",
     serviceDetails:
-      "Caraway can assess older, damaged, unregistered, high-kilometre, and non-running vehicles. The offer is based on the vehicle and market information available at the time, including condition, completeness, location, and access. If the car has flat tyres, no keys, locked steering, seized brakes, or cannot be reached from a firm driveway, include that in the first enquiry. Enquiries from Kenmore and western Brisbane follow the same cash for cars Brisbane process as the rest of our service area: details first, a written offer, then a confirmed collection.",
+      "Caraway quotes on older, damaged, unregistered, high-kilometre and non-running cars. The price is based on the car and the market at the time, including condition, what's missing, where it is and the access. Tell us up front about flat tyres, no keys, locked steering, seized brakes, or a car that can't be reached from a firm driveway. Kenmore and western Brisbane get the same cash for cars Brisbane process as everywhere else we cover: an instant quote, the offer in writing, then pickup.",
     whyUs:
-      "When comparing car buyers for a Kenmore vehicle, check the written net offer, pickup conditions, payment timing, revision conditions, and buyer identity. Caraway confirms the vehicle being purchased, its offer and conditions, the payment arrangement, and the collection window before pickup. If the purchase proceeds, the seller receives a receipt and buyer details for their records.",
+      "When you compare car buyers for a Kenmore car, check the written price after any costs, what the pickup involves, when you are paid, when the price can change, and who the buyer is. With Caraway the price is in writing, towing is free, and you are paid in cash before pickup. You get a receipt with our details.",
     nearbyAreaNames: [
       "Chapel Hill",
       "Fig Tree Pocket",
@@ -178,31 +178,31 @@ export const suburbs: SuburbPage[] = [
       "The Gap",
     ],
     pickupAccessNotes: [
-      "Photograph steep or curved driveways from both the street and the vehicle position.",
-      "Measure low carport, garage, or basement clearance and note any gates or sharp turns.",
-      "For a car away from a sealed driveway, describe the surface and distance from firm vehicle access.",
+      "Photograph a steep or curved driveway from the street and from where the car sits.",
+      "Measure a low carport, garage or basement, and note any gates or sharp turns.",
+      "If the car is off the sealed driveway, tell us the surface and how far it is from firm ground a truck can use.",
     ],
     localSellingPoints: [
-      "Western Brisbane enquiries assessed by exact address",
-      "Difficult access discussed before booking",
-      "Pickup included when Caraway buys",
-      "Agreed offer and payment method confirmed first",
+      "Free towing",
+      "Cash payment before pickup",
+      "Hard access talked through before booking",
+      "Price in writing first",
     ],
     localFaqs: [
       {
         question: "Can Caraway collect from a steep Kenmore driveway?",
         answer:
-          "It depends on the slope, surface, turning room, overhead clearance, vehicle position, and whether the car rolls. Send photos so Caraway can assess access before a collection is offered.",
+          "It depends on the slope, the surface, the turning room, the overhead clearance, where the car sits and whether it rolls. Send photos so we can check before we book.",
       },
       {
         question: "Does Caraway cover The Gap and outer western suburbs?",
         answer:
-          "Enquiries are welcome from The Gap and western Brisbane. Availability depends on the exact address, vehicle, access, and collection schedule and is confirmed before you accept an offer.",
+          "Yes, we take enquiries from The Gap and western Brisbane. Pickup depends on the exact address, the car and the access, and we check that before you accept an offer.",
       },
       {
         question: "What details help with a Kenmore quote?",
         answer:
-          "Provide the year, make, model, kilometres, registration status, condition, ownership information, photos, and a clear description of where the car is parked and whether it starts and rolls.",
+          "The year, make, model, kilometres, rego status, condition and photos, plus where the car is parked and whether it starts and rolls. Have proof the car is yours.",
       },
     ],
     internalLinks: [
@@ -210,26 +210,26 @@ export const suburbs: SuburbPage[] = [
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
-      "Include photos of the vehicle and its access route with your Kenmore enquiry. Caraway will confirm what it can offer and whether pickup is available for that location.",
+      "Send photos of the car and the way in with your Kenmore enquiry. You get an instant quote, and we tell you if we can pick up from that spot.",
     nearbySuburbs: ["toowong"],
     relatedServices: ["sell-my-car-brisbane", "car-removal-brisbane"],
   },
   {
     slug: "springwood",
     updatedAt: "2026-10-18",
-    title: "Cash for Cars Springwood | Quote and Pickup Options",
+    title: "Cash for Cars Springwood | Quote & Free Towing",
     metaDescription:
-      "Request a vehicle quote in Springwood, Daisy Hill, Underwood, or Rochedale South. Pickup is included when Caraway buys, subject to availability.",
+      "Cash for cars Springwood, Daisy Hill, Underwood and Rochedale South. Instant quote, free towing and cash payment before pickup.",
     h1: "Cash for Cars Springwood",
     intro:
-      "Caraway accepts vehicle enquiries from Springwood, Daisy Hill, Underwood, Rochedale South, and nearby Logan suburbs. The offer, safe-access requirements, payment method, and available collection window are confirmed before a purchase proceeds.",
+      "Caraway quotes on cars in Springwood, Daisy Hill, Underwood, Rochedale South and nearby Logan suburbs. When we buy your car, towing is free and you are paid in cash before pickup.",
     regionName: "Springwood and north-east Logan",
     localContent:
-      "A Springwood pickup may be at a house, unit complex, workshop, commercial property, or roadside location. Provide the exact position and explain whether there is room for safe loading away from moving traffic. For gated complexes or business sites, include access hours and the contact who can authorise entry and release the vehicle.",
+      "A Springwood pickup might be at a house, a unit complex, a workshop, a business or the side of the road. Tell us exactly where the car is and whether there is room to load it safely away from traffic. For a gated complex or a business, tell us the access hours and who can let us in and release the car.",
     serviceDetails:
-      "Caraway considers cars with mechanical faults, accident damage, expired registration, high kilometres, or no current roadworthy. The year, make, model, condition, completeness, ownership information, and access all affect the quote and pickup plan. A non-running vehicle should be described accurately, including whether it steers, rolls, has keys, and has usable tyres. Enquiries from Springwood and north-east Logan follow the same cash for cars Brisbane process as the rest of our service area: details first, a written offer, then a confirmed collection.",
+      "Caraway quotes on cars with mechanical faults, accident damage, expired rego, high kilometres or no current roadworthy. The year, make, model, condition, what's missing and the access all affect the price and the pickup. Describe a non-running car accurately: whether it steers and rolls, whether there are keys, and whether the tyres are usable. Have proof the car is yours. Springwood and north-east Logan get the same cash for cars Brisbane process as everywhere else we cover: an instant quote, the offer in writing, then pickup.",
     whyUs:
-      "Caraway confirms the commercial and practical details in advance instead of treating the suburb name as enough information. When a purchase is agreed, the seller knows the offer, collection window, payment method, and documents to retain. Pickup is included only when Caraway buys the vehicle and can confirm safe access.",
+      "We sort out the price and the practical details first. A suburb name isn't enough to plan a pickup. When you accept, you know the price, the pickup time, how you are paid and which papers to keep. Towing is free when Caraway buys the car, and you are paid in cash before pickup.",
     nearbyAreaNames: [
       "Daisy Hill",
       "Underwood",
@@ -238,31 +238,31 @@ export const suburbs: SuburbPage[] = [
       "Shailer Park",
     ],
     pickupAccessNotes: [
-      "For a unit or gated complex, confirm gate access, visitor-bay rules, clearance, and any booking requirements.",
-      "For a workshop or commercial site, provide opening hours, the release contact, and where the keys are held.",
-      "For a vehicle near a busy road, identify a safe and legal loading position before collection is booked.",
+      "Unit or gated complex: tell us about gate access, visitor-bay rules, clearance and any booking rules.",
+      "Workshop or business: give us the opening hours, who releases the car and where the keys are.",
+      "Car near a busy road: find a safe, legal spot to load before pickup is booked.",
     ],
     localSellingPoints: [
-      "Springwood and nearby Logan suburbs considered",
-      "Residential and workshop access checked in advance",
-      "Pickup included with an agreed purchase",
-      "Offer and payment arrangements recorded before collection",
+      "Free towing",
+      "Cash payment before pickup",
+      "Home and workshop access checked first",
+      "Price in writing first",
     ],
     localFaqs: [
       {
         question: "Can Caraway collect from a Springwood workshop?",
         answer:
-          "It may be possible. Provide the workshop's access hours, contact person, release requirements, key location, and any storage fees or permissions that must be resolved first.",
+          "Often, yes. Tell us the workshop's hours, who to ask for, what it needs before releasing the car, where the keys are, and any storage fees or permissions to sort out first.",
       },
       {
         question: "Can I request a quote for a damaged car in Springwood?",
         answer:
-          "Yes. Describe the damage, whether the vehicle starts, steers, and rolls, and send clear photos. Caraway will confirm whether it can buy and collect the vehicle.",
+          "Yes. Describe the damage, tell us if the car starts, steers and rolls, and send clear photos. We tell you if we can buy it and pick it up.",
       },
       {
-        question: "Is collection included in a Springwood sale?",
+        question: "Is towing free in Springwood?",
         answer:
-          "Pickup is included when Caraway agrees to buy the vehicle and confirms suitable access. The collection window and any conditions are set out before you accept.",
+          "Yes. Towing is free when Caraway buys your car. We book the pickup time with you before you accept.",
       },
     ],
     internalLinks: [
@@ -270,7 +270,7 @@ export const suburbs: SuburbPage[] = [
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
-      "Send the Springwood address, vehicle details, and access information. Caraway will confirm the proposed offer and collection options before you commit.",
+      "Send the Springwood address, the car's details and how a truck gets to it. You get an instant quote and the price in writing before you commit.",
     nearbySuburbs: ["logan", "beenleigh"],
     relatedServices: ["sell-my-car-brisbane", "car-removal-brisbane"],
   },
@@ -279,17 +279,17 @@ export const suburbs: SuburbPage[] = [
     updatedAt: "2026-11-30",
     title: "Cash for Cars Moreton Bay & Redcliffe",
     metaDescription:
-      "Cash for cars Moreton Bay and Redcliffe: request a vehicle quote. Pickup is included when Caraway buys, subject to location, access, and availability.",
+      "Cash for cars Moreton Bay and Redcliffe: instant quote, free towing and cash payment before pickup. Tell us about your car and where it is.",
     h1: "Cash for Cars Redcliffe and Moreton Bay",
     intro:
-      "Request a quote for a vehicle in Redcliffe, Kippa-Ring, Clontarf, Margate, Scarborough, North Lakes, Caboolture, or another Moreton Bay address. Caraway confirms coverage, the offer, and pickup availability for the exact location before you accept.",
+      "Get an instant quote for a car in Redcliffe, Kippa-Ring, Clontarf, Margate, Scarborough, North Lakes, Caboolture or anywhere else in Moreton Bay. We check we can pick up from your exact address before you accept. Towing is free and you are paid in cash before pickup.",
     regionName: "Redcliffe and Moreton Bay",
     localContent:
-      "The Redcliffe Peninsula and wider Moreton Bay area include apartment parking, residential driveways, workshop sites, and addresses farther from central Brisbane. For an accurate collection assessment, provide the suburb, exact parking position, street or driveway access, and whether the vehicle starts and rolls. Coastal exposure, visible rust, flood or salt-water contact, and long-term storage should be disclosed because they can affect both the offer and safe loading.",
+      "The Redcliffe Peninsula and wider Moreton Bay area include apartment parking, home driveways, workshops and addresses a long way from central Brisbane. Tell us the suburb, exactly where the car is parked, the street or driveway access, and whether the car starts and rolls. Tell us about salt-air damage, visible rust, flood or salt-water contact and long storage, because they can change the price and how we load the car.",
     serviceDetails:
-      "Caraway can assess registered or unregistered vehicles in varied condition, including cars with mechanical faults, corrosion, accident damage, flat tyres, or missing keys. The quote depends on the vehicle, completeness, location, access, ownership information, and current market factors. Moreton Bay scheduling is confirmed for the exact address; it is not assumed from the suburb name alone. Enquiries from Redcliffe and Moreton Bay follow the same cash for cars Brisbane process as the rest of our service area: details first, a written offer, then a confirmed collection.",
+      "Caraway quotes on registered and unregistered cars, including cars with mechanical faults, rust, accident damage, flat tyres or missing keys. The price depends on the car, what's missing, where it is, the access and the current market. Have proof the car is yours. We book Moreton Bay pickups for the exact address and don't guess from the suburb name. Redcliffe and Moreton Bay get the same cash for cars Brisbane process as everywhere else we cover: an instant quote, the offer in writing, then pickup.",
     whyUs:
-      "Before a purchase is agreed, Caraway records the vehicle details, proposed offer, collection requirements, payment method, and available window. If the sale proceeds, the seller receives a receipt and buyer details and can keep those with their Queensland disposal records. Pickup is included when Caraway buys and confirms access.",
+      "Before you accept, we write down the car's details, the price and what the pickup needs. Towing is free when Caraway buys, and you are paid in cash before pickup. You get a receipt with our details to keep with your Queensland disposal records.",
     nearbyAreaNames: [
       "Kippa-Ring",
       "Clontarf",
@@ -298,31 +298,31 @@ export const suburbs: SuburbPage[] = [
       "Caboolture",
     ],
     pickupAccessNotes: [
-      "For peninsula apartments, provide basement clearance, ramp access, parking level, and whether the vehicle can move to an accessible bay.",
-      "For North Lakes, Caboolture, or other Moreton Bay addresses, give the exact location so availability can be checked before booking.",
-      "Disclose significant corrosion, flood exposure, seized wheels, or unsafe tyres before collection is planned.",
+      "Peninsula apartments: tell us the basement clearance, the ramp, the parking level and whether the car can move to a bay a truck can reach.",
+      "North Lakes, Caboolture and other Moreton Bay addresses: give the exact location so we can check we can pick up before booking.",
+      "Tell us about heavy rust, flood exposure, seized wheels or unsafe tyres before the pickup is planned.",
     ],
     localSellingPoints: [
-      "Redcliffe and Moreton Bay enquiries assessed by address",
-      "Coastal condition and access considered before booking",
-      "Pickup included with an agreed purchase",
-      "Receipt and buyer details provided",
+      "Free towing",
+      "Cash payment before pickup",
+      "Coastal rust and access checked before booking",
+      "Receipt with our details",
     ],
     localFaqs: [
       {
         question: "Does Caraway cover the whole Moreton Bay area?",
         answer:
-          "Caraway accepts enquiries from Redcliffe and the wider Moreton Bay area, including North Lakes and Caboolture. Actual collection depends on the exact address, vehicle, access, and schedule and is confirmed first.",
+          "We take enquiries from Redcliffe and the wider Moreton Bay area, including North Lakes and Caboolture. Pickup depends on the exact address, the car and the access, and we check that first.",
       },
       {
         question: "Can I request a quote for a rusty coastal car?",
         answer:
-          "Yes. Send photos of visible rust and describe any known corrosion, flood exposure, brake issues, or long-term outdoor storage. Condition affects the offer and collection method.",
+          "Yes. Send photos of the rust and tell us about any corrosion, flood exposure, brake problems or long storage outdoors. Condition affects the price and how we load the car.",
       },
       {
         question: "How soon can a Redcliffe vehicle be collected?",
         answer:
-          "Same- or next-day pickup may be available, but it is conditional on the exact location, access, vehicle details, seller availability, and collection schedule.",
+          "We book a pickup time with you. It depends on the exact location, the access, the car and when you're free, so we don't promise a day until it's booked.",
       },
     ],
     internalLinks: [
@@ -330,7 +330,7 @@ export const suburbs: SuburbPage[] = [
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
-      "Send the Redcliffe or Moreton Bay address, vehicle condition, and access photos. Caraway will confirm the offer and available pickup arrangements before you decide.",
+      "Send the Redcliffe or Moreton Bay address, the car's condition and photos of the access. You get an instant quote and the price in writing before you decide.",
     nearbySuburbs: [],
     relatedServices: ["sell-my-car-brisbane"],
   },
@@ -339,17 +339,17 @@ export const suburbs: SuburbPage[] = [
     updatedAt: "2026-10-18",
     title: "Cash for Cars Redland City | Capalaba & Bayside",
     metaDescription:
-      "Request a vehicle quote in Redland City or Capalaba. Pickup is included when Caraway buys, subject to the exact address, access, and availability.",
+      "Cash for cars Redland City and Capalaba: instant quote, free towing and cash payment before pickup. Tell us about your car and where it is.",
     h1: "Cash for Cars Capalaba and Brisbane Bayside",
     intro:
-      "Caraway accepts vehicle quote requests from Redland City, Capalaba, and nearby eastern or bayside areas. Enquiries are welcome from Alexandra Hills, Birkdale, Cleveland, Wynnum, Manly, and Carindale. Coverage and collection availability are confirmed for the exact address before a purchase is agreed.",
+      "Caraway quotes on cars in Redland City, Capalaba and nearby eastern and bayside areas, including Alexandra Hills, Birkdale, Cleveland, Wynnum, Manly and Carindale. We check we can pick up from your exact address before you accept. Towing is free and you are paid in cash before pickup.",
     regionName: "Capalaba, Redlands, and Brisbane's bayside",
     localContent:
-      "Eastern and bayside enquiries can involve suburban driveways, unit parking, commercial sites, workshop yards, and streets with limited loading room. Include the exact parking position and any gates, slopes, height limits, soft ground, or traffic constraints. If the vehicle has coastal corrosion, flood exposure, seized brakes, or has been stored for a long period, disclose that at the quote stage.",
+      "Eastern and bayside pickups can be from suburban driveways, unit parking, businesses, workshop yards and streets with little room to load. Tell us exactly where the car is parked and about any gates, slopes, height limits, soft ground or traffic. Tell us when you ask for a quote if the car has coastal rust, flood exposure or seized brakes, or has been stored for a long time.",
     serviceDetails:
-      "Caraway considers older, damaged, unregistered, high-kilometre, and non-running cars. The proposed offer reflects the make, model, year, condition, completeness, ownership information, location, and collection access. Photos should show all sides of the vehicle, the interior, visible damage, and the route from the car to the street. Enquiries from Capalaba, Redlands, and Brisbane's bayside follow the same cash for cars Brisbane process as the rest of our service area: details first, a written offer, then a confirmed collection.",
+      "Caraway quotes on older, damaged, unregistered, high-kilometre and non-running cars. The price reflects the make, model, year, condition, what's missing, where the car is and the access. Have proof the car is yours. Photos should show every side of the car, the interior, any damage, and the way from the car to the street. Capalaba, the Redlands and Brisbane's bayside get the same cash for cars Brisbane process as everywhere else we cover: an instant quote, the offer in writing, then pickup.",
     whyUs:
-      "When comparing cash-for-cars options for a Redland City vehicle, check the written net offer, pickup conditions, payment timing, revision conditions, and buyer identity. Caraway confirms the vehicle, offer and conditions, payment arrangement, and collection window before pickup. If the purchase proceeds, the seller receives a receipt and buyer details for their records.",
+      "When you compare cash-for-cars buyers for a Redland City car, check the written price after any costs, what the pickup involves, when you are paid, when the price can change, and who the buyer is. With Caraway the price is in writing, towing is free, and you are paid in cash before pickup. You get a receipt with our details.",
     nearbyAreaNames: [
       "Alexandra Hills",
       "Birkdale",
@@ -358,31 +358,31 @@ export const suburbs: SuburbPage[] = [
       "Carindale",
     ],
     pickupAccessNotes: [
-      "For a workshop or yard, provide business hours, gate access, release authority, and the vehicle's exact position.",
-      "For unit or townhouse parking, provide height clearance, shared-access rules, and a safe loading location.",
-      "For bayside vehicles, disclose visible rust, salt-water or flood exposure, and any seized brakes or wheels.",
+      "Workshop or yard: give us the business hours, gate access, who can release the car and exactly where it sits.",
+      "Unit or townhouse parking: tell us the height clearance, the shared-access rules and a safe place to load.",
+      "Bayside cars: tell us about visible rust, salt-water or flood exposure, and any seized brakes or wheels.",
     ],
     localSellingPoints: [
-      "Capalaba, Redlands, and bayside enquiries considered",
-      "Vehicle condition and pickup access assessed together",
-      "Pickup included when Caraway buys",
-      "Offer and payment arrangements confirmed in advance",
+      "Free towing",
+      "Cash payment before pickup",
+      "Condition and access checked together",
+      "Price in writing first",
     ],
     localFaqs: [
       {
         question: "Does Caraway quote in both Capalaba and Brisbane's bayside?",
         answer:
-          "Enquiries are welcome from Capalaba, nearby Redlands suburbs, Wynnum, Manly, and eastern Brisbane. Collection depends on the exact address, access, vehicle, and schedule.",
+          "Yes. We take enquiries from Capalaba, nearby Redlands suburbs, Wynnum, Manly and eastern Brisbane. Pickup depends on the exact address, the access and the car.",
       },
       {
         question: "Can Caraway collect from a Capalaba workshop?",
         answer:
-          "It may be possible. Confirm the workshop's hours, contact person, release requirements, key location, and any storage fees or access restrictions before booking.",
+          "Often, yes. Before booking, tell us the workshop's hours, who to ask for, what it needs to release the car, where the keys are, and any storage fees or access limits.",
       },
       {
         question: "Can I get a quote for a non-running bayside car?",
         answer:
-          "Yes. Explain whether it steers and rolls, the tyre and brake condition, visible rust or flood exposure, and the exact access route. Caraway will confirm whether purchase and collection are available.",
+          "Yes. Tell us if it steers and rolls, what the tyres and brakes are like, any rust or flood exposure, and exactly how a truck gets to it. We tell you if we can buy it and pick it up.",
       },
     ],
     internalLinks: [
@@ -390,26 +390,26 @@ export const suburbs: SuburbPage[] = [
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
-      "Send the eastern or bayside address, vehicle details, and access photos. Caraway will confirm whether it can buy the vehicle and the collection arrangements available.",
+      "Send the eastern or bayside address, the car's details and photos of the access. You get an instant quote, and we tell you if we can buy the car and pick it up.",
     nearbySuburbs: [],
     relatedServices: ["sell-my-car-brisbane", "car-removal-brisbane"],
   },
   {
     slug: "beenleigh",
     updatedAt: "2026-10-18",
-    title: "Cash for Cars Beenleigh | Quote and Pickup Options",
+    title: "Cash for Cars Beenleigh | Quote & Free Towing",
     metaDescription:
-      "Request a vehicle quote in Beenleigh, Eagleby, Holmview, or nearby Logan suburbs. Pickup is included when Caraway buys, subject to availability.",
+      "Cash for cars Beenleigh, Eagleby, Holmview and nearby Logan suburbs. Instant quote, free towing and cash payment before pickup.",
     h1: "Cash for Cars Beenleigh",
     intro:
-      "Request a quote for a car in Beenleigh, Eagleby, Edens Landing, Holmview, Yatala, Loganholme, or nearby suburbs. Caraway confirms the offer, access requirements, payment method, and pickup availability before a purchase proceeds.",
+      "Get an instant quote for a car in Beenleigh, Eagleby, Edens Landing, Holmview, Yatala, Loganholme or nearby suburbs. When Caraway buys your car, towing is free and you are paid in cash before pickup.",
     regionName: "Beenleigh and southern Logan",
     localContent:
-      "Beenleigh-area pickups may involve residential driveways, townhouse complexes, workshops, industrial sites, or larger blocks toward the edge of Logan. State where the vehicle is parked, what surface it is on, whether a gate or building limits access, and whether the car starts, steers, and rolls. For a business or workshop site, include access hours and the person authorised to release the vehicle.",
+      "Beenleigh pickups can be from home driveways, townhouse complexes, workshops, industrial sites, or bigger blocks on the edge of Logan. Tell us where the car is parked, what surface it's on, whether a gate or building limits access, and whether the car starts, steers and rolls. For a business or workshop, tell us the access hours and who can release the car.",
     serviceDetails:
-      "Caraway assesses registered and unregistered cars in varied condition, including vehicles with mechanical failure, body damage, missing keys, flat tyres, or expired registration. The quote depends on the vehicle, condition, completeness, ownership information, location, and collection access. Disclose finance, storage fees, or third-party possession before accepting an offer. Enquiries from Beenleigh and southern Logan follow the same cash for cars Brisbane process as the rest of our service area: details first, a written offer, then a confirmed collection.",
+      "Caraway quotes on registered and unregistered cars, including cars with mechanical failure, body damage, missing keys, flat tyres or expired rego. The price depends on the car, its condition, what's missing, where it is and the access. Have proof the car is yours. Tell us about finance, storage fees or anyone else holding the car before you accept an offer. Beenleigh and southern Logan get the same cash for cars Brisbane process as everywhere else we cover: an instant quote, the offer in writing, then pickup.",
     whyUs:
-      "Caraway confirms the proposed terms before collection instead of relying on a generic suburb promise. If a purchase is agreed, the seller receives the offer, available pickup window, payment method, and any access conditions in advance, followed by a receipt and buyer details for their records.",
+      "You get the price in writing before pickup. A suburb name isn't a promise, so we check your address and access first. When you accept, we book a pickup time with you and pay you cash before pickup. You get a receipt with our details.",
     nearbyAreaNames: [
       "Eagleby",
       "Edens Landing",
@@ -418,31 +418,31 @@ export const suburbs: SuburbPage[] = [
       "Loganholme",
     ],
     pickupAccessNotes: [
-      "For larger blocks, describe the driveway surface, gate width, ground firmness, and distance from the street.",
-      "For industrial or workshop locations, provide opening hours, the release contact, and any site induction or loading rules.",
-      "Resolve finance, storage charges, or another party's possession of the car before arranging collection.",
+      "Larger blocks: tell us the driveway surface, gate width, how firm the ground is and how far the car is from the street.",
+      "Industrial or workshop sites: give us the opening hours, who releases the car, and any site induction or loading rules.",
+      "Sort out finance, storage charges, or anyone else holding the car before you book a pickup.",
     ],
     localSellingPoints: [
-      "Beenleigh and southern Logan enquiries considered",
-      "Residential, workshop, and yard access checked first",
-      "Pickup included with an agreed purchase",
-      "Receipt and buyer details supplied",
+      "Free towing",
+      "Cash payment before pickup",
+      "Home, workshop and yard access checked first",
+      "Receipt with our details",
     ],
     localFaqs: [
       {
         question: "Can Caraway collect from a Beenleigh workshop or industrial site?",
         answer:
-          "It may be possible. Provide the site's hours, release contact, access rules, key location, and any fees or authority needed before the vehicle can leave.",
+          "Often, yes. Tell us the site's hours, who releases the car, the access rules, where the keys are, and any fees or sign-off needed before the car can leave.",
       },
       {
         question: "Can I request a quote for an unregistered car in Beenleigh?",
         answer:
-          "Yes. Provide ownership information, registration status, condition, photos, exact location, and whether the vehicle starts and rolls. Caraway will confirm any purchase requirements.",
+          "Yes. Tell us the rego status, the condition and the exact location, send photos, and tell us if the car starts and rolls. Have proof the car is yours.",
       },
       {
-        question: "Is pickup free in Beenleigh?",
+        question: "Is towing free in Beenleigh?",
         answer:
-          "Pickup is included when Caraway agrees to buy the vehicle and confirms safe access. The offer and collection conditions are set out before you accept.",
+          "Yes. Towing is free when Caraway buys your car. We check safe access before you accept.",
       },
     ],
     internalLinks: [
@@ -450,7 +450,7 @@ export const suburbs: SuburbPage[] = [
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
-      "Send the Beenleigh-area location, vehicle condition, and access details. Caraway will confirm the proposed offer and collection options before you commit.",
+      "Send the Beenleigh location, the car's condition and how a truck gets to it. You get an instant quote and the price in writing before you commit.",
     nearbySuburbs: ["logan", "springwood"],
     relatedServices: ["sell-my-car-brisbane", "car-removal-brisbane"],
   },
@@ -459,17 +459,17 @@ export const suburbs: SuburbPage[] = [
     updatedAt: "2026-11-30",
     title: "Cash for Cars South Brisbane & Moorooka",
     metaDescription:
-      "Cash for cars South Brisbane and Moorooka: request a quote. Pickup is included when Caraway buys, subject to vehicle details, access, and availability.",
+      "Cash for cars South Brisbane and Moorooka: instant quote, free towing and cash payment before pickup. Tell us about your car and where it is.",
     h1: "Cash for Cars Moorooka and South Brisbane",
     intro:
-      "Caraway accepts vehicle enquiries from Moorooka, Rocklea, Archerfield, Annerley, Sunnybank, Mount Gravatt, and surrounding southside suburbs. The offer and collection plan are confirmed for the exact vehicle and address before you accept.",
+      "Caraway quotes on cars in Moorooka, Rocklea, Archerfield, Annerley, Sunnybank, Mount Gravatt and nearby southside suburbs. You get the price in writing for your car and address before you accept. Towing is free and you are paid in cash before pickup.",
     regionName: "Moorooka and South Brisbane",
     localContent:
-      "Southside collection locations range from residential streets and under-house parking to workshop yards and industrial properties. Tell Caraway whether the car is behind a gate, on a slope, inside a low garage, blocked by another vehicle, or held by a mechanic. For Rocklea or another flood-prone address, disclose any known water exposure, contamination, seized brakes, or electrical damage rather than assuming a standard pickup.",
+      "Southside pickups range from residential streets and under-house parking to workshop yards and industrial sites. Tell us if the car is behind a gate, on a slope, in a low garage, blocked by another car, or held by a mechanic. For Rocklea or any other flood-prone address, tell us about any water exposure, contamination, seized brakes or electrical damage. Don't assume it's a standard pickup.",
     serviceDetails:
-      "Older, damaged, unregistered, scrap, workshop-held, flood-affected, and non-running vehicles can be assessed. The quote depends on the vehicle, completeness, condition, ownership information, location, and access. Cars with severe damage, water exposure, no keys, locked steering, or seized wheels need clear photos and an accurate description before collection can be considered. Enquiries from Moorooka and South Brisbane follow the same cash for cars Brisbane process as the rest of our service area: details first, a written offer, then a confirmed collection.",
+      "Caraway quotes on older, damaged, unregistered, scrap, workshop-held, flood-affected and non-running cars. The price depends on the car, what's missing, its condition, where it is and the access. Have proof the car is yours. A car with severe damage, water exposure, no keys, locked steering or seized wheels needs clear photos and an accurate description before we can book a pickup. Moorooka and South Brisbane get the same cash for cars Brisbane process as everywhere else we cover: an instant quote, the offer in writing, then pickup.",
     whyUs:
-      "Caraway confirms the vehicle details, offer, payment method, collection requirements, and available window before a purchase is agreed. Pickup is included when Caraway buys and suitable access is confirmed. The seller receives buyer details and a receipt to retain with their Queensland disposal records.",
+      "We agree the car's details, the price and what the pickup needs before you accept. Towing is free when Caraway buys, and you are paid in cash before pickup. You get a receipt with our details to keep with your Queensland disposal records.",
     nearbyAreaNames: [
       "Rocklea",
       "Archerfield",
@@ -478,31 +478,31 @@ export const suburbs: SuburbPage[] = [
       "Mount Gravatt",
     ],
     pickupAccessNotes: [
-      "For a workshop-held car, confirm release authority, access hours, key location, and whether any storage invoice remains outstanding.",
-      "For under-house or low-garage parking, provide height clearance, driveway slope, turning room, and whether the car can roll outside.",
-      "For a flood-affected vehicle, disclose water level, contamination, brake and wheel condition, and whether the ground is firm and accessible.",
+      "Car held by a workshop: check who can release it, the access hours, where the keys are and whether a storage bill is still owing.",
+      "Under-house or low-garage parking: tell us the height clearance, the driveway slope, the turning room and whether the car can roll outside.",
+      "Flood-affected car: tell us how high the water got, any contamination, the state of the brakes and wheels, and whether the ground is firm enough for a truck.",
     ],
     localSellingPoints: [
-      "Moorooka and wider southside enquiries considered",
-      "Workshop, residential, and industrial access assessed",
-      "Pickup included when Caraway buys",
-      "Conditional offer and payment details confirmed first",
+      "Free towing",
+      "Cash payment before pickup",
+      "Workshop, home and industrial access checked",
+      "Price in writing first",
     ],
     localFaqs: [
       {
         question: "Can Caraway collect a car from a Moorooka mechanic?",
         answer:
-          "It may be possible. Confirm the mechanic's hours, release contact, keys, storage charges, and authority to release the car before collection is booked.",
+          "Often, yes. Before the pickup is booked, check the mechanic's hours, who releases the car, the keys, any storage charges, and that the mechanic is allowed to release it.",
       },
       {
         question: "Does the Moorooka page cover Rocklea and Mount Gravatt?",
         answer:
-          "Caraway accepts enquiries across Moorooka and the wider southside, including Rocklea, Sunnybank, and Mount Gravatt. Availability depends on the exact address, vehicle, access, and schedule.",
+          "Yes. We take enquiries across Moorooka and the wider southside, including Rocklea, Sunnybank and Mount Gravatt. Pickup depends on the exact address, the car and the access.",
       },
       {
-        question: "Can a flood-affected car be assessed?",
+        question: "Can I get a quote for a flood-affected car?",
         answer:
-          "Yes. Provide photos and disclose the water level, contamination, electrical condition, brakes, wheels, keys, and access. Caraway will confirm whether it can buy and safely collect the vehicle.",
+          "Yes. Send photos and tell us how high the water got, any contamination, the electrics, brakes, wheels, keys and access. We tell you if we can buy it and load it safely.",
       },
     ],
     internalLinks: [
@@ -510,7 +510,7 @@ export const suburbs: SuburbPage[] = [
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
-      "Send the southside address, vehicle details, and access photos. Caraway will confirm the proposed offer and whether collection is available before you decide.",
+      "Send the southside address, the car's details and photos of the access. You get an instant quote, and we tell you if we can pick up before you decide.",
     nearbySuburbs: [],
     relatedServices: ["sell-my-car-brisbane", "car-removal-brisbane"],
   },

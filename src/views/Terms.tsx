@@ -30,21 +30,21 @@ export default function Terms() {
           <section>
             <h2>Services</h2>
             <p>
-              We provide free, no-obligation vehicle quotes, vehicle purchase, and collection where agreed. Quotes are based on the information you provide and current assessment inputs. Pickup is included when Caraway buys and the supplied vehicle, location, and access details match. We will not pressure you to accept an offer.
+              We give free quotes, buy vehicles, and tow away the vehicles we buy. A quote is based on what you tell us about the vehicle. You do not have to accept it, and we will not pressure you to. Towing is free when we buy your vehicle.
             </p>
           </section>
 
           <section>
             <h2>Quoted prices</h2>
             <p>
-              Caraway does not publish an automatic or instant quote. We review the information you provide and confirm an offer in writing before pickup is booked. At collection, we check that the vehicle matches the disclosed details. If there is a material difference, such as undisclosed damage, missing major components, or different access conditions, we will explain any revised offer and you may reject it before the vehicle is loaded. No generic website amount guarantees the offer for an individual vehicle.
+              We give you a quote from the details you send or tell us, and we put the offer in writing before pickup is booked. At pickup, we check that the vehicle matches what you told us. If there is a material difference, such as damage you did not mention, missing major parts, or different access, we will explain any new offer and you can say no before the vehicle is loaded. No general figure on this website is a price for your vehicle.
             </p>
           </section>
 
           <section>
-            <h2>Pickup timing</h2>
+            <h2>Pickup and payment</h2>
             <p>
-              Collection timing depends on the vehicle, location, access, equipment, and availability. The pickup window and payment arrangement are confirmed for each accepted job before dispatch.
+              We book a pickup time with you after you accept the offer. The time depends on the vehicle, where it is, how it can be reached, and availability. We pay you before the vehicle is loaded. Payment is in cash unless we agree another method with you.
             </p>
           </section>
 
@@ -76,7 +76,7 @@ export default function Terms() {
           <section>
             <h2>Cooling-off and cancellation</h2>
             <p>
-              A quote is no-obligation until you accept it. If you accept and book collection, tell us promptly if your plans change. Any cancellation or completed-sale terms that apply to the job will be confirmed in writing; nothing in these terms removes rights that cannot lawfully be excluded.
+              A quote is no-obligation until you accept it. If you accept and book a pickup, tell us as soon as you can if your plans change. Any cancellation or completed-sale terms that apply to the job will be confirmed in writing; nothing in these terms removes rights that cannot lawfully be excluded.
             </p>
           </section>
 

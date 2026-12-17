@@ -172,10 +172,25 @@ const prohibitedClaims = [
       /(?:cash|bank transfer)[^.\n]{0,100}(?:under|over|above|below) \$?10,?000|\$?10,?000[^.\n]{0,100}(?:cash|bank transfer)/i,
   },
   {
-    // Pickup timing must read as conditional (requirements.yaml). Qualified
-    // forms like "same- or next-day pickup" and "same-day or next-day pickup"
-    // do not match because another word sits between "same(-)day" and the noun.
-    label: "unconditional same-day promise (use 'same- or next-day' or 'cash on pickup')",
+    // The owner's offer is "free towing": Caraway tows the car it buys at no
+    // charge. It must never read as free whatever the sale or the vehicle.
+    label: "towing or pickup presented as free regardless of the sale",
+    pattern:
+      /\bfree (?:car removal|tow(?:ing)?|pickup|collection)(?: is)? (?:regardless|no matter|guaranteed|for (?:any|every|all) (?:cars?|vehicles?))\b|\b(?:universally|always) free\b|\bfree,? even if we (?:do not|don't) buy\b/i,
+  },
+  {
+    // The offer is stated plainly: instant quote, free towing, cash payment
+    // before pickup (requirements.yaml). The hedged wording it replaced must
+    // not drift back in.
+    label: "retired hedged offer wording (say: instant quote, free towing, cash payment before pickup)",
+    pattern:
+      /\bhuman-reviewed\b|\bpickup (?:is )?included (?:when|whenever|if)\b|\bincluded-pickup\b|\bconfirmed for (?:each|the|that) accepted job\b/i,
+  },
+  {
+    // No pickup time has been confirmed as a promise (requirements.yaml).
+    // Qualified forms like "same- or next-day pickup" do not match because
+    // another word sits between "same(-)day" and the noun.
+    label: "unconditional same-day promise (no pickup-time promise is confirmed)",
     pattern:
       /same.day (?:car |scrap car |hilux )?(?:pickup|removal|collection|cash|payment|service|settlement)/i,
   },
@@ -270,8 +285,7 @@ const prohibitedSupportClaims = [
   },
   {
     label: "featured service guide presents pickup as universally free",
-    pattern:
-      /free (?:car removal|tow|towing|collection|pickup)|collect[^.\n]{0,80}for free/i,
+    pattern: /collect[^.\n]{0,80}for free/i,
   },
   {
     label: "featured service guide contains an unsourced percentage range",
@@ -311,11 +325,11 @@ const prohibitedSupportClaims = [
   },
 ];
 
-// These high-conversion surfaces must use the same transaction contract:
-// quotes are free and no-obligation; pickup is included only when Caraway
-// buys and the supplied vehicle/access details match; timing and payment are
-// confirmed for the accepted job. Keep the scope explicit so informational
-// uses elsewhere do not create false positives.
+// These high-conversion surfaces must state the same offer, in the owner's
+// words: an instant, free, no-obligation quote; free towing; cash payment
+// before pickup. Nothing else is promised: no pickup time, no price, no
+// response time, no all-areas or all-vehicles claim. Keep the scope explicit
+// so informational uses elsewhere do not create false positives.
 const truthConsistencyFiles = new Set([
   "src/app/contact/page.tsx",
   "src/app/terms/page.tsx",
@@ -347,24 +361,22 @@ const prohibitedTruthConsistencyClaims = [
     pattern: /\[free car removal\]\(\/car-removal-brisbane\)/i,
   },
   {
-    label: "pickup inclusion is missing the purchase-and-details qualification",
+    // The offer is "free towing". "Free pickup", "free collection" and
+    // "pickup is included" are not the owner's wording.
+    label: "towing offer must be worded as free towing",
     pattern:
-      /\bfree (?:car removal|tow(?:ing)?|pickup|collection)\b|\b(?:pickup|collection|towing) (?:is|are) included\b|\]\(\/car-removal-brisbane\) is included\b|\binclude(?:s|d) (?:free )?(?:car removal|tow(?:ing)?|pickup|collection)\b/i,
-    allow:
-      /\b(?:when|if) Caraway buys\b[^\n]{0,240}\bmatch(?:es)?\b|\bmatch(?:es)?\b[^\n]{0,240}\b(?:when|if) Caraway buys\b/i,
+      /\bfree (?:car removal|pickup|collection)\b|\b(?:pickup|collection|towing) (?:is|are) included\b|\]\(\/car-removal-brisbane\) is included\b|\binclude(?:s|d) (?:free )?(?:car removal|tow(?:ing)?|pickup|collection)\b/i,
   },
   {
-    label: "same-day or next-day timing is not confirmed per job",
+    label: "same-day or next-day pickup timing is not a confirmed promise",
     pattern: /\b(?:same|next)[ -]?day\b/i,
-    allow:
-      /\b(?:timing|schedule|availability)\b[^\n]{0,120}\b(?:confirmed|varies|subject)\b|\b(?:confirmed|varies|subject)\b[^\n]{0,120}\b(?:timing|schedule|availability)\b/i,
   },
   {
-    label: "cash or payment-on-pickup promise is not confirmed per job",
+    // The payment promise is "cash payment before pickup": paid before the
+    // car is loaded, not "on the spot" or "on pickup".
+    label: "payment promise must be worded as cash payment before pickup",
     pattern:
       /\bcash on (?:the spot|pickup|collection)\b|\b(?:pay|paid|payment) on (?:pickup|collection)\b/i,
-    allow:
-      /\bpayment\b[^\n]{0,120}\bconfirmed\b[^\n]{0,80}\b(?:each|the|that) (?:accepted )?job\b/i,
   },
   {
     label: "unsupported fixed quote or response time",
@@ -468,6 +480,46 @@ const claimGuardContractCases = [
     label: "unsupported Caraway recycler or wrecker licence claim",
     line: "We are licensed vehicle wreckers.",
     expected: true,
+  },
+  {
+    label: "towing or pickup presented as free regardless of the sale",
+    line: "Free towing regardless of where the car is.",
+    expected: true,
+  },
+  {
+    label: "towing or pickup presented as free regardless of the sale",
+    line: "Towing is always free.",
+    expected: true,
+  },
+  {
+    label: "towing or pickup presented as free regardless of the sale",
+    line: "Free towing.",
+    expected: false,
+  },
+  {
+    label: "towing or pickup presented as free regardless of the sale",
+    line: "Free towing when we buy your car.",
+    expected: false,
+  },
+  {
+    label: "retired hedged offer wording (say: instant quote, free towing, cash payment before pickup)",
+    line: "Pickup included when we buy.",
+    expected: true,
+  },
+  {
+    label: "retired hedged offer wording (say: instant quote, free towing, cash payment before pickup)",
+    line: "Human-reviewed vehicle assessment.",
+    expected: true,
+  },
+  {
+    label: "retired hedged offer wording (say: instant quote, free towing, cash payment before pickup)",
+    line: "Instant quote. Free towing. Cash payment before pickup.",
+    expected: false,
+  },
+  {
+    label: "unsupported fixed payment-on-collection promise",
+    line: "Cash payment before pickup.",
+    expected: false,
   },
 ];
 

@@ -14,14 +14,14 @@ export const metadata: Metadata = {
   title: {
     absolute: "Contact Caraway | Phone, Email and Quote Enquiries",
   },
-  description: `Contact Caraway by phone, email or online form for vehicle quote and pickup enquiries. Call ${BUSINESS.phoneDisplay} or send the vehicle and collection details online.`,
+  description: `Contact Caraway by phone, email or online form. Call ${BUSINESS.phoneDisplay} for an instant quote, or send your car's details online.`,
   alternates: { canonical: "/contact" },
   openGraph: {
     ...OPEN_GRAPH_DEFAULTS,
     type: "website",
     url: "/contact",
     title: "Contact Caraway | Phone, Email and Quote Enquiries",
-    description: `Contact Caraway by phone, email or online form for vehicle quote and pickup enquiries. Call ${BUSINESS.phoneDisplay} or send the vehicle and collection details online.`,
+    description: `Contact Caraway by phone, email or online form. Call ${BUSINESS.phoneDisplay} for an instant quote, or send your car's details online.`,
     images: [
       {
         url: "/images/og-card.jpg",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Contact Caraway | Phone, Email and Quote Enquiries",
-    description: `Contact Caraway by phone, email or online form for vehicle quote and pickup enquiries. Call ${BUSINESS.phoneDisplay} or send the vehicle and collection details online.`,
+    description: `Contact Caraway by phone, email or online form. Call ${BUSINESS.phoneDisplay} for an instant quote, or send your car's details online.`,
     images: [{ url: "/images/og-card.jpg", alt: SHARED_PICKUP_IMAGE_ALT }],
   },
 };

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     default: "Caraway | Brisbane Vehicle Buyer",
     template: "%s | Caraway",
   },
-  description: `Sell your vehicle to Caraway, a Brisbane-based buyer. Request a human-reviewed assessment, receive a confirmed offer, and arrange pickup when we buy. Call ${BUSINESS.phoneDisplay}.`,
+  description: `Sell your car to Caraway, a Brisbane-based buyer. Instant quote, free towing, and cash payment before pickup. Call ${BUSINESS.phoneDisplay}.`,
   manifest: "/site.webmanifest",
   icons: [
     { rel: "icon", url: "/favicon.svg", type: "image/svg+xml" },
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     siteName: "Caraway",
     title: "Caraway | Brisbane Vehicle Buyer",
     description:
-      "Request a human-reviewed vehicle assessment, receive a confirmed offer, and arrange pickup when Caraway buys across Greater Brisbane.",
+      "Sell your car to Caraway in Greater Brisbane. Instant quote, free towing, and cash payment before pickup.",
     images: [
       {
         url: "/images/og-card.jpg",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Caraway | Brisbane Vehicle Buyer",
     description:
-      "Request a human-reviewed vehicle assessment, receive a confirmed offer, and arrange pickup when Caraway buys across Greater Brisbane.",
+      "Sell your car to Caraway in Greater Brisbane. Instant quote, free towing, and cash payment before pickup.",
     images: [
       {
         url: "/images/og-card.jpg",

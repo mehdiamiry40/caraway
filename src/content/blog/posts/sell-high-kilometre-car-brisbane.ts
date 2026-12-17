@@ -7,47 +7,47 @@ export const post: RawBlogPostEntry = {
   metaDescription:
     "Selling a high-kilometre car in Brisbane? Document its service history and condition, compare sale options, check pickup terms, and complete the QLD paperwork.",
   excerpt:
-    "Kilometres are only one input. Service history, faults, completeness, registration, demand, and access all shape the best selling route.",
+    "Kilometres are only one factor. Service history, faults, missing parts, registration, demand and access all shape the best way to sell.",
   content: [
-    "A high odometer reading does not determine a vehicle's condition or value by itself. A regularly serviced car with documented maintenance differs from one with warning lights, leaks, accident history, or years of storage. Prepare the evidence before deciding between repair, private sale, trade-in, and a direct-buyer quote.",
+    "A high odometer reading does not decide a car's condition or value on its own. A car with regular, recorded servicing is different from one with warning lights, leaks, accident history, or years in storage. Get your records together before you choose between repair, private sale, trade-in, and a direct-buyer quote.",
 
     "## Record condition as well as kilometres",
 
-    "Provide the exact make, model, variant, year, kilometres, service records, registration status, warning lights, known faults, tyre and battery condition, and body damage. State whether the car starts, rolls, steers, and brakes. Clear photos of the exterior, interior, odometer, engine bay, and damaged areas help a buyer assess the actual vehicle instead of relying on an age or mileage assumption.",
+    "Give the exact make, model, variant, year, kilometres, service records, registration status, warning lights, known faults, tyre and battery condition, and body damage. Say whether the car starts, rolls, steers and brakes. Clear photos of the outside, inside, odometer, engine bay and damaged areas help a buyer price the actual car instead of guessing from its age or kilometres.",
 
     "## Compare the available selling routes",
 
-    "A private listing may suit a registered vehicle that can be safely demonstrated and supported by service records. A trade-in may suit an owner buying another vehicle from the same dealer. A direct buyer may suit a car with faults, difficult access, or an owner who prefers one quote and a collection plan. Compare net proceeds, preparation, appointments, documents, timing, and certainty rather than assuming one route always wins.",
+    "A private listing may suit a registered car that is safe to show buyers and has service records. A trade-in may suit an owner buying another car from the same dealer. A direct buyer may suit a car with faults or difficult access, or an owner who wants one quote and a pickup plan. Compare the money left after costs, the preparation, appointments, paperwork, timing and certainty rather than assuming one route always wins.",
 
     "## Repair only after an individual assessment",
 
-    "There is no universal kilometre threshold at which repair stops making sense. Obtain a written diagnosis and estimate, consider the rest of the vehicle's condition and intended use, and compare the likely post-repair net value with an as-is offer. Include towing, diagnostics, registration, safety-certificate requirements, time, and the risk of additional faults.",
+    "There is no set number of kilometres at which repair stops making sense. Get a written diagnosis and estimate, think about the rest of the car's condition and how you will use it, and compare what you would likely be left with after the repair with an offer for the car as it is. Count towing, diagnostics, registration, safety-certificate requirements, time, and the risk of more faults.",
 
     "## Quote and pickup details",
 
-    "If requesting a quote, disclose all known faults and access constraints. When Caraway buys, pickup is included if the vehicle and access match the supplied details. The collection window, loading requirements, payment method and timing, and receipt details are confirmed before dispatch; a material difference at pickup may lead to a revised offer that you can decline.",
+    "When you ask for a quote, list every known fault and anything that makes the car hard to reach. Towing is free when Caraway buys your car, and you are paid in cash before pickup. We book the pickup time with you and check the truck can reach the car. The price only changes if the car is different from what you told us, and you can say no.",
 
     "## Queensland paperwork",
 
-    "Kilometres do not change the seller steps. Registration status and sale type do. Check current Queensland guidance for a registered transfer, cancellation, or unregistered sale, and retain a signed receipt plus confirmation of the steps you complete.",
+    "Kilometres do not change the seller steps. Registration status and sale type do. Check current Queensland guidance for a registered transfer, cancellation, or unregistered sale, and keep a signed receipt plus proof of the steps you complete.",
 
-    `To request an individual assessment, call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form). Caraway assesses the vehicle details rather than applying a fixed high-kilometre price band. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
+    `For an instant quote, call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form). Caraway quotes on your car's details, not a fixed high-kilometre price band. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
   ],
   faqs: [
     {
       question: "Can Caraway assess a car with very high kilometres?",
       answer:
-        "Yes, subject to the vehicle's identity, condition, completeness, ownership status, location, and access. Kilometres are considered with the other details rather than used as an automatic exclusion.",
+        "Yes. Caraway's quote depends on the car's identity, condition, completeness, ownership, location and access. Kilometres are weighed with those details and do not rule a car out on their own.",
     },
     {
       question: "Should I repair a high-kilometre car before selling?",
       answer:
-        "Obtain a written diagnosis and compare total repair cost and likely post-repair net value with an as-is quote. The answer depends on the individual vehicle and fault, not a universal odometer threshold.",
+        "Get a written diagnosis. Then compare the total repair cost and what you would likely be left with after the repair with a quote for the car as it is. The answer depends on the car and the fault, not a set number of kilometres.",
     },
     {
       question: "Does high mileage change the paperwork?",
       answer:
-        "No. Registration status and sale type determine the Queensland seller steps. Keep a signed receipt and evidence of the transfer, cancellation, or unregistered-sale steps that apply.",
+        "No. Registration status and sale type decide the Queensland seller steps. Keep a signed receipt and proof of the transfer, cancellation, or unregistered-sale steps that apply.",
     },
   ],
   date: "2026-07-10",

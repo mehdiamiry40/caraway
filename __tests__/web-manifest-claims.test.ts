@@ -14,22 +14,20 @@ describe("web manifest claims", () => {
     readFileSync(join(process.cwd(), "public", "site.webmanifest"), "utf8"),
   ) as WebManifest;
 
-  it("uses the same qualified vehicle-buyer positioning as the live site", () => {
+  it("states the same offer as the live site", () => {
     expect(manifest).toMatchObject({
       name: "Caraway — Brisbane Vehicle Buyer",
       short_name: "Caraway",
       start_url: "/",
     });
-    expect(manifest.description).toContain("vehicle-specific quotes");
-    expect(manifest.description).toContain(
-      "Pickup is included when Caraway buys",
-    );
-    expect(manifest.description).toMatch(/subject to .*access.*availability/i);
+    expect(manifest.description).toContain("Instant quote");
+    expect(manifest.description).toContain("free towing");
+    expect(manifest.description).toContain("cash payment before pickup");
   });
 
   it("does not publish unsupported global promises", () => {
     expect(`${manifest.name} ${manifest.description}`).not.toMatch(
-      /fair quotes|free removal|payment on (?:pickup|collection)/i,
+      /fair quotes|free removal|payment on (?:pickup|collection)|same.day|any (?:car|condition)/i,
     );
   });
 });

@@ -7,63 +7,63 @@ export const post: RawBlogPostEntry = {
   metaDescription:
     "Compare selling a car for parts in Brisbane with a whole-vehicle offer, including labour, storage, safety, deregistration and shell collection.",
   excerpt:
-    "Separate components can produce more gross revenue, but time, tools, storage, safety, unsold stock and shell removal change the comparison.",
+    "Selling the parts one by one can bring in more money in total, but time, tools, storage, safety, unsold parts and removing the shell change the sums.",
   author: "Caraway",
   content: [
     `A tidy set of alloys off an old Falcon will sell on Marketplace in a weekend. That's the fact that convinces people to sell a car for parts in Brisbane instead of taking one offer for the whole thing. The wheels are the easy bit. Everything after them is where the plan tends to come apart.`,
 
-    `Selling usable components separately can produce more gross revenue than one whole-vehicle offer, but the comparison changes after labour, tools, storage, buyer enquiries, unsold parts, safety, and lawful disposal are counted. Work out those costs before dismantling because the remaining shell can become harder to collect.`,
+    `Selling the usable parts separately can bring in more in total than one offer for the whole car. But the sums change once you count labour, tools, storage, buyer enquiries, unsold parts, safety and lawful disposal. Work out those costs before you pull the car apart, because the leftover shell can be harder to pick up.`,
 
     `## What the Parts Actually Fetch`,
 
-    `Potentially saleable components include straight panels and doors, lights, alloy wheels, batteries, seats, and some four-wheel-drive accessories. Whether they sell, how long it takes, and what they return depends on the exact model, condition, proof of function, and current buyer demand.`,
+    `Parts that may sell include straight panels and doors, lights, alloy wheels, batteries, seats and some four-wheel-drive accessories. Whether they sell, how long it takes and what you get depends on the exact model, condition, proof the part works and current buyer demand.`,
 
-    `Other components may take much longer to sell or may not sell at all. Suspension parts, interior trim, engine ancillaries, and body hardware can require compatibility research, proof of function, buyer enquiries, packaging, and storage. Treat dismantling as a small retail and disposal project rather than assuming every part has an immediate local buyer.`,
+    `Other parts may take much longer to sell, or may not sell at all. Suspension parts, interior trim, engine ancillaries and body hardware can mean checking which models they fit, proving they work, answering buyers, packing and storage. Treat dismantling as a small retail and disposal project. Do not assume every part has a local buyer waiting.`,
 
-    `Two components need particular care. A catalytic converter contains valuable material, but removing it changes the vehicle's completeness and must be disclosed. Airbag and pretensioner components are pyrotechnic safety devices and should not be handled casually. If you are not trained and equipped to dismantle a vehicle safely, leave hazardous systems in place and use an appropriate specialist.`,
+    `Two parts need extra care. A catalytic converter contains valuable material, but once you remove it the car is no longer complete, and you must tell the buyer. Airbag and pretensioner parts are pyrotechnic safety devices and should not be handled casually. If you are not trained and equipped to take a car apart safely, leave hazardous systems in place and use a suitable specialist.`,
 
     `## The Costs Nobody Prices In`,
 
-    `Space goes first. A car being parted out stops being a car. It becomes a shell, four wheels, a bonnet against the fence and eight crates in the garage, and it holds that shape for months. If it's sitting on the street rather than your own property, that's a separate problem — [parking an unregistered car on the street in QLD](/blog/park-unregistered-car-street-qld) has rules that don't care what your plans for it are. Weather does the rest: a car with the doors and seats out won't survive a Brisbane wet season, and one decent storm through an open interior finishes the carpet, the loom connectors and anything upholstered.`,
+    `Space goes first. A car being parted out stops being a car. It becomes a shell, four wheels, a bonnet against the fence and eight crates in the garage, and it holds that shape for months. If it's sitting on the street rather than your own property, that's a separate problem, because [parking an unregistered car on the street in QLD](/blog/park-unregistered-car-street-qld) has rules that don't care what your plans for it are. Weather does the rest: a car with the doors and seats out won't survive a Brisbane wet season, and one decent storm through an open interior finishes the carpet, the loom connectors and anything upholstered.`,
 
-    `Fluids are the quiet one. The moment you pull an engine you own several litres of oil and coolant with nowhere obvious to put them. Brisbane City Council's resource recovery centres accept engine oil up to 100 litres per customer per visit, which covers the sump, but fuel, coolant and brake fluid fall under hazardous waste with their own drop-off arrangements. Tyres can't go out with kerbside collection either. Our guide to [taking a car to the tip in Brisbane](/blog/take-car-to-tip-brisbane) sets out what the centres will and won't take.`,
+    `Fluids are the quiet one. The moment you pull an engine you own several litres of oil and coolant with nowhere obvious to put them. Brisbane City Council's resource recovery centres accept engine oil up to 100 litres per customer per visit, which covers the sump. But fuel, coolant and brake fluid count as hazardous waste and have their own drop-off rules. Tyres can't go out with kerbside collection either. Our guide to [taking a car to the tip in Brisbane](/blog/take-car-to-tip-brisbane) sets out what the centres will and won't take.`,
 
     `## What Stripping Does to the Offer on the Shell`,
 
-    `Whatever remains still has to leave the property. A shell without wheels, glass, keys, or major components can require different loading equipment and may not be recoverable from the current position. [What affects a scrap-car quote in Brisbane](/blog/how-much-is-scrap-car-worth-brisbane) includes completeness and access, while [wreckers vs cash for cars in Brisbane](/blog/cash-for-cars-vs-wreckers-brisbane) explains how the selling routes differ.`,
+    `Whatever is left still has to leave the property. A shell with no wheels, glass, keys or major parts can need different loading equipment and may not be recoverable from where it sits. [What affects a scrap-car quote in Brisbane](/blog/how-much-is-scrap-car-worth-brisbane) includes completeness and access, while [wreckers vs cash for cars in Brisbane](/blog/cash-for-cars-vs-wreckers-brisbane) explains how the selling routes differ.`,
 
     `## When It Makes Sense to Sell a Car for Parts in Brisbane`,
 
-    `A donor vehicle for another car you own can be a practical reason to retain components. Accessories such as a bullbar, canopy, tray, or suspension kit may also affect the comparison, but their condition, installation, compatibility, and demand must be assessed rather than assumed.`,
+    `A donor car for another car you own can be a practical reason to keep parts. Accessories such as a bullbar, canopy, tray or suspension kit may also change the sums, but check their condition, fitting, compatibility and demand. Do not assume.`,
 
-    `For an ordinary sedan or hatch, list the specific components you could safely remove and the likely time and disposal costs. Compare that plan with a written whole-vehicle offer before committing to dismantling.`,
+    `For an ordinary sedan or hatch, list the parts you could safely remove and the likely time and disposal costs. Compare that plan with a written offer for the whole car before you commit to dismantling.`,
 
     `## Deregister Before a For-Parts Sale`,
 
-    `Queensland Government says a vehicle sold for parts must be deregistered before it is sold. If the vehicle is currently registered, ensure the [registration cancellation](/blog/how-to-cancel-car-rego-qld) and applicable plate-surrender, retention, or declaration step are complete before completing the sale or handing over the vehicle. Then both parties should sign and retain an unregistered-sale record containing both signatures, the VIN, chassis, or engine number, the make and model, and the sale date. Moving the deregistered shell on a road is a separate question; it needs a lawful permit and CTP where eligible, or towing if it is unsafe to drive.`,
+    `Queensland Government says a vehicle sold for parts must be deregistered before it is sold. If the vehicle is currently registered, make sure the [registration cancellation](/blog/how-to-cancel-car-rego-qld) and the plate-surrender, retention or declaration step that applies are done before you complete the sale or hand over the vehicle. Then both parties should sign and keep an unregistered-sale record with both signatures, the VIN, chassis or engine number, the make and model, and the sale date. Moving the deregistered shell on a road is a separate question. It needs a lawful permit and CTP where eligible, or towing if it is unsafe to drive.`,
 
-    `Caraway can assess complete and partly dismantled vehicles within its confirmed Greater Brisbane service area. State every missing component and show the vehicle's position and access. Call **${BUSINESS.phoneDisplay}** or send the details for an individual quote before removing more parts. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
+    `Caraway quotes on complete and partly dismantled cars in Greater Brisbane. Tell us every part that is missing, and show where the car sits and how a truck can reach it. Call **${BUSINESS.phoneDisplay}** or send the details for an instant quote before you remove more parts. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
   ],
   faqs: [
     {
       question: "Is it worth selling a car for parts instead of selling it whole?",
       answer:
-        "It depends on the specific components, your tools and time, storage, safety, demand, and the cost of removing the shell. Compare those items with a written whole-vehicle offer before dismantling.",
+        "It depends on the parts, your tools and time, storage, safety, demand and the cost of removing the shell. Compare those with a written offer for the whole car before you pull it apart.",
     },
     {
       question: "Should I remove the catalytic converter before scrapping my car?",
       answer:
-        "Removing it changes the vehicle's completeness and must be disclosed. Consider safety, lawful handling, and the effect on the remaining vehicle before removing any component.",
+        "Once you remove it the car is no longer complete, and you must tell the buyer. Think about safety, lawful handling and what it does to the rest of the car before you remove any part.",
     },
     {
       question: "What do I do with the oil and coolant if I pull the engine?",
       answer:
-        "Brisbane City Council resource recovery centres accept engine oil up to 100 litres per customer per visit. Fuel, coolant and brake fluid are treated as hazardous waste with separate drop-off arrangements, and tyres can't go out with kerbside collection. Check the current rules with the council that collects your bins before loading anything into a boot.",
+        "Brisbane City Council resource recovery centres accept engine oil up to 100 litres per customer per visit. Fuel, coolant and brake fluid are treated as hazardous waste and have separate drop-off rules, and tyres can't go out with kerbside collection. Check the current rules with the council that collects your bins before you load anything into a boot.",
     },
     {
       question: "Can I still sell the shell once I've taken the good parts off?",
       answer:
-        "Possibly. Missing wheels, glass, major components, or safe lifting points can change the offer and make collection difficult or infeasible. Send photos and list what is missing before a pickup is booked.",
+        "Possibly. Missing wheels, glass, major parts or safe lifting points can change the offer and can make pickup hard or impossible. Send photos and list what is missing before a pickup is booked.",
     },
   ],
   date: "2026-08-06",
