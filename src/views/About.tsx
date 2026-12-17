@@ -15,12 +15,12 @@ const breadcrumbs = [
 ];
 
 const features = [
-  { title: "Pickup included when we buy", desc: "When the vehicle and access match the details supplied." },
-  { title: "Collection window confirmed", desc: "Agreed before dispatch." },
-  { title: "Vehicles assessed individually", desc: "Running, damaged, scrap or unregistered. Not every car gets an offer." },
-  { title: "Payment terms confirmed", desc: "Method and timing agreed before collection." },
-  { title: "Buyer details and receipt", desc: "Records to keep for your sale." },
-  { title: "No pressure", desc: "Free, no-obligation quotes." },
+  { title: "Instant quote", desc: "Free, and you don't have to accept it." },
+  { title: "Free towing", desc: "When we buy your car." },
+  { title: "Cash payment before pickup", desc: "You're paid before the car is loaded." },
+  { title: "Price in writing", desc: "Before we book a pickup time with you." },
+  { title: "Running or not", desc: "Running, damaged, scrap or unregistered. We can't buy every car." },
+  { title: "A receipt with our details", desc: "Keep it for your records." },
 ];
 
 const proseClass = "text-[1.0625rem] leading-[1.7] text-foreground";
@@ -42,17 +42,16 @@ export default function About() {
             <div>
               <SectionHeading>Who we are</SectionHeading>
               <p className={proseClass}>
-                Caraway is a Brisbane-based direct buyer operated by {BUSINESS.legalName}. We assess each vehicle from the supplied details and, when we make an offer, confirm the collection, payment, and record-keeping terms before dispatch.
+                Caraway is a Brisbane-based car buyer run by {BUSINESS.legalName}. We buy your car directly from you. You get an instant quote, the offer in writing, free towing, and cash payment before pickup.
               </p>
               <p className={cn(proseClass, "mt-4")}>
                 We started Caraway to make{" "}
                 <Link href="/cash-for-cars-brisbane" className="text-primary font-medium link-underline">
                   cash for cars in Brisbane
                 </Link>{" "}
-                simpler and more honest: no instant online figure that changes on the day, no
-                surprise towing fees, and no pressure to accept. A person reviews every car, the
-                offer is in writing, and pickup is included when we buy — whether the car runs
-                perfectly or hasn&apos;t moved in years.
+                simple and honest: no towing fees, no price that changes on the day for no
+                reason, and no pressure to accept. That goes for a car that runs perfectly and
+                for one that hasn&apos;t moved in years.
               </p>
               <Image
                 src="/images/tow-truck-hero.webp"
@@ -73,7 +72,7 @@ export default function About() {
                 I&apos;m <strong className="font-semibold text-foreground">{BUSINESS.founder}</strong>, and I run Caraway out of Brisbane. I started this business because I was tired of watching mates get lowballed by dealers and ghosted by Gumtree buyers. If something goes sideways on your pickup, you email me directly at <a href={BUSINESS.emailHref} className="text-primary font-medium link-underline">{BUSINESS.email}</a>.
               </p>
               <p className={cn(proseClass, "mt-4")}>
-                Caraway is a registered Australian business name operated by {BUSINESS.legalName} as a {BUSINESS.businessStructure.toLowerCase()} (ABN {BUSINESS.abn}). Before collection, we confirm the assigned pickup operator, access plan, timing, payment arrangement, buyer details, and receipt requirements.
+                Caraway is a registered Australian business name operated by {BUSINESS.legalName} as a {BUSINESS.businessStructure.toLowerCase()} (ABN {BUSINESS.abn}). Before pickup, we tell you who is coming and when. You get a receipt with our details.
               </p>
               <p className="mt-3 text-base">
                 <TrackedOutboundLink
@@ -104,7 +103,7 @@ export default function About() {
             <div>
               <SectionHeading>Our service area</SectionHeading>
               <p className={proseClass}>
-                Greater Brisbane. Coverage is confirmed for your exact address before booking.
+                Greater Brisbane. We check your address before we book a pickup.
               </p>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                 <Link href="/#quote-form" className={cn(buttonVariants({ variant: "default" }), "w-full sm:w-auto")}>

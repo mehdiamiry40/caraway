@@ -13,15 +13,15 @@ interface StatDef {
 const featureStat: StatDef = {
   value: PRICE_RANGE_LABEL,
   label:
-    "The assessment depends on condition, completeness, location, access, demand, and current market value.",
+    "The price depends on the car: its condition, what parts are on it, where it is, and current demand.",
   icon: Banknote,
   feature: true,
 };
 
 const supportingStats: StatDef[] = [
-  { value: "Local team", label: "Reach a Brisbane buyer by phone — not a call centre", icon: Users },
-  { value: "Pickup details", label: "Operator, timing, access, and applicable cover confirmed before collection", icon: ShieldCheck },
-  { value: "Job-specific timing", label: "The collection window is confirmed before dispatch", icon: Truck },
+  { value: "Local team", label: "Talk to a Brisbane buyer by phone, not a call centre", icon: Users },
+  { value: "Cash payment", label: "Paid before pickup, with a receipt", icon: ShieldCheck },
+  { value: "Free towing", label: "We book a pickup time with you", icon: Truck },
 ];
 
 export function Stats() {
@@ -60,7 +60,7 @@ function FeatureStatCard({ stat }: { stat: StatDef }) {
             <Icon className="h-5 w-5" strokeWidth={2.25} aria-hidden="true" />
           </span>
           <p className="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-on-dark-hi/80">
-            Quote assessment
+            Your quote
           </p>
         </div>
         <p className="mt-5 text-2xl sm:text-3xl leading-tight text-on-dark-hi">

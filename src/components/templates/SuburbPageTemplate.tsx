@@ -27,9 +27,9 @@ import {
 } from "@/components/templates/PagePieces";
 
 const STEPS = [
-  { title: "Get your quote", description: "Send your car details." },
-  { title: "Lock the number", description: "Firm price, pickup window booked." },
-  { title: "Payment and pickup", description: "Payment confirmed before the car leaves." },
+  { title: "Get an instant quote", description: "Send your car details." },
+  { title: "Lock the price", description: "In writing, with a pickup time booked." },
+  { title: "Get paid, then pickup", description: "Cash payment before pickup. Free towing." },
 ] as const;
 
 const bodyTextClass = "max-w-[72ch] text-[1.0625rem] leading-[1.7] text-foreground";
@@ -204,7 +204,7 @@ export default function SuburbPageTemplate({ suburb }: { suburb: SuburbPage }) {
               {suburb.finalCtaText && (
                 <div>
                   <SectionHeading>
-                    Get a local pickup quote
+                    Get an instant quote
                   </SectionHeading>
                   <p className={bodyTextClass}>
                     {suburb.finalCtaText}

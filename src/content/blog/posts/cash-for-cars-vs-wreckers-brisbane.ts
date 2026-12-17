@@ -7,49 +7,49 @@ export const post: RawBlogPostEntry = {
   metaDescription:
     "Comparing a cash-for-cars buyer and auto wrecker in Brisbane? Check the written net offer, fees, pickup terms, payment, identity, and paperwork.",
   excerpt:
-    "Business labels do not determine the best outcome. Compare the complete written transaction, including collection and paperwork, before choosing a buyer.",
+    "The name a business uses does not tell you which deal is better. Compare the whole written offer, including pickup and paperwork, before you choose a buyer.",
   content: [
-    "A cash-for-cars buyer and an auto wrecker are not always two different kinds of business. A vehicle buyer may resell complete vehicles, supply a dismantler, recycle materials, or combine several of those activities. The label alone does not show which offer is better, whether collection is included, or how the transaction will be documented.",
+    "A cash-for-cars buyer and an auto wrecker are not always two different kinds of business. A car buyer may resell whole cars, supply a dismantler, recycle materials, or do several of these. The name alone does not tell you which offer is better, whether towing is free, or what paperwork you will get.",
 
     "## Compare the net written offer",
 
-    "Ask each buyer for the vehicle being assessed, the offer amount, payment method and timing, quote assumptions, and any fees or deductions in writing. Compare the amount you expect to receive after towing, storage, administration, or other disclosed charges. A higher headline number is not better if important costs or conditions are left unresolved.",
+    "Ask each buyer to put it in writing: the car quoted on, the offer amount, how and when you are paid, what the quote assumes, and any fees or deductions. Compare what you will get after towing, storage, admin or other listed charges. A higher headline number is not better if important costs or conditions are still unclear.",
 
-    "Give each buyer the same make, model, variant, year, kilometres, registration status, condition, completeness, location, and access information. Include clear photos and state whether the vehicle starts, rolls, steers, and brakes. Comparable inputs make it easier to understand why offers differ and reduce the chance of a revised assessment at pickup.",
+    "Give each buyer the same details: make, model, variant, year, kilometres, registration status, condition, anything missing, location and access. Send clear photos and say if the car starts, rolls, steers and brakes. That makes it easier to see why offers differ, and the price is less likely to change at pickup.",
 
     "## Confirm pickup and access terms",
 
-    "Do not assume that either type of buyer always includes towing. Ask whether [pickup is included](/car-removal-brisbane) in the accepted offer, which suburbs are covered, what equipment is proposed, and which access conditions could change the arrangement. Disclose height limits, steep driveways, soft ground, locked wheels, missing keys, storage yards, and release requirements before dispatch.",
+    "Do not assume that either type of buyer always tows for free. Ask if the offer comes with [free towing](/car-removal-brisbane), which suburbs are covered, what equipment will be used, and which access problems could change the deal. Before the truck is sent, tell the buyer about height limits, steep driveways, soft ground, locked wheels, missing keys, storage yards and release requirements.",
 
-    "Confirm when payment is considered complete and do not release the vehicle until the agreed payment condition is satisfied. Ask who will attend, what authority they have to collect for the buyer, and what signed receipt and buyer details will be provided.",
+    "Agree on when payment counts as complete, and do not let the car go until then. Ask who will come, what proof they have that they are picking up for the buyer, and what signed receipt and buyer details you will get.",
 
     "## Check the buyer and transaction",
 
-    "Record the buyer's legal or trading name, ABN where applicable, contact details, and any licence details relevant to the activities they say they perform. Queensland regulates motor-dealer activity, but the licence requirements depend on what the business actually does. Use official Queensland information or a licence search rather than relying on a logo or business description.",
+    "Write down the buyer's legal or trading name, ABN where it applies, contact details, and any licence details for the work they say they do. Queensland regulates motor-dealer activity, but the licence requirements depend on what the business actually does. Use official Queensland information or a licence search, not a logo or business description.",
 
-    "For a registered sale, complete the seller-side TMR transfer steps and keep confirmation. If registration is being cancelled, follow the current cancellation and number-plate process. For an unregistered sale, both parties should sign and retain a receipt identifying the vehicle and transaction. Check whether a safety certificate is required for the particular registration status and buyer type.",
+    "For a registered sale, complete your seller-side TMR transfer steps and keep the confirmation. If the registration is being cancelled, follow the current cancellation and number-plate process. For an unregistered sale, both parties should sign and keep a receipt identifying the car and the sale. Check whether a safety certificate is required for your registration status and type of buyer.",
 
     "## Which option should you choose?",
 
-    "There is no universal winner. Choose the transaction with acceptable net proceeds, clear conditions, a buyer you can identify, workable collection arrangements, confirmed payment, and complete sale records. Private sale, trade-in, repair, or keeping the vehicle may also be worth comparing when the car is registered, safe to demonstrate, or economically repairable.",
+    "There is no single winner. Choose the deal with an acceptable net amount, clear conditions, a buyer you can identify, a pickup that works, confirmed payment and complete sale records. A private sale, trade-in, repair or keeping the car may also be worth comparing when the car is registered, safe to show buyers, or worth repairing.",
 
-    `Caraway can provide an individual [written offer in Brisbane](/) for comparison. Call **${BUSINESS.phoneDisplay}** or use the online quote form with accurate vehicle and access details. If Caraway makes an offer and you accept it, the pickup terms, payment arrangement, receipt, and buyer details are confirmed before collection. The [cash for cars Brisbane](/cash-for-cars-brisbane) page explains how the offer, pickup and payment work.`,
+    `Caraway can give you a [written offer in Brisbane](/) to compare. Call **${BUSINESS.phoneDisplay}** or use the online quote form for an instant quote, with accurate car and access details. If you accept Caraway's offer, towing is free and you are paid in cash before pickup. The receipt and buyer details are confirmed before pickup. The [cash for cars Brisbane](/cash-for-cars-brisbane) page explains how the offer, pickup and payment work.`,
   ],
   faqs: [
     {
       question: "Does an auto wrecker or cash-for-cars buyer pay more?",
       answer:
-        "Neither label guarantees a higher offer. Compare the written net amount after any pickup or other charges, along with the conditions that could change the assessment.",
+        "Neither name guarantees a higher offer. Compare the written amount you are left with after any pickup or other charges, and the conditions that could change the price.",
     },
     {
       question: "Is towing always included?",
       answer:
-        "No. Pickup terms vary by buyer, vehicle, location, access, and schedule. Ask whether collection is included in the accepted offer and have any possible charges or exclusions confirmed before dispatch.",
+        "No. Pickup terms vary by buyer, car, location, access and timing. Ask if towing is free with the offer, and get any possible charges or exclusions confirmed before the truck is sent. Towing is free when Caraway buys your car.",
     },
     {
       question: "What records should I receive?",
       answer:
-        "Keep a signed receipt identifying the vehicle, price, date, and buyer and seller, plus the buyer details needed for the applicable TMR transfer or cancellation process. Retain confirmation of the seller-side steps you complete.",
+        "Keep a signed receipt that shows the car, price, date, buyer and seller, plus the buyer details you need for the TMR transfer or cancellation process that applies. Keep confirmation of the seller-side steps you complete.",
     },
   ],
   date: "2026-06-08",

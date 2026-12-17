@@ -306,7 +306,7 @@ export default function BlogPost({ post }: { post: BlogPostType }) {
                     Ready to sell your car for cash?
                   </p>
                   <p className="mb-6 mt-2 text-[1.0625rem] leading-relaxed text-on-dark-hi sm:text-lg">
-                    One form. A written offer. Pickup included when we buy.
+                    Instant quote. Free towing. Cash payment before pickup.
                   </p>
                   <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
                     <Link

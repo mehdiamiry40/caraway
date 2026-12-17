@@ -361,7 +361,7 @@ export function CarawayChat({ initiallyOpen = false }: { initiallyOpen?: boolean
                 id="caraway-chat-description"
                 className="text-xs text-primary-foreground/80"
               >
-                AI answers · offers reviewed by people
+                AI answers · quotes come from our buyers
               </p>
             </div>
             {messages.length > 0 && !conversationLimitReached && (
@@ -396,9 +396,10 @@ export function CarawayChat({ initiallyOpen = false }: { initiallyOpen?: boolean
                 <Bot className="h-4 w-4" aria-hidden="true" />
               </span>
               <div className="max-w-[85%] rounded-sm rounded-tl-none border border-border bg-card px-3.5 py-3 text-sm leading-relaxed text-foreground shadow-sm">
-                Hi — I’m Caraway’s AI assistant. I can explain what affects an
-                offer and answer questions about selling and pickup across
-                Greater Brisbane. Every offer is reviewed by a Caraway buyer.
+                Hi, I’m Caraway’s AI assistant. I can answer questions about
+                selling your car, towing and payment across Greater Brisbane.
+                I can’t give prices. For an instant quote, call us or use the
+                quote form.
               </div>
             </div>
 

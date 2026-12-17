@@ -16,7 +16,7 @@ test("submits the homepage hero quote form", async ({ page }) => {
   await page.getByRole("button", { name: "Get my free quote" }).click();
 
   await expect(
-    page.getByRole("heading", { name: "Thanks — we've got your details" }),
+    page.getByRole("heading", { name: "Thanks, we've got your details" }),
   ).toBeVisible();
 });
 
@@ -43,7 +43,7 @@ test("submits the full quote form on a service page", async ({ page }) => {
     .click();
 
   await expect(
-    page.getByRole("heading", { name: "Thanks — we've got your details" }),
+    page.getByRole("heading", { name: "Thanks, we've got your details" }),
   ).toBeVisible();
 });
 

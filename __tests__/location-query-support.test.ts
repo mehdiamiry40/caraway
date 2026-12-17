@@ -102,9 +102,7 @@ describe("location query support", () => {
       expect(suburb?.title).toMatch(query);
       expect(suburb?.metaDescription).toMatch(query);
       expect(suburb?.metaDescription.length).toBeLessThanOrEqual(155);
-      expect(suburb?.metaDescription).toMatch(
-        /pickup is included when caraway buys, subject to/i,
-      );
+      expect(suburb?.metaDescription).toMatch(/free towing/i);
 
       // The H1 is reused as link text on the homepage and in blog sidebars,
       // so it keeps the suburb-first wording.

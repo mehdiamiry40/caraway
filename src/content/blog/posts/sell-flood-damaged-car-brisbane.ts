@@ -7,33 +7,33 @@ export const post: RawBlogPostEntry = {
   metaDescription:
     "Review safety, insurer, ownership, written-off status, sale options, and collection access for a flood-damaged car in Brisbane.",
   excerpt:
-    "Start with safety and insurer instructions, then document the water exposure and confirm ownership and written-off status before comparing sale options.",
+    "Start with safety and your insurer's instructions. Then record the water exposure and confirm ownership and written-off status before you compare ways to sell.",
   content: [
-    "Floodwater can affect mechanical, electrical, restraint, braking, interior, and structural systems, including damage that is not immediately visible. Do not start or drive a water-affected vehicle merely to test it. If it may be unsafe, ask a qualified person or insurer how it should be assessed and moved.",
+    "Floodwater can damage a car's mechanical, electrical, restraint, braking, interior and structural systems, and some damage does not show straight away. Do not start or drive a water-affected car just to test it. If it may be unsafe, ask a qualified person or your insurer how to check and move it.",
 
     "## Document the water exposure",
 
-    "Record where and when the flooding occurred, the highest visible water line, how long the vehicle was exposed, whether salt or contaminated water was involved, and whether the engine was running. Photograph every side, the cabin, dashboard, footwells, boot, engine bay where safe, odometer, warning lights, and visible silt or corrosion. Do not disturb unsafe electrical or airbag components to obtain photos.",
+    "Write down where and when it flooded, the highest visible water line, how long the car sat in water, whether the water was salty or contaminated, and whether the engine was running. Photograph every side, the cabin, dashboard, footwells, boot, engine bay where safe, odometer, warning lights, and any visible silt or corrosion. Do not disturb unsafe electrical or airbag parts to get photos.",
 
     "## Confirm insurance, finance, and ownership first",
 
-    "If a claim is open, ask the insurer to confirm in writing whether the vehicle will be repaired, declared a total loss, taken as salvage, or retained by you. Clarify any finance interest and do not accept another sale until you know that you still own the vehicle and have authority to transfer it. Do not assume retaining and reselling salvage improves the settlement outcome.",
+    "If a claim is open, ask the insurer to confirm in writing whether the car will be repaired, declared a total loss, taken as salvage, or kept by you. Sort out any finance interest, and do not accept another sale until you know you still own the car and have authority to transfer it. Do not assume that keeping and reselling the salvage gets you a better settlement.",
 
     "## Written-off status and disclosure",
 
-    "An insurer's use of the term 'written off' and the vehicle's formal Written-Off Vehicle Register status are related but not interchangeable in every situation. Use insurer records and an official vehicle-status check rather than guessing. Disclose known water exposure, insurer status, and written-off history accurately to any prospective buyer.",
+    "An insurer calling a car 'written off' is related to its formal Written-Off Vehicle Register status, but the two are not the same thing in every situation. Use insurer records and an official vehicle-status check. Do not guess. Tell any possible buyer accurately about known water exposure, insurer status and written-off history.",
 
     "## What affects a flood-damaged vehicle quote",
 
-    "The assessment depends on the exact vehicle, pre-flood condition, water type and level, exposure duration, mechanical and electrical state, completeness, registration or written-off status, location, access, and current demand. Generic price bands omit those inputs and should not be treated as an offer.",
+    "The quote depends on the exact car, its condition before the flood, the water type and level, how long it was exposed, its mechanical and electrical state, completeness, registration or written-off status, location, access and current demand. General price ranges leave those things out, so do not treat one as an offer.",
 
     "## Pickup and records",
 
-    "Tell the buyer whether the vehicle starts, rolls, steers, brakes, leaks, has loose components, or is in restricted or soft-ground access. If Caraway makes an offer and you accept it, pickup is included when the vehicle and access match the supplied details. The collection window, equipment, payment arrangement, and receipt details are confirmed before dispatch. For the full picture of how Caraway prices and collects vehicles, see [Caraway's written offer and pickup in Brisbane](/).",
+    "Tell the buyer if the car starts, rolls, steers, brakes or leaks, has loose parts, or sits on soft ground or somewhere hard to reach. If you accept Caraway's offer, towing is free and you are paid in cash before pickup. The pickup time, equipment and receipt details are settled before we send the truck. For the full picture of how Caraway prices and collects vehicles, see [Caraway's written offer and pickup in Brisbane](/).",
 
-    "Check the current Queensland steps for a registered transfer, registration cancellation, or unregistered sale. Keep photo ID, keys, ownership records, insurer correspondence, finance information, a signed receipt, and confirmation of the seller steps you complete.",
+    "Check the current Queensland steps for a registered transfer, registration cancellation or unregistered sale. Keep photo ID, keys, ownership records, insurer letters and emails, finance information, a signed receipt, and confirmation of the seller steps you complete.",
 
-    `To request an individual assessment after the insurer and ownership position are clear, call **${BUSINESS.phoneDisplay}** or use the [damaged-vehicle quote form](/damaged-cars-brisbane).`,
+    `Once the insurer and ownership position are clear, call **${BUSINESS.phoneDisplay}** or use the [damaged-vehicle quote form](/damaged-cars-brisbane) for an instant quote.`,
   ],
   date: "2026-04-12",
   updatedAt: "2026-08-07",

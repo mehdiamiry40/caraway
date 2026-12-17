@@ -15,25 +15,25 @@ const details = [
   {
     title: "Based in",
     main: BUSINESS.addressFormatted,
-    sub: "Collection plan confirmed before any visit.",
+    sub: "We pick the car up from you.",
   },
   {
     title: "Service area",
     main: `Greater ${BUSINESS.location}`,
-    sub: "Coverage confirmed for your address.",
+    sub: "We check your address when you ask for a quote.",
   },
   {
-    title: "Response and collection",
+    title: "Replies and pickup",
     main: "Replies within one business day",
-    sub: "Collection timing agreed per job.",
+    sub: "We book a pickup time with you.",
   },
 ];
 
 const beforeYouCall = [
   { q: "Have ready", a: "Make, model, year, kilometres and condition." },
-  { q: "At pickup", a: "Photo ID and the ownership, registration or finance records for your sale." },
-  { q: "Payment", a: "Method and timing confirmed for each accepted job before collection." },
-  { q: "Pickup cost", a: "Included when Caraway buys and the supplied vehicle and access details match." },
+  { q: "At pickup", a: "Photo ID and any rego, ownership or finance papers for the car." },
+  { q: "Payment", a: "Cash payment before pickup." },
+  { q: "Towing", a: "Free when we buy your car." },
 ];
 
 const channelClass =
@@ -46,7 +46,7 @@ export default function Contact() {
       title="Talk to a real Brisbane buyer."
       subtitle={
         <p>
-          Request a free, no-obligation assessment for your vehicle.
+          Get a free instant quote for your car. No obligation.
         </p>
       }
     >
@@ -57,7 +57,7 @@ export default function Contact() {
           <div className="self-start lg:col-span-5 lg:row-start-1">
             <SectionHeading className="mb-2">Get in touch</SectionHeading>
             <p className="text-[1.0625rem] leading-relaxed text-foreground">
-              Fastest:{" "}
+              For an instant quote, call us or use{" "}
               <Link href="/#quote-form" className="font-medium text-primary link-underline">
                 the online quote form
               </Link>

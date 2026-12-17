@@ -8,12 +8,15 @@ vi.mock("react-dom", async (importOriginal) => {
   return { ...actual, preload: vi.fn() };
 });
 
-describe("Hero assessment copy", () => {
-  it("describes a requested human review rather than an instant estimate", () => {
+describe("Hero offer copy", () => {
+  it("states the offer in the owner's words: instant quote, free towing, cash payment before pickup", () => {
     const markup = renderToStaticMarkup(<Hero />);
 
-    expect(markup).toContain("Request an assessment in minutes");
-    expect(markup).toContain("Human-reviewed vehicle assessment");
+    expect(markup).toContain("Instant quote");
+    expect(markup).toContain("Free towing");
+    expect(markup).toContain("Cash payment before pickup");
+    expect(markup).toContain("get an instant quote");
+    // The form collects details for a call back. It never shows a price.
     expect(markup).not.toContain("Estimate from four details");
     expect(markup).not.toContain("Get an estimate in minutes");
   });

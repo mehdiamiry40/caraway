@@ -12,8 +12,9 @@ describe("Caraway chat assistant", () => {
   });
 
   it("sends quote requests to the form instead of pricing in chat", () => {
+    expect(CHAT_INSTRUCTIONS).toContain("You cannot give a quote in chat.");
     expect(CHAT_INSTRUCTIONS).toContain(
-      "Caraway does not publish instant or automatic quotes",
+      "The instant quote comes from a Caraway buyer, by phone or through the quote form.",
     );
     expect(CHAT_INSTRUCTIONS).toContain("point them to the quote form");
   });

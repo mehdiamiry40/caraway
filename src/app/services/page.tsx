@@ -79,7 +79,7 @@ export default function ServicesPage() {
             url: canonical,
             name: "Caraway vehicle buying services",
             description:
-              "Browse Caraway's vehicle-buying and collection options across Greater Brisbane.",
+              "Browse Caraway's car-buying and pickup options across Greater Brisbane.",
             isPartOf: { "@id": `${SITE_URL}/#website` },
             dateModified: SERVICES_CONTENT_UPDATED,
             mainEntity: {

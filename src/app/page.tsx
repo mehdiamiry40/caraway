@@ -16,13 +16,13 @@ import Home from "@/views/Home";
  * not lead with an exact-match head term of its own.
  */
 const HOME_TITLE =
-  "Written Offer to Sell Your Car in Brisbane | Pickup Included | Caraway";
+  "Written Offer to Sell Your Car in Brisbane | Free Towing | Caraway";
 
 export const metadata: Metadata = {
   title: {
     absolute: HOME_TITLE,
   },
-  description: `A human-reviewed written offer to sell your car in Brisbane, running or not, from a local buyer. Pickup is included when we buy. Call ${BUSINESS.phoneDisplay}.`,
+  description: `A written offer to sell your car in Brisbane, running or not. Instant quote, free towing, and cash payment before pickup. Call ${BUSINESS.phoneDisplay}.`,
   // Canonical is rendered manually in the JSX below. Next.js's metadata
   // resolver strips the trailing slash from root-path canonicals when
   // `trailingSlash: false` (see resolve-url.js: `pathname === '/' ? origin : href`),
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     type: "website",
     title: HOME_TITLE,
     description:
-      "A human-reviewed written offer for your car, running or not, with pickup included when Caraway buys across Greater Brisbane.",
+      "A written offer for your car, running or not. Instant quote, free towing, and cash payment before pickup across Greater Brisbane.",
     images: [
       {
         url: "/images/og-card.jpg",
@@ -54,7 +54,7 @@ export const homeStructuredData = [
       url: `${SITE_URL}/`,
       name: "Written Offer to Sell Your Car in Brisbane | Caraway",
       description:
-        "Caraway is a Brisbane-based car buyer that reviews each vehicle, confirms a written offer, and includes pickup when it buys across Greater Brisbane.",
+        "Caraway is a Brisbane-based car buyer. Instant quote, a written offer, free towing, and cash payment before pickup across Greater Brisbane.",
       dateModified: HOME_CONTENT_UPDATED,
       isPartOf: { "@id": `${SITE_URL}/#website` },
       about: { "@id": `${SITE_URL}/#vehicle-buying-service` },
@@ -75,7 +75,7 @@ export const homeStructuredData = [
       url: `${SITE_URL}/`,
       name: "Car buying with a written offer in Brisbane",
       description:
-        "Human-reviewed cash for cars assessments, written offers, and pickup included when Caraway buys vehicles across Greater Brisbane.",
+        "Cash for cars across Greater Brisbane: instant quote, written offer, free towing, and cash payment before pickup.",
       serviceType: "Cash for cars",
     }),
 ];

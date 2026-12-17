@@ -80,7 +80,7 @@ export default function Privacy() {
               We instruct OpenAI not to store the model response by sending the request with <code>store: false</code>. This setting does not stop the providers from processing the message to answer it, and it is not a promise that no limited provider logs or temporary retention will occur for security, abuse prevention, legal compliance, or service operation. Provider policies and subprocessors apply, and this processing may occur outside Australia, including in the United States.
             </p>
             <p className="mt-3">
-              Do not put names, phone numbers, addresses, registration numbers, VINs, identity-document details, or other sensitive personal information in the chat. Use the quote form or call us when you want a human-reviewed vehicle assessment.
+              Do not put names, phone numbers, addresses, registration numbers, VINs, identity-document details, or other sensitive personal information in the chat. Use the quote form or call us when you want a quote.
             </p>
           </section>
 

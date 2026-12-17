@@ -10,18 +10,18 @@ export const post: RawBlogPostEntry = {
   metaDescription:
     "Oil leak, warning light, dead aircon, slipping gearbox or blown head gasket? How to diagnose the fault, weigh the quote and decide whether to repair or sell.",
   excerpt:
-    "Most repair-or-sell decisions come down to the same three steps: confirm the fault in writing, set the full quote against what the car is worth repaired, and disclose what you know. Here is how that plays out for the faults Brisbane sellers ask about most.",
+    "Most repair-or-sell decisions come down to the same three steps. Get the fault confirmed in writing, compare the full repair quote with what the car is worth once fixed, and tell the buyer what you know. Here is how that works for the faults Brisbane sellers ask about most.",
   author: "Caraway",
   content: [
     "A fault makes the repair-or-sell decision feel urgent, but the method is the same whatever has gone wrong. Get the fault confirmed in writing, put the full repair quote next to what the car would realistically be worth once fixed, and be exact about the fault if you sell. This guide applies that method to the faults Brisbane sellers ask about most, so you can jump to yours.",
 
     "## The Three-Step Test",
 
-    "**1. Confirm the fault.** A symptom is not a diagnosis. Ask a workshop for the cause, the work needed, and what could add to the bill once the job is opened up, all in writing. That document drives every step after it, and it is the first thing any buyer asks for.",
+    "**1. Confirm the fault.** A symptom is not a diagnosis. Ask a workshop for the cause, the work needed, and what could add to the bill once the job is opened up, all in writing. Every later step depends on that document, and it is the first thing any buyer asks for.",
 
-    "**2. Compare the whole cost with the repaired value.** Add diagnosis, towing, parts, labour, a safety certificate if one will be needed, and the time without the car. Set that against what the car would sell for once fixed, not an optimistic listing price. If the fault has already drawn a roadside defect notice, add the clearance inspection and its deadline to the sum; [what a car defect notice in QLD requires](/blog/car-defect-notice-qld) covers both. Repairs usually make sense when the rest of the car is sound and you plan to keep it. Selling as it stands usually makes sense when the quote approaches the repaired value, faults are stacking up, or the car no longer suits you.",
+    "**2. Compare the whole cost with the repaired value.** Add up diagnosis, towing, parts, labour, a safety certificate if you will need one, and the time without the car. Compare that with what the car would sell for once fixed, not a hopeful listing price. If the fault has already earned a roadside defect notice, add the clearance inspection and its deadline to the total. The guide to [what a car defect notice in QLD requires](/blog/car-defect-notice-qld) covers both. Repairing usually makes sense when the rest of the car is sound and you plan to keep it. Selling as it stands usually makes sense when the quote gets close to the repaired value, faults are stacking up, or the car no longer suits you.",
 
-    "**3. Disclose what you know.** Buyers price what they cannot see at the worst case. A written diagnosis and a plain description narrow the gap between the quote you receive and the amount you are paid, and they avoid the after-sale argument covered in [private car sale refunds in QLD](/blog/private-car-sale-refund-qld).",
+    "**3. Disclose what you know.** Buyers assume the worst about what they cannot see. A written diagnosis and a plain description keep the quote you get close to the amount you are paid. They also avoid the after-sale argument covered in [private car sale refunds in QLD](/blog/private-car-sale-refund-qld).",
 
     "| Fault | Often worth fixing when | Often better sold as is when |",
     "| --- | --- | --- |",
@@ -86,17 +86,17 @@ export const post: RawBlogPostEntry = {
 
     "## Selling the Car As It Stands",
 
-    "Hand over the diagnosis and describe the fault plainly. State whether the car starts, drives, steers and brakes, whether it has all its wheels and keys, and whether any warning lights are on. If the car overheats, will not hold a gear, or you would not trust it through a busy intersection, do not drive it to the buyer; arrange a tow. [Selling a non-running car in Brisbane](/blog/sell-non-running-car-brisbane) covers access, keys and collection.",
+    "Hand over the diagnosis and describe the fault plainly. Say if the car starts, drives, steers and brakes, if it has all its wheels and keys, and if any warning lights are on. If the car overheats, will not hold a gear, or you would not trust it through a busy intersection, do not drive it to the buyer. Arrange a tow. [Selling a non-running car in Brisbane](/blog/sell-non-running-car-brisbane) covers access, keys and pickup.",
 
-    "Check the Queensland sale pathway before you advertise. A registered light vehicle generally needs a current safety certificate when it is sold, unless an exemption applies, while an unregistered vehicle sold privately does not need an inspection but needs a permit to be driven on the road. [Selling without a roadworthy in QLD](/blog/sell-car-without-roadworthy-qld) and [the paperwork a Queensland seller needs](/blog/what-paperwork-to-sell-a-car-qld) set out the routes. Keep a signed receipt and evidence of the transfer or cancellation steps you complete.",
+    "Check the Queensland sale pathway before you advertise. A registered light vehicle generally needs a current safety certificate when it is sold, unless an exemption applies. An unregistered vehicle sold privately does not need an inspection, but it needs a permit to be driven on the road. [Selling without a roadworthy in QLD](/blog/sell-car-without-roadworthy-qld) and [the paperwork a Queensland seller needs](/blog/what-paperwork-to-sell-a-car-qld) set out the routes. Keep a signed receipt and proof of the transfer or cancellation steps you complete.",
 
-    `Caraway assesses cars with mechanical faults, warning lights, water damage and cosmetic damage within its confirmed Greater Brisbane service area. Send the make, model, year, kilometres and the workshop's findings through the [damaged cars Brisbane](/damaged-cars-brisbane) page or a [sell my car Brisbane](/sell-my-car-brisbane) quote request, or call **${BUSINESS.phoneDisplay}**. [Pickup is included](/car-removal-brisbane) when Caraway buys and the vehicle and access match the supplied details. An as-is quote is a comparison point, not a promise that selling will beat repairing. It's one part of Caraway's [Brisbane cash for cars](/cash-for-cars-brisbane) service, which covers running, damaged and unregistered vehicles.`,
+    `Caraway quotes on cars with mechanical faults, warning lights, water damage and cosmetic damage in Greater Brisbane. For an instant quote, send the make, model, year, kilometres and the workshop's findings through the [damaged cars Brisbane](/damaged-cars-brisbane) page or a [sell my car Brisbane](/sell-my-car-brisbane) quote request, or call **${BUSINESS.phoneDisplay}**. Caraway's offer comes with [free towing](/car-removal-brisbane). An as-is quote is something to compare with the repair quote, not a promise that selling will beat repairing. It's one part of Caraway's [Brisbane cash for cars](/cash-for-cars-brisbane) service, which covers running, damaged and unregistered vehicles.`,
   ],
   faqs: [
     {
       question: "Is there a simple rule for when a repair is not worth it?",
       answer:
-        "No single percentage works for every car. Compare the full written quote, including diagnosis, towing and anything likely to be found once the job is opened up, with what the car would realistically sell for once repaired. Then factor in the rest of its condition and whether you plan to keep it.",
+        "No single percentage works for every car. Compare the full written quote, including diagnosis, towing and anything likely to be found once the job is opened up, with what the car would realistically sell for once repaired. Then think about the rest of its condition and whether you plan to keep it.",
     },
     {
       question: "Should I clear a warning light or regas the aircon before selling?",
@@ -106,7 +106,7 @@ export const post: RawBlogPostEntry = {
     {
       question: "Can I keep driving a car with a blown head gasket or slipping gearbox?",
       answer:
-        "It is best not to. Driving with a blown head gasket can warp or crack the head, and a slipping transmission can turn a modest repair into a replacement unit. Park it or keep trips minimal until it is diagnosed, and arrange a tow if you sell.",
+        "It is best not to. Driving with a blown head gasket can warp or crack the head, and a slipping transmission can turn a modest repair into a replacement unit. Park it or keep trips as short and few as you can until it is diagnosed, and arrange a tow if you sell.",
     },
     {
       question: "Do I need to fix dents before selling?",

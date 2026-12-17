@@ -139,7 +139,7 @@ export function HeroQuoteForm({ source = "hero_quote_form" }: { source?: string 
         </p>
       </div>
       <p className="mt-1 text-[0.9375rem] leading-relaxed text-muted-foreground">
-        Tell us about the car. A person reviews every request.
+        Tell us about your car. We call you back with your price.
       </p>
 
       {isSuccess ? (
@@ -151,10 +151,10 @@ export function HeroQuoteForm({ source = "hero_quote_form" }: { source?: string 
         >
           <CheckCircle2 className="h-8 w-8 text-accent" strokeWidth={1.75} aria-hidden />
           <h3 className="mt-1 text-xl font-bold text-primary">
-            Thanks — we&apos;ve got your details
+            Thanks, we&apos;ve got your details
           </h3>
           <p className="mb-3 text-base leading-relaxed text-foreground">
-            We&apos;ll call you during business hours.
+            We&apos;ll call you with your quote during business hours.
           </p>
           <Button
             onClick={() => {
@@ -375,7 +375,7 @@ export function HeroQuoteForm({ source = "hero_quote_form" }: { source?: string 
             )}
 
             <p className="text-center text-[0.8125rem] leading-snug text-muted-foreground">
-              No obligation to proceed ·{" "}
+              No obligation ·{" "}
               <Link
                 href="/privacy"
                 className="font-semibold text-primary underline underline-offset-2"

@@ -91,7 +91,7 @@ describe("HeroQuoteForm", () => {
       source: "hero_quote_form",
     });
     expect(
-      await screen.findByText(/thanks — we've got your details/i),
+      await screen.findByText(/thanks, we've got your details/i),
     ).toBeInTheDocument();
     expect(sessionStorage.getItem("caraway:submission:quote")).toBeNull();
     const analytics = JSON.stringify(trackEventMock.mock.calls);
@@ -131,7 +131,7 @@ describe("HeroQuoteForm", () => {
     expect(submitQuoteMock.mock.calls[0][0]).toMatchObject({ honeypot: "https://spam.example" });
     // The outcome on screen is the server's, never an invented success.
     expect(await screen.findByRole("alert")).toHaveTextContent(/invalid form data/i);
-    expect(screen.queryByText(/thanks — we've got your details/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/thanks, we've got your details/i)).not.toBeInTheDocument();
     expect(trackEventMock).not.toHaveBeenCalled();
   });
 
@@ -145,7 +145,7 @@ describe("HeroQuoteForm", () => {
     await fillRequiredFields(user);
     await user.click(screen.getByRole("button", { name: /^get my free quote$/i }));
 
-    expect(await screen.findByText(/thanks — we've got your details/i)).toBeInTheDocument();
+    expect(await screen.findByText(/thanks, we've got your details/i)).toBeInTheDocument();
     expect(submitQuoteMock).toHaveBeenCalledTimes(2);
     expect(issuerFetchMock).toHaveBeenCalledTimes(2);
   });

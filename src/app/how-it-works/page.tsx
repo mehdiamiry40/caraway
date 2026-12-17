@@ -19,7 +19,7 @@ import {
 
 export const metadata: Metadata = {
   title: "How Our Vehicle Buying Process Works",
-  description: `See how Caraway assesses a Brisbane vehicle, documents an offer, confirms conditional pickup and payment terms, and records the sale. Call ${BUSINESS.phoneDisplay}.`,
+  description: `See how selling your car to Caraway works: instant quote, a written offer, free towing, and cash payment before pickup. Call ${BUSINESS.phoneDisplay}.`,
   alternates: { canonical: "/how-it-works" },
   openGraph: {
     ...OPEN_GRAPH_DEFAULTS,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     url: "/how-it-works",
     title: "How Selling to Caraway Works | Brisbane",
     description:
-      "Four clear steps covering vehicle details, individual assessment, conditional collection, payment, and sale records.",
+      "Four clear steps: tell us about your car, get an instant quote, free towing, and cash payment before pickup.",
     images: [
       {
         url: "/images/tow-truck-hero.webp",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "How Selling to Caraway Works | Brisbane",
     description:
-      "Four clear steps covering vehicle details, individual assessment, conditional collection, payment, and sale records.",
+      "Four clear steps: tell us about your car, get an instant quote, free towing, and cash payment before pickup.",
     images: [
       {
         url: "/images/tow-truck-hero.webp",
@@ -60,31 +60,31 @@ const processFaqs = [
   {
     question: "Can the offer change when the driver arrives?",
     answer:
-      "The written offer states the vehicle and access details it assumes. When those details match, Caraway honours the agreed figure and included-pickup terms. A material difference is discussed before loading, and the seller can decline a revised offer.",
+      "Only if the car is different from what you told us. If it matches, you get the price in the written offer, with free towing. If something is different, we talk it through before loading, and you can say no.",
   },
   {
     question: "How long does my quote stay valid?",
     answer:
-      "The written offer should state its validity period. If it expires or the vehicle, location, or access changes, Caraway rechecks the details and confirms the current terms before dispatch.",
+      "The written offer says how long it lasts. If it runs out, or the car or its location changes, we check the details again and give you an up-to-date offer.",
   },
   {
     question: "Can someone else hand the car over for me?",
     answer:
-      "It may be possible by prior arrangement. Tell Caraway who will be present so the identity, authority, vehicle records, and site-access requirements can be confirmed before collection.",
+      "It can be done if you arrange it with us first. Tell us who will be there. We need to check their ID, that they have your authority, and the car's papers before pickup.",
   },
   {
     question: "What if the car can't roll or is in an awkward spot?",
     answer:
-      "Flag a basement car park, locked gate, steep driveway, seized brakes, missing wheels, soft ground, or other constraint before the quote is confirmed. Access can affect feasibility, equipment, timing, and the offer.",
+      "Tell us before you accept the offer: a basement car park, locked gate, steep driveway, seized brakes, missing wheels or soft ground. It can change the truck we send, the pickup time and the price.",
   },
 ];
 
 const pickupChecklist = [
   { text: "Current photo ID, such as a Queensland driver licence" },
-  { text: "Registration papers or ownership records, if you have them" },
-  { text: "All keys you hold, including spares" },
-  { text: "Finance, insurer, or estate documents where they apply to the sale" },
-  { text: "Personal belongings cleared out, and any e-tag or toll account noted so you can close it off" },
+  { text: "Rego papers or proof of ownership, if you have them" },
+  { text: "All the keys you have, including spares" },
+  { text: "Finance, insurance or estate papers, if they apply" },
+  { text: "Your belongings taken out, and your e-tag or toll account details so you can remove the car from it" },
 ];
 
 const paperworkGuides = [
@@ -126,7 +126,7 @@ export default function HowItWorksPage() {
             url: canonical,
             name: "How Caraway Works",
             description:
-              "How Caraway assesses a Brisbane vehicle and confirms an offer, collection plan, payment arrangement, and sale records.",
+              "How Caraway's instant quote, written offer, free towing and cash payment before pickup work in Brisbane.",
             isPartOf: { "@id": `${SITE_URL}/#website` },
             dateModified: HOW_IT_WORKS_CONTENT_UPDATED,
           },
@@ -165,57 +165,34 @@ export default function HowItWorksPage() {
                   1. Tell us about the car
                 </h3>
                 <p className={proseClasses}>
-                  The assessment starts with the vehicle, condition, contact,
-                  and pickup details requested in the quote tool below, or you
-                  can call {BUSINESS.phoneDisplay}. Mention anything that affects
-                  loading — a flat battery, missing wheels, a car that won&apos;t
-                  roll, or parking in a basement or behind a gate. Clear photos
-                  of the exterior, interior, access, and any damage help the
-                  assessment. Accurate details reduce the chance that the offer
-                  or collection plan needs to change later.
+                  Call {BUSINESS.phoneDisplay} for an instant quote, or fill in the quote form below and we call you back. Tell us about the car, its condition and where it is. Mention anything that makes loading harder: a flat battery, missing wheels, a car that won&apos;t roll, or parking in a basement or behind a gate. Clear photos of the outside, the inside, the access and any damage help. Accurate details mean the price and the pickup plan don&apos;t need to change later.
                 </p>
               </div>
 
               <div className="mt-7 border-t border-border pt-6">
                 <h3 className={h3Classes}>
-                  2. Review an individual offer
+                  2. Get an instant quote
                 </h3>
                 <p className={proseClasses}>
-                  We weigh the details against current parts, resale, and scrap
-                  demand, ownership, location, and access, then decide whether to
-                  make an offer. The written terms record the assumptions,
-                  validity period, included pickup, and circumstances in which
-                  the figure could change. You can accept or decline it.
+                  We price the car on its details and on current demand for parts, resale and scrap. If we can buy it, we give you a quote and put the offer in writing. The written offer says what the price is based on, how long it lasts, that towing is free, and what could change the price. You can say yes or no.
                 </p>
               </div>
 
               <div className="mt-7 border-t border-border pt-6">
                 <h3 className={h3Classes}>
-                  3. Confirm the collection plan
+                  3. Book the pickup
                 </h3>
                 <p className={proseClasses}>
-                  Once you accept, Caraway confirms a collection window based on
-                  the vehicle, location, access, seller availability, and assigned
-                  operator. Pickup is included when Caraway buys and those details
-                  match the agreed terms. A non-running vehicle, height limit,
-                  narrow driveway, gate, slope, soft ground, or missing wheel must
-                  be disclosed so feasibility and equipment can be confirmed.
-                  Do not move or deliver the vehicle to an address unless that
-                  location is part of the agreed collection plan.
+                  Once you accept, we book a pickup time with you. Towing is free. Tell us if the car doesn&apos;t run, or about a height limit, narrow driveway, gate, slope, soft ground or missing wheel, so we send the right truck. Don&apos;t move or deliver the car anywhere unless we&apos;ve agreed that with you.
                 </p>
               </div>
 
               <div className="mt-7 border-t border-border pt-6">
                 <h3 className={h3Classes}>
-                  4. Payment, receipt, and the car leaves
+                  4. Get paid, then the car leaves
                 </h3>
                 <p className={proseClasses}>
-                  On the day, the assigned operator checks the vehicle against the
-                  description. The parties follow the payment method and timing
-                  agreed before dispatch, and the seller confirms the agreed funds
-                  before handover. Retain a receipt recording the vehicle, date,
-                  amount, and buyer details, plus evidence of the Queensland
-                  seller steps that apply to the transaction.
+                  On the day, the driver checks the car matches what you told us. We pay you cash before the car is loaded. Count it before you hand over the keys. Keep the receipt showing the car, the date, the amount and our details, plus proof of the Queensland seller steps that apply to your sale.
                 </p>
               </div>
             </div>
@@ -230,12 +207,7 @@ export default function HowItWorksPage() {
                 ))}
               </ul>
               <p className={`${proseClasses} mt-5`}>
-                An assessment can usually start from the vehicle details, VIN,
-                photos, and current identification. Completing a sale requires
-                the ownership authority and registration, finance, insurer,
-                estate, company, or other transaction records that apply; a VIN
-                lookup does not prove ownership or authority to sell. For a
-                fuller rundown, see our guide to{" "}
+                We can usually quote from the car&apos;s details, VIN, photos and your ID. To finish the sale we need to see that the car is yours to sell, with any rego, finance, insurance, estate or company papers that apply. A VIN check alone does not prove ownership. For more, see our guide to{" "}
                 <Link
                   href="/blog/preparing-your-car-for-pickup"
                   className="font-medium text-primary link-underline"
@@ -249,17 +221,7 @@ export default function HowItWorksPage() {
             <div>
               <SectionHeading>After the sale: the Queensland paperwork</SectionHeading>
               <p className={proseClasses}>
-                You leave the pickup with a signed receipt and the buyer&apos;s
-                details — the records the seller-side steps with the Department
-                of Transport and Main Roads (TMR) ask for. For a registered
-                vehicle that usually means completing the transfer or
-                cancelling the registration; unregistered sales rely on the
-                receipt itself. Rules for number plates differ between
-                transfers, cancellations, and personalised plates, so check the
-                current TMR guidance for your situation and keep confirmation
-                of whichever step you complete. It&apos;s also worth closing off
-                tolls and insurance tied to the car the same day. These guides
-                walk through each situation:
+                You get a signed receipt with our details. You need those for the seller&apos;s steps with the Department of Transport and Main Roads (TMR). For a registered car that usually means completing the transfer or cancelling the rego. For an unregistered car, the receipt is your record. Number plate rules differ for transfers, cancellations and personalised plates, so check current TMR guidance for your situation and keep proof of the step you complete. Close off tolls and insurance for the car the same day. These guides cover each situation:
               </p>
               <ul className="mt-6 border-t-2 border-primary">
                 {paperworkGuides.map((guide) => (

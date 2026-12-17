@@ -87,8 +87,8 @@ describe("CarawayChat", () => {
       screen.getByLabelText("Ask Caraway a question"),
     );
     expect(screen.getByText("Quotes come from the form")).not.toBeNull();
-    expect(screen.getByText("AI answers · offers reviewed by people")).not.toBeNull();
-    expect(screen.getByText(/I can explain what affects an offer/)).not.toBeNull();
+    expect(screen.getByText("AI answers · quotes come from our buyers")).not.toBeNull();
+    expect(screen.getByText(/I can’t give prices/)).not.toBeNull();
     expect(screen.queryByText("AI quotes and quick answers")).toBeNull();
     expect(screen.queryByText(/I can estimate your car/)).toBeNull();
     expect(
