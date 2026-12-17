@@ -22,10 +22,10 @@ const asap = Asap({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Caraway | Brisbane Vehicle Buyer",
+    default: "Caraway | Brisbane Car Buyer",
     template: "%s | Caraway",
   },
-  description: `Sell your car to Caraway, a Brisbane-based buyer. Instant quote, free towing, and cash payment before pickup. Call ${BUSINESS.phoneDisplay}.`,
+  description: `Caraway pays cash for cars in Brisbane. Instant quote, free towing and cash payment before pickup. Call ${BUSINESS.phoneDisplay}.`,
   manifest: "/site.webmanifest",
   icons: [
     { rel: "icon", url: "/favicon.svg", type: "image/svg+xml" },
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_AU",
     siteName: "Caraway",
-    title: "Caraway | Brisbane Vehicle Buyer",
+    title: "Caraway | Brisbane Car Buyer",
     description:
-      "Sell your car to Caraway in Greater Brisbane. Instant quote, free towing, and cash payment before pickup.",
+      "Caraway pays cash for cars in Greater Brisbane. Instant quote, free towing and cash payment before pickup.",
     images: [
       {
         url: "/images/og-card.jpg",
@@ -55,9 +55,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Caraway | Brisbane Vehicle Buyer",
+    title: "Caraway | Brisbane Car Buyer",
     description:
-      "Sell your car to Caraway in Greater Brisbane. Instant quote, free towing, and cash payment before pickup.",
+      "Caraway pays cash for cars in Greater Brisbane. Instant quote, free towing and cash payment before pickup.",
     images: [
       {
         url: "/images/og-card.jpg",

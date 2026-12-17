@@ -40,7 +40,7 @@ export const post: RawBlogPostEntry = {
 
     "Nothing is settled when you get back, either. A private sale has no cooling-off period in either direction, so the kerbside handshake is not a contract, and a deposit taken at the kerb creates its own argument. Read [where you stand if a buyer wants their money back](/blog/private-car-sale-refund-qld) before you are the one being messaged. Weigh the whole exercise against the car, too. For a tidy car with years left in it, the risk is worth managing. For anything older, [comparing a private sale against a cash offer](/blog/cash-for-cars-vs-private-sale) settles that quickly.",
 
-    `If the car is at the end of its life and the test drives are not worth the trouble, Caraway quotes on unwanted, damaged, scrap and non-running cars in Greater Brisbane. Call **${BUSINESS.phoneDisplay}** or request a free, no-obligation instant quote. Caraway's offer comes with [free towing](/car-removal-brisbane). It's one part of Caraway's [Brisbane cash for cars](/cash-for-cars-brisbane) service, which covers running, damaged and unregistered vehicles.`,
+    `If the car is at the end of its life and the test drives are not worth the trouble, Caraway quotes on unwanted, damaged, scrap and non-running cars in Greater Brisbane. Call **${BUSINESS.phoneDisplay}** or request a free, no-obligation instant quote. Caraway's offer comes with [free towing](/car-removal-brisbane). It's one part of Caraway's [Brisbane cash for cars](/) service, which covers running, damaged and unregistered vehicles.`,
   ],
   faqs: [
     {

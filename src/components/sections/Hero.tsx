@@ -69,20 +69,19 @@ export function Hero() {
           <div className="lg:col-span-7 lg:pt-4">
             <p className="text-base font-bold text-on-dark-hi sm:text-lg">Brisbane-based car buyer</p>
 
-            {/* The written-offer phrase stays one unbroken run of text for
-                search. */}
+            {/* The homepage leads the site for "cash for cars Brisbane", so
+                the headline is exactly that phrase and nothing else. */}
             <h1
               id="hero-heading"
               className="type-display mt-2 max-w-[20ch] text-on-dark-hi after:mt-4 after:block after:h-1.5 after:w-40 after:rounded-full after:bg-primary after:content-['']"
             >
-              <span>A Written Offer to Sell Your Car in Brisbane,</span>{" "}
-              <span>without the runaround.</span>
+              Cash for Cars Brisbane
             </h1>
 
             <p className="mt-6 max-w-[36rem] text-[1.0625rem] leading-relaxed text-on-dark-hi sm:text-lg">
               Tell us about your car and get an instant quote. We put the
-              offer in writing, tow the car for free, and pay you cash before
-              pickup.
+              offer in writing, tow the car away for free, and pay you cash
+              before pickup.
             </p>
 
             <ul className="list-ticks mt-6 space-y-4 text-xl font-semibold text-on-dark-hi sm:text-[1.375rem]">

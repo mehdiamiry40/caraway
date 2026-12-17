@@ -21,7 +21,7 @@ export const post: RawBlogPostEntry = {
 
     "**Auto wreckers** may price an end-of-life car on its reusable parts and recyclable materials. Pickup, deductions and what happens to the car afterwards vary from wrecker to wrecker, so compare the whole deal in writing using our [buyer-versus-wrecker checklist](/blog/cash-for-cars-vs-wreckers-brisbane).",
 
-    "**A cash-for-cars buyer** like [Caraway](/) buys the car from you directly. You get an instant quote based on what you tell us, towing is free when Caraway buys your car, and you are paid in cash before pickup. Compare that offer with the likely return and effort of your other options. Our [cash for cars Brisbane](/cash-for-cars-brisbane) page sets out the steps, payment and paperwork.",
+    "**A cash-for-cars buyer** like Caraway buys the car from you directly. You get an instant quote based on what you tell us, towing is free when Caraway buys your car, and you are paid in cash before pickup. Compare that offer with the likely return and effort of your other options. Our [cash for cars Brisbane](/) page sets out the steps, payment and paperwork.",
 
     "## Step 1: Work out what your car is realistically worth",
 

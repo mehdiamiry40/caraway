@@ -84,7 +84,8 @@ export const suburbs: SuburbPage[] = [
       },
     ],
     internalLinks: [
-      { label: "Written offer and pickup in Brisbane", href: "/" },
+      { label: "Cash for cars Brisbane", href: "/" },
+      { label: "Car removal Brisbane", href: "/car-removal-brisbane" },
       { label: "Sell my car Brisbane", href: "/sell-my-car-brisbane" },
       { label: "View all service areas", href: "/locations" },
     ],
@@ -145,7 +146,8 @@ export const suburbs: SuburbPage[] = [
       },
     ],
     internalLinks: [
-      { label: "Written offer and pickup in Brisbane", href: "/" },
+      { label: "Cash for cars Brisbane", href: "/" },
+      { label: "Car removal Brisbane", href: "/car-removal-brisbane" },
       { label: "Sell my car Brisbane", href: "/sell-my-car-brisbane" },
       { label: "View all service areas", href: "/locations" },
     ],
@@ -206,7 +208,8 @@ export const suburbs: SuburbPage[] = [
       },
     ],
     internalLinks: [
-      { label: "Written offer and pickup in Brisbane", href: "/" },
+      { label: "Cash for cars Brisbane", href: "/" },
+      { label: "Car removal Brisbane", href: "/car-removal-brisbane" },
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
@@ -266,7 +269,8 @@ export const suburbs: SuburbPage[] = [
       },
     ],
     internalLinks: [
-      { label: "Written offer and pickup in Brisbane", href: "/" },
+      { label: "Cash for cars Brisbane", href: "/" },
+      { label: "Car removal Brisbane", href: "/car-removal-brisbane" },
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
@@ -326,7 +330,8 @@ export const suburbs: SuburbPage[] = [
       },
     ],
     internalLinks: [
-      { label: "Written offer and pickup in Brisbane", href: "/" },
+      { label: "Cash for cars Brisbane", href: "/" },
+      { label: "Car removal Brisbane", href: "/car-removal-brisbane" },
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
@@ -386,7 +391,8 @@ export const suburbs: SuburbPage[] = [
       },
     ],
     internalLinks: [
-      { label: "Written offer and pickup in Brisbane", href: "/" },
+      { label: "Cash for cars Brisbane", href: "/" },
+      { label: "Car removal Brisbane", href: "/car-removal-brisbane" },
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
@@ -446,7 +452,8 @@ export const suburbs: SuburbPage[] = [
       },
     ],
     internalLinks: [
-      { label: "Written offer and pickup in Brisbane", href: "/" },
+      { label: "Cash for cars Brisbane", href: "/" },
+      { label: "Car removal Brisbane", href: "/car-removal-brisbane" },
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:
@@ -506,7 +513,8 @@ export const suburbs: SuburbPage[] = [
       },
     ],
     internalLinks: [
-      { label: "Written offer and pickup in Brisbane", href: "/" },
+      { label: "Cash for cars Brisbane", href: "/" },
+      { label: "Car removal Brisbane", href: "/car-removal-brisbane" },
       { label: "View all service areas", href: "/locations" },
     ],
     finalCtaText:

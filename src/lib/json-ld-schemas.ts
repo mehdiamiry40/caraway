@@ -37,6 +37,9 @@ export const organizationSchema = {
   "@type": ["Organization", "LocalBusiness", "AutoDealer"],
   "@id": `${SITE_URL}/#organization`,
   name: BUSINESS.name,
+  // One plain sentence on what the business does. Not a keyword list.
+  description:
+    "Caraway pays cash for cars in Brisbane and tows them away for free when it buys them.",
   legalName: BUSINESS.legalName,
   taxID: BUSINESS.abn,
   founder: {
@@ -104,7 +107,7 @@ export const websiteSchema = {
   name: BUSINESS.name,
   url: SITE_URL,
   description:
-    "Caraway is a Brisbane vehicle buyer offering quotes and pickup across Greater Brisbane.",
+    "Caraway pays cash for cars in Brisbane. Instant quote, free towing and car removal across Greater Brisbane.",
   publisher: { "@id": `${SITE_URL}/#organization` },
   inLanguage: "en-AU",
   // SearchAction removed: LocationsFilter uses client-side state only and

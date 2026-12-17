@@ -12,7 +12,7 @@ import {
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Learn how Caraway collects, uses, and protects your personal information. Read our privacy policy for our Brisbane cash for cars and vehicle removal services.",
+    "Learn how Caraway collects, uses, and protects your personal information. Read the privacy policy for our Brisbane cash for cars and car removal services.",
   alternates: { canonical: "/privacy" },
   openGraph: {
     ...OPEN_GRAPH_DEFAULTS,

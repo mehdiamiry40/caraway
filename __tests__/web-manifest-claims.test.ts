@@ -16,7 +16,7 @@ describe("web manifest claims", () => {
 
   it("states the same offer as the live site", () => {
     expect(manifest).toMatchObject({
-      name: "Caraway — Brisbane Vehicle Buyer",
+      name: "Caraway — Cash for Cars Brisbane",
       short_name: "Caraway",
       start_url: "/",
     });

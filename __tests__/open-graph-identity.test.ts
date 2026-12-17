@@ -63,13 +63,13 @@ describe("Open Graph identity", () => {
 
   it("avoids repeating the brand in title-template inputs", () => {
     expect(aboutMetadata.title).toEqual({
-      absolute: "About Caraway — Brisbane Vehicle Buyer",
+      absolute: "About Caraway | Cash for Cars Buyer in Brisbane",
     });
     expect(contactMetadata.title).toEqual({
-      absolute: "Contact Caraway | Phone, Email and Quote Enquiries",
+      absolute: "Contact Caraway | Cash for Cars Quotes in Brisbane",
     });
     expect(howItWorksMetadata.title).toBe(
-      "How Our Vehicle Buying Process Works",
+      "How It Works: Sell Your Car for Cash in Brisbane",
     );
   });
 });

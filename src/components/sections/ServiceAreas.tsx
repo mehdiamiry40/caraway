@@ -37,7 +37,7 @@ export function ServiceAreas() {
       <div className="site-container">
         <div className="section-head">
           <h2 className="type-h2">
-            Pickup across Greater Brisbane.
+            Cash for cars and car removal across Greater Brisbane.
           </h2>
         </div>
 

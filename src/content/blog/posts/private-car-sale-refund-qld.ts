@@ -40,7 +40,7 @@ export const post: RawBlogPostEntry = {
 
     "Private car sale refund demands mostly come from one kind of sale: an ageing car with real faults, sold privately to someone who hoped it would be fine. A twelve-year-old hatch at Zillmere with a slipping automatic and a leak somewhere has an argument built in before the money changes hands. Sell the same car to a [direct vehicle buyer](/sell-my-car-brisbane) who quotes on it as it is, says what it is buying it for, and tows it away, and there is no message on day four, because nothing was promised about the car in the first place.",
 
-    `If that is the car in your driveway, send the registration number or VIN, the car's condition and honest access details for a free, no-obligation instant quote, or call **${BUSINESS.phoneDisplay}** and talk it through. Caraway tells you whether it can buy the car before anything is booked. Caraway's offer comes with [free towing](/car-removal-brisbane) and cash payment before pickup. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
+    `If that is the car in your driveway, send the registration number or VIN, the car's condition and honest access details for a free, no-obligation instant quote, or call **${BUSINESS.phoneDisplay}** and talk it through. Caraway tells you whether it can buy the car before anything is booked. Caraway's offer comes with [free towing](/car-removal-brisbane) and cash payment before pickup. New to selling this way? Here's how [cash for cars in Brisbane](/) works with Caraway, from quote to pickup.`,
   ],
   faqs: [
     {

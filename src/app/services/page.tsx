@@ -16,16 +16,16 @@ import {
 } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Vehicle Buying Services in Brisbane",
-  description: `Browse Caraway's Brisbane vehicle-buying options for used, unwanted, damaged, scrap, hail-damaged, and unregistered vehicles. Call ${BUSINESS.phoneDisplay}.`,
+  title: "Cash for Cars & Car Removal Services in Brisbane",
+  description: `Caraway's services in Brisbane: cash for cars, car removal, and buying used, damaged, scrap, hail-damaged and unregistered cars. Call ${BUSINESS.phoneDisplay}.`,
   alternates: { canonical: "/services" },
   openGraph: {
     ...OPEN_GRAPH_DEFAULTS,
     type: "website",
     url: "/services",
-    title: "Vehicle Buying Services in Brisbane | Caraway",
+    title: "Cash for Cars & Car Removal Services in Brisbane | Caraway",
     description:
-      "Browse Caraway's Brisbane vehicle-buying options for used, unwanted, damaged, scrap, hail-damaged, and unregistered vehicles.",
+      "Caraway's services in Brisbane: cash for cars, car removal, and buying used, damaged, scrap, hail-damaged and unregistered cars.",
     images: [
       {
         url: "/images/tow-truck-hero.webp",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vehicle Buying Services in Brisbane | Caraway",
+    title: "Cash for Cars & Car Removal Services in Brisbane | Caraway",
     description:
-      "Browse Caraway's Brisbane vehicle-buying options for used, unwanted, damaged, scrap, hail-damaged, and unregistered vehicles.",
+      "Caraway's services in Brisbane: cash for cars, car removal, and buying used, damaged, scrap, hail-damaged and unregistered cars.",
     images: [
       {
         url: "/images/tow-truck-hero.webp",
@@ -61,7 +61,8 @@ const SERVICE_ICONS: Record<string, LucideIcon> = {
   "hail-damaged-cars-brisbane": CloudHail,
   "sell-toyota-hilux-brisbane": Car,
 };
-export const SERVICE_HUB_HEADING = "Vehicle buying options across Brisbane.";
+export const SERVICE_HUB_HEADING =
+  "Cash for cars and car removal services in Brisbane.";
 
 export default function ServicesPage() {
   return (
@@ -77,9 +78,9 @@ export default function ServicesPage() {
             "@type": "CollectionPage",
             "@id": `${canonical}#webpage`,
             url: canonical,
-            name: "Caraway vehicle buying services",
+            name: "Caraway cash for cars and car removal services",
             description:
-              "Browse Caraway's car-buying and pickup options across Greater Brisbane.",
+              "Caraway's cash for cars, car removal and car-buying services across Greater Brisbane.",
             isPartOf: { "@id": `${SITE_URL}/#website` },
             dateModified: SERVICES_CONTENT_UPDATED,
             mainEntity: {
@@ -101,7 +102,7 @@ export default function ServicesPage() {
         ]}
         title={SERVICE_HUB_HEADING}
         subtitle={
-          <p>Pick the option that fits your vehicle.</p>
+          <p>Pick the one that fits your car.</p>
         }
       >
         <section className="bg-background py-10 sm:py-12 lg:py-16">

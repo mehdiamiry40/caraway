@@ -31,7 +31,7 @@ export const post: RawBlogPostEntry = {
 
     "Kilometres do not change the seller steps. Registration status and sale type do. Check current Queensland guidance for a registered transfer, cancellation, or unregistered sale, and keep a signed receipt plus proof of the steps you complete.",
 
-    `For an instant quote, call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form). Caraway quotes on your car's details, not a fixed high-kilometre price band. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
+    `For an instant quote, call **${BUSINESS.phoneDisplay}** or use the [online quote form](/#quote-form). Caraway quotes on your car's details, not a fixed high-kilometre price band. New to selling this way? Here's how [cash for cars in Brisbane](/) works with Caraway, from quote to pickup.`,
   ],
   faqs: [
     {

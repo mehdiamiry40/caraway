@@ -39,7 +39,7 @@ export function Stats() {
         {/* The offer-varies detail is already on the feature card above; this
             strip is just the identity line. */}
         <div className="mt-7 sm:mt-9 pt-5 border-t border-border text-center text-xs sm:text-sm text-foreground/75 text-balance">
-          <p>{BUSINESS.name} · ABN {BUSINESS.abn} · Brisbane-based vehicle buyer</p>
+          <p>{BUSINESS.name} · ABN {BUSINESS.abn} · Brisbane-based car buyer</p>
         </div>
       </div>
     </section>

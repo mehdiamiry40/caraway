@@ -37,7 +37,7 @@ export const post: RawBlogPostEntry = {
     "## The bottom line",
     "Comparing a cash-for-cars price in Brisbane is less about hard haggling than about consistent information. A few written quotes, an honest description, and a clear view of pickup, deductions, payment and when the price can change help you avoid comparing unlike offers.",
 
-    "Use the three-quote worksheet below to record each buyer's identity, licence details, headline amount, deductions, assumptions, pickup terms, payment terms and promised receipt. Nothing you enter is sent anywhere. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.",
+    "Use the three-quote worksheet below to record each buyer's identity, licence details, headline amount, deductions, assumptions, pickup terms, payment terms and promised receipt. Nothing you enter is sent anywhere. New to selling this way? Here's how [cash for cars in Brisbane](/) works with Caraway, from quote to pickup.",
   ],
   interactiveTool: "quote-comparison-worksheet",
   faqs: [

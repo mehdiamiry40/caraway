@@ -119,7 +119,7 @@ export default function BlogPost({ post }: { post: BlogPostType }) {
   const authorRole = isDefaultAuthor ? AUTHOR.role : "Team";
   const authorBio = isDefaultAuthor
     ? AUTHOR.bio
-    : `${BUSINESS.name} writes practical Brisbane car selling guides based on quoting, pickup, paperwork, and vehicle removal questions from local sellers.`;
+    : `${BUSINESS.name} writes practical Brisbane car selling guides based on the quote, pickup, paperwork and car removal questions local sellers ask.`;
   const authorAffiliation =
     authorName === BUSINESS.name ? authorRole : `${authorRole}, ${BUSINESS.name}`;
 

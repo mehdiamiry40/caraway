@@ -103,11 +103,10 @@ for (const target of targets) {
   });
 }
 
-test("the homepage leads with the written offer and sends sell-my-car intent to its owner page", async ({
+test("the homepage leads with cash for cars Brisbane and sends the other head terms to their owner pages", async ({
   page,
 }) => {
-  const title =
-    "Written Offer to Sell Your Car in Brisbane | Free Towing | Caraway";
+  const title = "Cash for Cars Brisbane | Car Removal & Free Towing | Caraway";
   const response = await page.goto("/");
 
   expect(response?.status()).toBe(200);
@@ -120,6 +119,10 @@ test("the homepage leads with the written offer and sends sell-my-car intent to 
     "content",
     title,
   );
+  await expect(page.locator('meta[name="description"]')).toHaveAttribute(
+    "content",
+    /^Cash for cars Brisbane: instant quote, free towing and cash payment before pickup\./,
+  );
   // Self-referential only: head-term ownership never uses a canonical that
   // points at another page or another site.
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
@@ -127,43 +130,51 @@ test("the homepage leads with the written offer and sends sell-my-car intent to 
     "https://caraway.au/",
   );
   await expect(page.locator("h1")).toHaveCount(1);
-  await expect(page.locator("h1")).toHaveText(
-    "A Written Offer to Sell Your Car in Brisbane, without the runaround.",
-  );
+  await expect(page.locator("h1")).toHaveText("Cash for Cars Brisbane");
 
   const structuredData = (
     await page.locator('script[type="application/ld+json"]').allTextContents()
   ).join("\n");
-  expect(structuredData).toContain(
-    '"name":"Written Offer to Sell Your Car in Brisbane | Caraway"',
-  );
+  expect(structuredData).toContain('"name":"Cash for Cars Brisbane | Caraway"');
 
-  // Neither exact head term leads the homepage: one belongs to the dedicated
-  // /cash-for-cars-brisbane page, the other to /sell-my-car-brisbane.
+  // The homepage leads one head term. The other two belong to
+  // /sell-my-car-brisbane and /car-removal-brisbane, so they never appear in
+  // the homepage's own title, headline or structured data.
   for (const value of [
     await page.title(),
     await page.locator("h1").innerText(),
     structuredData,
   ]) {
-    expect(value).not.toMatch(/cash[- ]for[- ]cars brisbane/i);
     expect(value).not.toMatch(/sell my car brisbane/i);
+    expect(value).not.toMatch(/car removal brisbane/i);
   }
 
-  const ownerLinks = page
+  const sellLinks = page
     .locator("main")
     .getByRole("link", { name: "Sell my car Brisbane", exact: true });
-  await expect(ownerLinks).toHaveCount(1);
-  await expect(ownerLinks).toHaveAttribute("href", "/sell-my-car-brisbane");
+  await expect(sellLinks).toHaveCount(1);
+  await expect(sellLinks).toHaveAttribute("href", "/sell-my-car-brisbane");
   await expect(
     page
       .getByRole("contentinfo")
       .getByRole("link", { name: "Sell My Car Brisbane", exact: true }),
   ).toHaveAttribute("href", "/sell-my-car-brisbane");
 
-  // Narrow carve-out, added 8 December 2026: /cash-for-cars-brisbane is the
-  // one dedicated page for that phrase, so a link may carry the phrase only
-  // when it points there. The footer has such a link on every page; the
-  // homepage's own content still has none.
+  // Every link that carries "car removal Brisbane" points at its owner page.
+  const removalLinks = page.getByRole("link", {
+    name: /car removal brisbane/i,
+  });
+  const removalHrefs = await removalLinks.evaluateAll((links) =>
+    links.map((link) => link.getAttribute("href")),
+  );
+  expect(removalHrefs.length).toBeGreaterThanOrEqual(3);
+  for (const href of removalHrefs) {
+    expect(href).toBe("/car-removal-brisbane");
+  }
+
+  // Since 17 December 2026 the homepage is the lead page for "cash for cars
+  // Brisbane", so a link may carry the phrase only when it points here. The
+  // footer has such a link on every page.
   const cashLinks = page.getByRole("link", {
     name: /cash[- ]for[- ]cars brisbane/i,
   });
@@ -172,11 +183,13 @@ test("the homepage leads with the written offer and sends sell-my-car intent to 
   );
   expect(cashHrefs.length).toBeGreaterThan(0);
   for (const href of cashHrefs) {
-    expect(href).toBe("/cash-for-cars-brisbane");
+    expect(href).toBe("/");
   }
+
+  // The detail page stays one click away from the homepage.
   await expect(
     page
       .locator("main")
-      .getByRole("link", { name: /cash[- ]for[- ]cars brisbane/i }),
-  ).toHaveCount(0);
+      .getByRole("link", { name: "What we buy and how we pay", exact: true }),
+  ).toHaveAttribute("href", "/cash-for-cars-brisbane");
 });

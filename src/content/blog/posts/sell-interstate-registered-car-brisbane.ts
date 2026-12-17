@@ -39,7 +39,7 @@ export const post: RawBlogPostEntry = {
 
     `Write the sale down either way. Put the date, odometer reading, VIN, price and both parties' details on a receipt, and keep a copy of the disposal notice you lodged with the state the car came from. With two states' systems involved, that paper trail matters more than usual.`,
 
-    `If the car isn't worth another round of inspections and fees, Caraway can quote on it from its registration, condition and location, and how a truck can reach it. Call **${BUSINESS.phoneDisplay}** or request a free, no-obligation instant quote online. Caraway's offer comes with free towing through its [car removal in Brisbane](/car-removal-brisbane) service and cash payment before pickup. The pickup time is booked with you. You can read how Caraway handles [cash for cars across Brisbane](/cash-for-cars-brisbane) before you send anything.`,
+    `If the car isn't worth another round of inspections and fees, Caraway can quote on it from its registration, condition and location, and how a truck can reach it. Call **${BUSINESS.phoneDisplay}** or request a free, no-obligation instant quote online. Caraway's offer comes with free towing through its [car removal in Brisbane](/car-removal-brisbane) service and cash payment before pickup. The pickup time is booked with you. You can read how Caraway handles [cash for cars across Brisbane](/) before you send anything.`,
   ],
   faqs: [
     {

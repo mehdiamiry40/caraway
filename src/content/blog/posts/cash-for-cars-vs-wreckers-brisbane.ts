@@ -33,7 +33,7 @@ export const post: RawBlogPostEntry = {
 
     "There is no single winner. Choose the deal with an acceptable net amount, clear conditions, a buyer you can identify, a pickup that works, confirmed payment and complete sale records. A private sale, trade-in, repair or keeping the car may also be worth comparing when the car is registered, safe to show buyers, or worth repairing.",
 
-    `Caraway can give you a [written offer in Brisbane](/) to compare. Call **${BUSINESS.phoneDisplay}** or use the online quote form for an instant quote, with accurate car and access details. If you accept Caraway's offer, towing is free and you are paid in cash before pickup. The receipt and buyer details are confirmed before pickup. The [cash for cars Brisbane](/cash-for-cars-brisbane) page explains how the offer, pickup and payment work.`,
+    `Caraway can give you a written offer in Brisbane to compare. Call **${BUSINESS.phoneDisplay}** or use the online quote form for an instant quote, with accurate car and access details. If you accept Caraway's offer, towing is free and you are paid in cash before pickup. The receipt and buyer details are confirmed before pickup. The [cash for cars Brisbane](/) page explains how the offer, pickup and payment work.`,
   ],
   faqs: [
     {

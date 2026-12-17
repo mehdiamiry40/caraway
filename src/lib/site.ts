@@ -121,31 +121,32 @@ export const LEGAL_DATES = {
  *  builds instead of drifting to "today" on every deploy. */
 export const CONTENT_DEPLOY_DATE = "2026-04-15";
 
-/** Homepage title, H1, and schema names last retargeted in November 2026:
- *  they lead with the written-offer differentiator, and /sell-my-car-brisbane
- *  stays the owner of "sell my car Brisbane". */
-export const HOME_CONTENT_UPDATED = "2026-11-28";
+/** Homepage title, H1, and schema names last retargeted on 17 December 2026:
+ *  the homepage now leads the site for "cash for cars Brisbane".
+ *  /car-removal-brisbane keeps "car removal Brisbane" and
+ *  /sell-my-car-brisbane keeps "sell my car Brisbane". */
+export const HOME_CONTENT_UPDATED = "2026-12-17";
 
 /** About-page identity copy, metadata, and primary-image schema last reviewed. */
-export const ABOUT_CONTENT_UPDATED = "2026-10-18";
+export const ABOUT_CONTENT_UPDATED = "2026-12-17";
 
 /** FAQ metadata, primary heading, and collection/payment wording last reviewed. */
-export const FAQ_CONTENT_UPDATED = "2026-10-18";
+export const FAQ_CONTENT_UPDATED = "2026-12-17";
 
 /** /how-it-works was rewritten with page-unique content in July 2026 after
  *  GSC clustered it as a duplicate of the homepage ("Google chose different
  *  canonical than user"). Shared by the sitemap entry and the page's
  *  WebPage.dateModified so the recrawl signal is honest and consistent. */
-export const HOW_IT_WORKS_CONTENT_UPDATED = "2026-10-18";
+export const HOW_IT_WORKS_CONTENT_UPDATED = "2026-12-17";
 
 /** Blog category metadata, summaries, and structured-data template last updated. */
 export const BLOG_CATEGORY_CONTENT_UPDATED = "2026-08-30";
 
-/** Service catalogue materially consolidated and retitled in August 2026. */
-export const SERVICES_CONTENT_UPDATED = "2026-08-07";
+/** Service hub last retitled on 17 December 2026 (cash for cars and car removal). */
+export const SERVICES_CONTENT_UPDATED = "2026-12-17";
 
-/** Location hub cards and retained support pages materially updated in August 2026. */
-export const LOCATIONS_CONTENT_UPDATED = "2026-08-10";
+/** Location hub last retitled on 17 December 2026 (cash for cars and car removal areas). */
+export const LOCATIONS_CONTENT_UPDATED = "2026-12-17";
 
 /** Official-data resource first published from its fixed source-audited inputs. */
 export const VEHICLE_DATA_CONTENT_PUBLISHED = "2026-08-10";

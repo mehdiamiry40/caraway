@@ -40,7 +40,7 @@ export const post: RawBlogPostEntry = {
 
     "Then keep the record. Get a signed receipt with the VIN, vehicle details, date, price and both parties' details. File it with the insurer's letters and any TMR confirmation. That is what closes the file on a fire-damaged car.",
 
-    `For an instant quote on a burnt or fire-damaged car, call **${BUSINESS.phoneDisplay}** or use the [damaged-vehicle quote form](/damaged-cars-brisbane). The quote is free and there is no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane) and cash payment before pickup. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
+    `For an instant quote on a burnt or fire-damaged car, call **${BUSINESS.phoneDisplay}** or use the [damaged-vehicle quote form](/damaged-cars-brisbane). The quote is free and there is no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane) and cash payment before pickup. New to selling this way? Here's how [cash for cars in Brisbane](/) works with Caraway, from quote to pickup.`,
   ],
   faqs: [
     {

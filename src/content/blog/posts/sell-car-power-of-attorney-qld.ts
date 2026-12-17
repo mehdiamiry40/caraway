@@ -42,7 +42,7 @@ export const post: RawBlogPostEntry = {
 
     "Describe the car as it is now, not as the family remembers it. A car that has sat since someone gave up their licence tends to have a flat battery, perished tyres and surface rust on the discs. A year in a humid Brisbane carport is hard on the interior too. An offer is based on that condition. Our guide to [what a car is worth in Brisbane](/blog/how-much-is-my-car-worth-brisbane) sets out the details worth gathering. If you hold no formal authority at all, [selling a car that is not in your name](/blog/sell-car-not-in-my-name-qld) covers what a buyer will want to see.",
 
-    `When the authority question is settled and the car is not going back on the road, Caraway quotes on Brisbane cars as they are. Call **${BUSINESS.phoneDisplay}** or ask online for a free, no-obligation instant quote. Caraway's offer comes with [free towing](/car-removal-brisbane) and cash payment before pickup. It's one part of Caraway's [Brisbane cash for cars](/cash-for-cars-brisbane) service, which covers running, damaged and unregistered vehicles.`,
+    `When the authority question is settled and the car is not going back on the road, Caraway quotes on Brisbane cars as they are. Call **${BUSINESS.phoneDisplay}** or ask online for a free, no-obligation instant quote. Caraway's offer comes with [free towing](/car-removal-brisbane) and cash payment before pickup. It's one part of Caraway's [Brisbane cash for cars](/) service, which covers running, damaged and unregistered vehicles.`,
   ],
   faqs: [
     {

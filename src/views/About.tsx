@@ -46,7 +46,7 @@ export default function About() {
               </p>
               <p className={cn(proseClass, "mt-4")}>
                 We started Caraway to make{" "}
-                <Link href="/cash-for-cars-brisbane" className="text-primary font-medium link-underline">
+                <Link href="/" className="text-primary font-medium link-underline">
                   cash for cars in Brisbane
                 </Link>{" "}
                 simple and honest: no towing fees, no price that changes on the day for no

@@ -40,22 +40,25 @@ import { suburbs } from "@/data/suburbs";
 import { RETIRED_SERVICE_DESTINATIONS } from "@/lib/service-consolidation";
 import { BUSINESS, HOME_CONTENT_UPDATED, SITE_URL } from "@/lib/site";
 
-// Head-term ownership map, locked 28 November 2026. "cash for cars Brisbane"
-// belongs to another site in the portfolio, so no Caraway page may lead with
-// it. Caraway's own head term is "sell my car Brisbane", owned by
-// /sell-my-car-brisbane; the homepage supports it with the written-offer
-// differentiator.
+// Head-term ownership map. One page leads each head term.
 //
-// Narrow carve-out, added 8 December 2026. The owner asked for one dedicated
-// Caraway page for "cash for cars Brisbane", so the restored
-// /cash-for-cars-brisbane service page may lead its title, H1, and
-// description with the phrase. The exemption is tied to that one slug: the
-// homepage, every other service, every location, and every guide stay under
-// CASH_QUERY unchanged, and any internal link label containing the phrase
-// must point at the dedicated page.
+// History: on 28 November 2026 "cash for cars Brisbane" was left to another
+// site in the portfolio and no Caraway page led with it. On 8 December 2026
+// the owner asked for one dedicated Caraway page, and
+// /cash-for-cars-brisbane was restored to lead the phrase.
+//
+// Current map, set by the owner on 17 December 2026:
+//   - "cash for cars Brisbane"  -> the homepage (title, H1, description,
+//     schema names). /cash-for-cars-brisbane stays live as the detail page
+//     behind it and says "cash for cars in Brisbane", never the exact phrase.
+//   - "car removal Brisbane"    -> /car-removal-brisbane
+//   - "sell my car Brisbane"    -> /sell-my-car-brisbane
+// Every other service, every location, and every guide stays under
+// CASH_QUERY, and any internal link label containing the exact phrase must
+// point at the homepage.
 const CASH_QUERY = /cash[- ]for[- ]cars brisbane/i;
-const CASH_OWNER_SLUG = "cash-for-cars-brisbane";
-const CASH_OWNER = `/${CASH_OWNER_SLUG}`;
+const CASH_OWNER = "/";
+const CASH_DETAIL_SLUG = "cash-for-cars-brisbane";
 const SELL_MY_CAR_QUERY = /sell my car brisbane/i;
 const SELL_MY_CAR_OWNER = "/sell-my-car-brisbane";
 const REMOVAL_QUERY = /car removal brisbane/i;
@@ -188,7 +191,7 @@ function expectHonestOwnershipDates(entity: {
 }
 
 describe("primary SEO query ownership", () => {
-  it("leads the homepage with the written-offer differentiator, not cash for cars Brisbane", () => {
+  it("leads the homepage with cash for cars Brisbane", () => {
     const title = (homeMetadata.title as { absolute: string }).absolute;
     const openGraphTitle = String(homeMetadata.openGraph?.title ?? "");
     const twitterTitle = String(homeMetadata.twitter?.title ?? "");
@@ -199,45 +202,42 @@ describe("primary SEO query ownership", () => {
     const webPageName = String(webPage?.name ?? "");
 
     expect(title).toBe(
-      "Written Offer to Sell Your Car in Brisbane | Free Towing | Caraway",
+      "Cash for Cars Brisbane | Car Removal & Free Towing | Caraway",
     );
+    expect(title.length).toBeLessThanOrEqual(60);
     expect(openGraphTitle).toBe(title);
     expect(twitterTitle).toBe(title);
-    expect(h1).toBe(
-      "A Written Offer to Sell Your Car in Brisbane, without the runaround.",
-    );
-    expect(webPageName).toBe(
-      "Written Offer to Sell Your Car in Brisbane | Caraway",
-    );
+    // The headline is the phrase and nothing else.
+    expect(h1).toBe("Cash for Cars Brisbane");
+    expect(webPageName).toBe("Cash for Cars Brisbane | Caraway");
+    expect(String(service?.name ?? "")).toBe("Cash for cars Brisbane");
 
-    // The title, H1, and schema name all lead with the differentiator and
-    // stay clear of both exact head terms: the one Caraway does not own, and
-    // the one its own service page owns.
+    // The title, H1, and schema name all start with the phrase, and stay
+    // clear of the two head terms that other pages own.
     for (const value of [title, h1, webPageName]) {
-      expect(value).toMatch(/^(?:A )?Written Offer to Sell Your Car in Brisbane/);
-      expect(value).not.toMatch(CASH_QUERY);
+      expect(value).toMatch(/^Cash for Cars Brisbane\b/);
       expect(value).not.toMatch(SELL_MY_CAR_QUERY);
+      expect(value).not.toMatch(REMOVAL_QUERY);
     }
 
-    // Nothing the homepage publishes about itself claims the exact query.
+    // The description leads with the phrase and carries the offer in the
+    // owner's words.
+    expect(description).toMatch(/^Cash for cars Brisbane\b/);
+    expect(description).toMatch(/instant quote/i);
+    expect(description).toMatch(/free towing/i);
+    expect(description).toMatch(/cash payment before pickup/i);
+    expect(description).toMatch(/running or not/i);
+    expect(description).toContain(BUSINESS.phoneDisplay);
+    expect(description.length).toBeLessThanOrEqual(160);
     for (const value of [
       description,
       String(homeMetadata.openGraph?.description ?? ""),
       String(webPage?.description ?? ""),
-      String(service?.name ?? ""),
     ]) {
       expect(value).not.toBe("");
-      expect(value).not.toMatch(CASH_QUERY);
+      expect(value).not.toMatch(SELL_MY_CAR_QUERY);
+      expect(value).not.toMatch(REMOVAL_QUERY);
     }
-
-    // The description carries the offer in the owner's words.
-    expect(description).toMatch(/written offer/i);
-    expect(description).toMatch(/running or not/i);
-    expect(description).toMatch(/instant quote/i);
-    expect(description).toMatch(/free towing/i);
-    expect(description).toMatch(/cash payment before pickup/i);
-    expect(description).toContain(BUSINESS.phoneDisplay);
-    expect(description.length).toBeLessThanOrEqual(160);
     expect(homeMetadata.keywords).toBeUndefined();
     // Ownership is expressed through titles and links only. The homepage's
     // self-canonical is rendered in the page JSX (see src/app/page.tsx), so
@@ -245,53 +245,57 @@ describe("primary SEO query ownership", () => {
     expect(homeMetadata.alternates).toBeUndefined();
 
     // The retitle is a real modification, recorded on the page and no
-    // earlier than the day the ownership map was locked.
+    // earlier than the day the owner made the homepage the lead page.
     expect(HOME_CONTENT_UPDATED).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-    expect(HOME_CONTENT_UPDATED >= "2026-11-28").toBe(true);
+    expect(HOME_CONTENT_UPDATED >= "2026-12-17").toBe(true);
     expect(webPage?.dateModified).toBe(HOME_CONTENT_UPDATED);
 
-    // The one service page that may claim the exact cash query is the
-    // dedicated page restored on 8 December 2026. It is live, so its URL is
-    // no longer in the retired-service redirect map.
-    expect(serviceOwnersOf(CASH_QUERY)).toEqual([CASH_OWNER_SLUG]);
-    expect(getServiceBySlug(CASH_OWNER_SLUG)).toBeDefined();
+    // No service page leads with the exact phrase any more. The detail page
+    // is still live, so its URL is not in the retired-service redirect map.
+    expect(serviceOwnersOf(CASH_QUERY)).toEqual([]);
+    expect(getServiceBySlug(CASH_DETAIL_SLUG)).toBeDefined();
     expect(Object.keys(RETIRED_SERVICE_DESTINATIONS)).not.toContain(
-      CASH_OWNER_SLUG,
+      CASH_DETAIL_SLUG,
     );
   });
 
-  it("gives cash for cars Brisbane to the one dedicated service page", async () => {
-    const service = getServiceBySlug(CASH_OWNER_SLUG);
+  it("keeps /cash-for-cars-brisbane live as the detail page behind the homepage", async () => {
+    const service = getServiceBySlug(CASH_DETAIL_SLUG);
     const metadata = await generateServiceMetadata({
-      params: Promise.resolve({ slug: CASH_OWNER_SLUG }),
+      params: Promise.resolve({ slug: CASH_DETAIL_SLUG }),
     });
 
     expect(service).toBeDefined();
     if (!service) return;
 
-    // Title, H1, and description all lead with the phrase. The root layout's
-    // title template appends the brand, and the rendered title stays within
-    // 60 characters.
+    // Title, H1, and description say "cash for cars in Brisbane" and name
+    // what the page covers. None of them uses the exact phrase the homepage
+    // leads with. The root layout's title template appends the brand, and
+    // the rendered title stays within 60 characters.
     const renderedTitle = (
       rootMetadata.title as { template: string }
     ).template.replace("%s", service.title);
     expect(service.title).toBe(
-      "Cash for Cars Brisbane | Quote & Free Towing",
-    );
-    expect(renderedTitle).toBe(
-      "Cash for Cars Brisbane | Quote & Free Towing | Caraway",
+      "Cash for Cars in Brisbane: What We Buy, How We Pay",
     );
     expect(renderedTitle.length).toBeLessThanOrEqual(60);
-    expect(service.h1).toMatch(/^Cash for Cars Brisbane\b/);
-    expect(service.metaDescription).toMatch(/^Cash for cars Brisbane\b/);
+    expect(service.h1).toBe(
+      "Cash for Cars in Brisbane — What We Buy and How We Pay",
+    );
+    expect(service.metaDescription).toMatch(/cash for cars works in Brisbane/i);
     expect(service.metaDescription).toContain(BUSINESS.phoneDisplay);
     expect(service.metaDescription.length).toBeLessThanOrEqual(155);
+    for (const value of [service.title, service.h1, service.metaDescription]) {
+      expect(value).not.toMatch(CASH_QUERY);
+    }
 
     expect(metadata.title).toBe(service.title);
     expect(metadata.description).toBe(service.metaDescription);
     expect(metadata.openGraph?.title).toBe(service.title);
     expect(metadata.twitter?.title).toBe(service.title);
-    expect(metadata.alternates?.canonical).toBe(`${SITE_URL}${CASH_OWNER}`);
+    expect(metadata.alternates?.canonical).toBe(
+      `${SITE_URL}/${CASH_DETAIL_SLUG}`,
+    );
 
     // Same structured data as every other service page, with no rich-result
     // types the site does not support.
@@ -310,14 +314,20 @@ describe("primary SEO query ownership", () => {
     expect(service.faqs.length).toBeGreaterThanOrEqual(4);
     expect(service.faqs.length).toBeLessThanOrEqual(6);
 
-    // Restoring the page is a real modification, dated the day it happened.
-    expect(service.updatedAt! >= "2026-12-08").toBe(true);
+    // Retitling the page is a real modification, dated the day it happened.
+    expect(service.updatedAt! >= "2026-12-17").toBe(true);
     expectHonestOwnershipDates(service);
 
-    // The carve-out is this one slug. No other service, location, or guide
-    // leads with the phrase.
+    // It sends the exact phrase back to the homepage as link text.
+    expect(
+      service.sections.some(
+        ({ supportLink }) =>
+          supportLink?.href === CASH_OWNER && CASH_QUERY.test(supportLink.label),
+      ),
+    ).toBe(true);
+
+    // No service, location, or guide leads with the phrase.
     for (const other of services) {
-      if (other.slug === CASH_OWNER_SLUG) continue;
       for (const value of [other.title, other.h1, other.metaDescription]) {
         expect(value, other.slug).not.toMatch(CASH_QUERY);
       }
@@ -331,7 +341,7 @@ describe("primary SEO query ownership", () => {
       expect(post.title, post.slug).not.toMatch(CASH_QUERY);
     }
 
-    // The two head terms keep separate owners.
+    // The other two head terms keep their own owners.
     for (const value of [service.title, service.h1, service.metaDescription]) {
       expect(value).not.toMatch(SELL_MY_CAR_QUERY);
       expect(value).not.toMatch(REMOVAL_QUERY);
@@ -374,7 +384,7 @@ describe("primary SEO query ownership", () => {
     }
   });
 
-  it("points cash for cars Brisbane link text at the dedicated page only", () => {
+  it("points cash for cars Brisbane link text at the homepage only", () => {
     const links = authoredInternalLinks();
 
     // Guard the collector itself: an empty list would pass vacuously.
@@ -382,29 +392,64 @@ describe("primary SEO query ownership", () => {
     expect(links.some(({ source }) => source === "footer")).toBe(true);
     expect(links.some(({ source }) => source.startsWith("blog/"))).toBe(true);
 
-    // Since 8 December 2026 the phrase may appear in link text, but only on
-    // links to the dedicated page. The footer carries that link on every page.
+    // The exact phrase may appear in link text only on links to the
+    // homepage. The footer carries that link on every page, and the service
+    // pages, location pages and guides send it too.
     const cashLinks = links.filter(({ label }) => CASH_QUERY.test(label));
     expect(cashLinks.filter(({ href }) => href !== CASH_OWNER)).toEqual([]);
-    expect(cashLinks.map(({ source }) => source)).toContain("footer");
+    const sources = new Set(cashLinks.map(({ source }) => source));
+    for (const source of [
+      "footer",
+      "internal resources",
+      "service/car-removal-brisbane",
+      `service/${CASH_DETAIL_SLUG}`,
+      "location/toowong",
+      "location/redcliffe",
+    ]) {
+      expect(sources, source).toContain(source);
+    }
+    expect([...sources].some((source) => source.startsWith("blog/"))).toBe(
+      true,
+    );
 
-    // The services that sit closest to it link to it as a related service.
+    // The services that sit closest to the detail page still link to it as
+    // a related service.
     for (const slug of [
       "sell-my-car-brisbane",
       "car-removal-brisbane",
       "scrap-car-removal-brisbane",
     ]) {
       expect(getServiceBySlug(slug)?.relatedServices, slug).toContain(
-        CASH_OWNER_SLUG,
+        CASH_DETAIL_SLUG,
       );
     }
+  });
 
-    // The homepage keeps its own rule. The explainer's label under its
-    // heading is not a link, but it is the most prominent homepage text
-    // after the H1.
-    expect(textOf(renderToStaticMarkup(<HomeCashForCars />))).not.toMatch(
-      CASH_QUERY,
+  it("points car removal Brisbane link text at its owner page only", () => {
+    const links = authoredInternalLinks();
+    // "Unregistered car removal Brisbane" and "scrap car removal Brisbane"
+    // are the narrower terms other pages own, so they are not this phrase.
+    const removalLinks = links.filter(({ label }) =>
+      /(?<!unregistered |scrap )car removal brisbane/i.test(label),
     );
+
+    expect(
+      removalLinks.filter(({ href }) => href !== `/${REMOVAL_OWNER}`),
+    ).toEqual([]);
+
+    // The homepage, the footer on every page, the scrap page and a location
+    // page all send the exact anchor to the owner.
+    const sources = new Set(removalLinks.map(({ source }) => source));
+    for (const source of [
+      "home explainer",
+      "home specialist pages",
+      "footer",
+      "internal resources",
+      "service/scrap-car-removal-brisbane",
+      "location/redcliffe",
+    ]) {
+      expect(sources, source).toContain(source);
+    }
   });
 
   it("points sell my car Brisbane link text at its owner page", () => {
@@ -617,7 +662,7 @@ describe("primary SEO query ownership", () => {
     );
     expect(floodSection?.supportLink).toEqual({
       href: "/blog/sell-flood-damaged-car-brisbane#document-the-water-exposure",
-      label: "Review flood-damage safety, insurer, and sale steps",
+      label: "Flood-damaged car: safety, insurer and sale steps",
     });
     const floodSectionMarkup = renderToStaticMarkup(
       <ServiceSectionContent section={floodSection!} />,
@@ -634,7 +679,7 @@ describe("primary SEO query ownership", () => {
       params: Promise.resolve({ slug: "unregistered-cars-brisbane" }),
     });
     const movementSection = service?.sections.find(
-      ({ heading }) => heading === "Collection From Private Property",
+      ({ heading }) => heading === "Pickup From Private Property",
     );
     const removalService = getServiceBySlug("car-removal-brisbane");
     const contextualInboundLink = removalService?.sections.find(
@@ -707,10 +752,10 @@ describe("primary SEO query ownership", () => {
     );
     expect(movementSection?.supportLink).toEqual({
       href: "/blog/park-unregistered-car-street-qld#moving-an-unregistered-vehicle-check-the-exact-journey",
-      label: "Check Queensland movement rules for an unregistered vehicle",
+      label: "Queensland rules for moving an unregistered car",
     });
     expect(contextualInboundLink?.supportLink?.label).toBe(
-      "Review unregistered-vehicle quote, document, and pickup requirements",
+      "Selling an unregistered car: quote, papers and pickup",
     );
     expect(
       renderToStaticMarkup(
@@ -763,7 +808,7 @@ describe("primary SEO query ownership", () => {
     );
     expect(collectionSection?.supportLink).toEqual({
       href: "/car-removal-brisbane",
-      label: "See Brisbane pickup and access details",
+      label: "Car removal Brisbane: pickup and access details",
     });
     expect(service?.relatedServices).toContain("car-removal-brisbane");
     expectHonestOwnershipDates(service!);
@@ -937,7 +982,7 @@ describe("primary SEO query ownership", () => {
 
   it("renders useful pre-quote and access checklists as semantic lists", () => {
     const cases = [
-      ["car-removal-brisbane", "Access Details to Confirm Before Booking", 5, "overhead clearance"],
+      ["car-removal-brisbane", "What to Tell Us About Access", 5, "overhead clearance"],
     ] as const;
 
     for (const [slug, heading, count, distinctiveText] of cases) {
@@ -1016,7 +1061,7 @@ describe("primary SEO query ownership", () => {
         <ServiceSectionContent section={section!} />,
       );
       expect(markup, slug).toContain(`href="${expected}"`);
-      expect(markup, slug).toMatch(/Compare (?:three written vehicle-buyer quotes|pickup costs and effective net offers)/);
+      expect(markup, slug).toContain("Compare quotes after towing costs");
     }
 
     const worksheetPost = blogPosts.find(

@@ -16,7 +16,7 @@ export const post: RawBlogPostEntry = {
       "Queensland paperwork depends on the sale. For a registered sale, complete your seller-side TMR transfer steps and keep the confirmation. For a cancellation, follow TMR's plate-surrender requirements. For an unregistered sale, keep a signed receipt with the VIN, vehicle details, date, price and both parties' details.",
       "Confirm the sale type before pickup. A registered transfer, registration cancellation and unregistered sale have different seller steps. Our guide explains [how to cancel rego when cancellation is the correct path](/blog/how-to-cancel-car-rego-qld).",
       "Explain the access before you book. Send photos and measurements for narrow or steep driveways, garages, soft ground, height limits, missing wheels, or a car blocked in by other things, so the buyer can check access and send the right equipment.",
-      "How long [pickup](/car-removal-brisbane) takes depends on the document check, the car's condition, access, loading and payment. Confirm the pickup time and terms before the truck is sent. Caraway's offer comes with free towing and cash payment before pickup. New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.",
+      "How long [pickup](/car-removal-brisbane) takes depends on the document check, the car's condition, access, loading and payment. Confirm the pickup time and terms before the truck is sent. Caraway's offer comes with free towing and cash payment before pickup. New to selling this way? Here's how [cash for cars in Brisbane](/) works with Caraway, from quote to pickup.",
     ],
     date: "2025-01-20",
     updatedAt: "2026-08-07",

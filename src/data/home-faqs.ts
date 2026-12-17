@@ -17,7 +17,7 @@ export const faqs = [
       "No one buyer pays the most for every car. Give each buyer the same details, then compare the written price after any deductions. Check the towing cost, when you get paid and who the buyer is.",
   },
   {
-    question: "What affects the amount I may be offered?",
+    question: "What changes the price you offer for my car?",
     answer:
       "The make, model, year, condition, missing parts, where the car is, and current demand. Give us accurate details and we can explain the price before you decide.",
   },
@@ -52,7 +52,7 @@ export const faqs = [
       "Bring your photo ID and any rego, finance, insurance or ownership papers you have. We give you a receipt with our details. You do the seller's TMR steps that apply and keep proof that you did.",
   },
   {
-    question: "Which Brisbane areas do you service?",
+    question: "Which Brisbane areas do you cover?",
     answer:
       "Greater Brisbane: the inner city, north, south, east and west. Tell us your suburb when you ask for a quote and we confirm we can pick up there.",
   },
@@ -62,7 +62,7 @@ export const faqs = [
       "Yes. A car doesn't need current rego for us to quote on it. You must have the right to sell it and do the paperwork that applies.",
   },
   {
-    question: "Is there any obligation when I request a quote?",
+    question: "Do I have to accept the quote?",
     answer:
       "No. The quote is free and you don't have to accept it.",
   },
@@ -92,7 +92,7 @@ export const faqs = [
       "Yes. The quote is free and you don't have to accept it. If you accept and book a pickup, tell us as soon as you can if your plans change.",
   },
   {
-    question: "Do you buy multiple cars at once?",
+    question: "Do you buy several cars at once?",
     answer:
       "Yes. We quote on estate, yard and fleet clearances. Send the details and location of each car.",
   },

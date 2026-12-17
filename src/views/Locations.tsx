@@ -63,7 +63,7 @@ export default function Locations() {
   return (
     <PageShell
       breadcrumbs={breadcrumbs}
-      title="Vehicle pickup areas across Greater Brisbane."
+      title="Suburbs we cover for cash for cars around Brisbane."
       subtitle={
         <p>
           Find your area, or{" "}

@@ -42,7 +42,7 @@ export const post: RawBlogPostEntry = {
 
     "## When a second inspection is not worth booking",
 
-    `An inspection report full of structural findings on a twenty-year-old car is information, not a setback. It tells you the cheapest move left is to sell the car as it stands. For an instant quote, send the report, the registration status and honest access details, or call **${BUSINESS.phoneDisplay}** and read the list out. The quote is free and there is no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane). New to selling this way? Here's how [cash for cars in Brisbane](/cash-for-cars-brisbane) works with Caraway, from quote to pickup.`,
+    `An inspection report full of structural findings on a twenty-year-old car is information, not a setback. It tells you the cheapest move left is to sell the car as it stands. For an instant quote, send the report, the registration status and honest access details, or call **${BUSINESS.phoneDisplay}** and read the list out. The quote is free and there is no obligation. Caraway's offer comes with [free towing](/car-removal-brisbane). New to selling this way? Here's how [cash for cars in Brisbane](/) works with Caraway, from quote to pickup.`,
   ],
   faqs: [
     {
